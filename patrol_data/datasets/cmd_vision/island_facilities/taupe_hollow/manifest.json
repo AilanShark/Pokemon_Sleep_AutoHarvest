@@ -1,0 +1,30 @@
+{
+ "island": "taupe_hollow",
+ "source": "2026-11-30 live frames",
+ "templates": [
+  {
+   "file": "pot.png",
+   "label": "pot",
+   "zoom": "far",
+   "sha256": "f1e7447233eead8c0471f9d33ea3cb21d87bb766433a15a6b14aa69fcae0e8bd"
+  },
+  {
+   "file": "treasure_box.png",
+   "label": "treasure_box",
+   "zoom": "far",
+   "sha256": "66ac0be43d88bffb8030ccf65514fc6db2cb3123291319e6a1c235a44baab7b2"
+  },
+  {
+   "file": "nap_sign.png",
+   "label": "nap_sign",
+   "zoom": "far",
+   "sha256": "9f62207fa8caa0f1a2d5db866f1ec7e84b6766170f7683252f85a40eb8cefd5d"
+  },
+  {
+   "file": "incense.png",
+   "label": "incense",
+   "zoom": "near",
+   "sha256": "fa37aca22bc4d9cd97c0759cf8e7e6ac98d83193f9806e4b24a6771e53d66294"
+  }
+ ]
+}

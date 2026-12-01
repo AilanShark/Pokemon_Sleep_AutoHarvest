@@ -1,0 +1,16 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Windows scripts keep CRLF in the working tree
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Recognition samples are verified by SHA-256: never touch their bytes
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.jfif binary
+*.avif binary
+*.npz binary
+*.xlsx binary

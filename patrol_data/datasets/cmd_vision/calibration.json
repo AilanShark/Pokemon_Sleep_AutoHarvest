@@ -1,0 +1,2048 @@
+{
+  "profile": "poco-f6-usb",
+  "geometry": [
+    1220,
+    2712
+  ],
+  "scene": "canyon",
+  "coordinates": "ROI in working-size pixels; point and conservative object bounds relative to crop",
+  "records": [
+    {
+      "asset_id": "camp_title",
+      "role": "hud",
+      "label": "",
+      "source": "patrol_data/runs/2026-11-16/20261116-013310-b6e8b54c/screenshots/after-47e9ee2b-33154a7fc103.png",
+      "video_second": null,
+      "source_sha256": "9f177f92319cfd9b59568b2c30e1654fdfdb9f7081eda4b46be4c29e39e5ec03",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        116,
+        86,
+        184,
+        113
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "ed7b91c4a6d2ad643c486f8bb43cba59c64ecaae2da4ae69cd102aba39b6e2ff"
+    },
+    {
+      "asset_id": "camp_menu",
+      "role": "hud",
+      "label": "",
+      "source": "patrol_data/runs/2026-11-16/20261116-013310-b6e8b54c/screenshots/after-47e9ee2b-33154a7fc103.png",
+      "video_second": null,
+      "source_sha256": "9f177f92319cfd9b59568b2c30e1654fdfdb9f7081eda4b46be4c29e39e5ec03",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        192,
+        985,
+        291,
+        1020
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "d5bb3f9810bbed6c790e85a4c33807f1cd5903bf44d7f8f0d720b788cb8e19c0"
+    },
+    {
+      "asset_id": "camp_goal",
+      "role": "hud",
+      "label": "",
+      "source": "patrol_data/runs/2026-11-16/20261116-013310-b6e8b54c/screenshots/after-47e9ee2b-33154a7fc103.png",
+      "video_second": null,
+      "source_sha256": "9f177f92319cfd9b59568b2c30e1654fdfdb9f7081eda4b46be4c29e39e5ec03",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        364,
+        870,
+        453,
+        891
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "ef8c6e61d342cb538ff9fc20450808679064798eb3ac469dbf02c363c8ccadaf"
+    },
+    {
+      "asset_id": "heracross",
+      "role": "helper",
+      "label": "heracross",
+      "source": "patrol_data/runs/2026-11-16/20261116-013310-b6e8b54c/screenshots/frame-df4412e69d3e.png",
+      "video_second": null,
+      "source_sha256": "f5b5831651be66cd912fe0c51fb9fc9297741588f3e5c7841946a0e76d6fe02d",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        219,
+        494,
+        266,
+        555
+      ],
+      "point": [
+        24,
+        43
+      ],
+      "box": [
+        -54,
+        -33,
+        104,
+        92
+      ],
+      "sha256": "b02b96103549ccd46c889d1bb796c9e82d854752793c5c97733b791720cb6db9"
+    },
+    {
+      "asset_id": "heracross_sleepy",
+      "role": "helper",
+      "label": "heracross",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-1bc0e5a0-fc61d86d7995.png",
+      "video_second": null,
+      "source_sha256": "cd153a2a3efe262dd0abd8657642c7d46805c200ac2b887575cba930c1ec7ccc",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        192,
+        467,
+        246,
+        539
+      ],
+      "point": [
+        24,
+        50
+      ],
+      "box": [
+        -57,
+        -34,
+        116,
+        112
+      ],
+      "sha256": "83dd5eb08ab12b6b30ae81dcd9332cfc64b6239fcfbcd483bdba8a559c207885"
+    },
+    {
+      "asset_id": "heracross_side",
+      "role": "helper",
+      "label": "heracross",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-fd9fbb0b-6d9d9bcfb80d.png",
+      "video_second": null,
+      "source_sha256": "d75af6ed08fbd4b86511504edacdb5ce41e6ab0bc0967a7576526e95c4b9f1d0",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        51,
+        423,
+        94,
+        486
+      ],
+      "point": [
+        18,
+        33
+      ],
+      "box": [
+        -21,
+        -35,
+        66,
+        95
+      ],
+      "sha256": "2e7e325bccdc96304ff63b3ba192a66dede78b0f1b0113c85590b52423a460f6"
+    },
+    {
+      "asset_id": "dragonite",
+      "role": "helper",
+      "label": "dragonite",
+      "source": "patrol_data/runs/2026-11-16/20261116-013310-b6e8b54c/screenshots/resume-patrol-9003ec328d9a.png",
+      "video_second": null,
+      "source_sha256": "9710c02deb4f9ad52b0df5216f34ccc4b221999d37870adbb70ad8d90c0359e0",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        317,
+        504,
+        378,
+        603
+      ],
+      "point": [
+        30,
+        54
+      ],
+      "box": [
+        -46,
+        -75,
+        116,
+        146
+      ],
+      "sha256": "977900a63668aead3b9385822c935b19cf915b85f05eb939b36ca04ab4fcb6cb"
+    },
+    {
+      "asset_id": "dragonite_excited",
+      "role": "helper",
+      "label": "dragonite",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/dragonite-drops-090d57e0d092.png",
+      "video_second": null,
+      "source_sha256": "43a33966e050233a66c8ae75f17a1ba5e4d8437b99d63c7994b64a730593ca9b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        159,
+        696,
+        199,
+        768
+      ],
+      "point": [
+        24,
+        43
+      ],
+      "box": [
+        -69,
+        -67,
+        96,
+        162
+      ],
+      "sha256": "6d3408bf8673678c0d2846705c639d61736eaa1ca36ee314787b122180e7bca7"
+    },
+    {
+      "asset_id": "shuckle_day",
+      "role": "helper",
+      "label": "shuckle",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-b3b93ed4-676d6cb3c00a.png",
+      "video_second": null,
+      "source_sha256": "78c82868e6ed61231ecc2a88985c2bf553a6d36a0c0e9fd259eeb2ab37922aeb",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        289,
+        547,
+        346,
+        585
+      ],
+      "point": [
+        32,
+        19
+      ],
+      "box": [
+        -39,
+        -36,
+        85,
+        72
+      ],
+      "sha256": "6ab545f289e9eb77d0113bfc0d9ff8c188d9e8eed01eac38c90a36a2e77bce92"
+    },
+    {
+      "asset_id": "shuckle_night",
+      "role": "helper",
+      "label": "shuckle",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-bff1c31c-1b56d8353e39.png",
+      "video_second": null,
+      "source_sha256": "e01a69940b8347492dcad46fa5caad6747dbe6ca86253fe21d9c72e6079d59a8",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        322,
+        526,
+        374,
+        563
+      ],
+      "point": [
+        29,
+        16
+      ],
+      "box": [
+        -23,
+        -32,
+        82,
+        61
+      ],
+      "sha256": "544d4bfb14a38e1e50a68b27ff44b2575a0091d31741d0997c5dfc02efada8f6"
+    },
+    {
+      "asset_id": "salamence",
+      "role": "helper",
+      "label": "salamence",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/verify-unexpected-camp-motion-7bc86cb20eb8.png",
+      "video_second": null,
+      "source_sha256": "28c68f1ac2d9c718158016353577b6a2f2888fd337a2c86d4ace0ff2d35e80b4",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        132,
+        365,
+        179,
+        425
+      ],
+      "point": [
+        22,
+        33
+      ],
+      "box": [
+        -52,
+        -88,
+        180,
+        112
+      ],
+      "sha256": "3bcd7bc07889c2ef840542505a0f04bc1afb15ac6f819f5f90bb5be70a8959bb"
+    },
+    {
+      "asset_id": "snorlax",
+      "role": "snorlax",
+      "label": "snorlax",
+      "source": "patrol_data/runs/2026-11-16/20261116-013310-b6e8b54c/screenshots/frame-df4412e69d3e.png",
+      "video_second": null,
+      "source_sha256": "f5b5831651be66cd912fe0c51fb9fc9297741588f3e5c7841946a0e76d6fe02d",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        372,
+        425,
+        431,
+        471
+      ],
+      "point": [
+        31,
+        23
+      ],
+      "box": [
+        -89,
+        -19,
+        149,
+        192
+      ],
+      "sha256": "33c6dfbddb4f50f7dfd6cfcb653b25f4a5a42a057c281c122795ad187622d2d4"
+    },
+    {
+      "asset_id": "snorlax_eating",
+      "role": "snorlax",
+      "label": "snorlax",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/rank-up-check-444128883c9a.png",
+      "video_second": null,
+      "source_sha256": "83356bd358a129a5432c735d23455e3fdb00589a25859e43fa239e0dce9d67b5",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        207,
+        392,
+        275,
+        434
+      ],
+      "point": [
+        35,
+        19
+      ],
+      "box": [
+        -111,
+        -20,
+        191,
+        221
+      ],
+      "sha256": "e4ee0761a2a10228929aba8b7297f54a014e4708e9690d1304b52b99853c0dd7"
+    },
+    {
+      "asset_id": "snorlax_zoom",
+      "role": "snorlax",
+      "label": "snorlax",
+      "source": "psleep-cmd-field.png",
+      "video_second": null,
+      "source_sha256": "2cb2d8528876b4b5842a0f07968be6d92051bb4c29f7aafc08b152b9ed5812b9",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        176,
+        386,
+        314,
+        462
+      ],
+      "point": [
+        71,
+        32
+      ],
+      "box": [
+        -138,
+        -16,
+        278,
+        340
+      ],
+      "sha256": "54babb76aebc9d0e06393b22218606821e0ed384ab1da11ccce8e814f1415aa7"
+    },
+    {
+      "asset_id": "pot",
+      "role": "forbid",
+      "label": "pot",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-b3b93ed4-676d6cb3c00a.png",
+      "video_second": null,
+      "source_sha256": "78c82868e6ed61231ecc2a88985c2bf553a6d36a0c0e9fd259eeb2ab37922aeb",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        344,
+        325,
+        384,
+        386
+      ],
+      "point": [
+        22,
+        27
+      ],
+      "box": [
+        -26,
+        -57,
+        66,
+        77
+      ],
+      "sha256": "b2242a02ad844b96328f1fa9896d57e96b543210c6ebd8ad13e7d934b24dcb5d"
+    },
+    {
+      "asset_id": "tent",
+      "role": "forbid",
+      "label": "tent",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-b3b93ed4-676d6cb3c00a.png",
+      "video_second": null,
+      "source_sha256": "78c82868e6ed61231ecc2a88985c2bf553a6d36a0c0e9fd259eeb2ab37922aeb",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        229,
+        269,
+        305,
+        350
+      ],
+      "point": [
+        37,
+        43
+      ],
+      "box": [
+        -165,
+        -130,
+        113,
+        112
+      ],
+      "sha256": "0b68783f235f3561b8f3a3b2926fd67fbc22934e611d5eaa00d4ad097d03e6ab"
+    },
+    {
+      "asset_id": "incense",
+      "role": "forbid",
+      "label": "incense",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-b3b93ed4-676d6cb3c00a.png",
+      "video_second": null,
+      "source_sha256": "78c82868e6ed61231ecc2a88985c2bf553a6d36a0c0e9fd259eeb2ab37922aeb",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        153,
+        383,
+        210,
+        441
+      ],
+      "point": [
+        30,
+        31
+      ],
+      "box": [
+        -23,
+        -49,
+        83,
+        61
+      ],
+      "sha256": "f2902007e60e195732ae7967e471388a056751a28e0aaa0a6383414d535f396c"
+    },
+    {
+      "asset_id": "nap_island",
+      "role": "forbid",
+      "label": "nap",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-bff1c31c-1b56d8353e39.png",
+      "video_second": null,
+      "source_sha256": "e01a69940b8347492dcad46fa5caad6747dbe6ca86253fe21d9c72e6079d59a8",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        244,
+        723,
+        304,
+        760
+      ],
+      "point": [
+        25,
+        18
+      ],
+      "box": [
+        -12,
+        -40,
+        70,
+        74
+      ],
+      "sha256": "78708699d82f97bc7f88554caec07b336d0c4a96a5693feea8d8e4397040183c"
+    },
+    {
+      "asset_id": "basket",
+      "role": "forbid",
+      "label": "basket",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/dragonite-drops-090d57e0d092.png",
+      "video_second": null,
+      "source_sha256": "43a33966e050233a66c8ae75f17a1ba5e4d8437b99d63c7994b64a730593ca9b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        353,
+        558,
+        399,
+        605
+      ],
+      "point": [
+        23,
+        28
+      ],
+      "box": [
+        -9,
+        -11,
+        62,
+        59
+      ],
+      "sha256": "d25ab10622045f16ea9f5b78f8e7748b12b6940cc58ba37185985a33fc099ee6"
+    },
+    {
+      "asset_id": "dragonite_live",
+      "role": "helper",
+      "label": "dragonite",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-e6fc4b27-6008a3e07dd4.png",
+      "video_second": null,
+      "source_sha256": "6230d6ceea7a5b8dbdc7d31ab79e8931590cdde0b743fc0b8d3ed29844304e81",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        165,
+        447,
+        249,
+        579
+      ],
+      "point": [
+        43,
+        77
+      ],
+      "box": [
+        -47,
+        -18,
+        119,
+        208
+      ],
+      "sha256": "3d316105b06c9fe9ec7124f937eff1668e09a3f379e4a9d2074ad140b6ceb754"
+    },
+    {
+      "asset_id": "heracross_live",
+      "role": "helper",
+      "label": "heracross",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-e6fc4b27-6008a3e07dd4.png",
+      "video_second": null,
+      "source_sha256": "6230d6ceea7a5b8dbdc7d31ab79e8931590cdde0b743fc0b8d3ed29844304e81",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        240,
+        795,
+        278,
+        842
+      ],
+      "point": [
+        20,
+        33
+      ],
+      "box": [
+        -58,
+        -40,
+        95,
+        83
+      ],
+      "sha256": "876364d282468ef97446b03b486a44ce5981a87b5dc51985dd0963c46113f050"
+    },
+    {
+      "asset_id": "snorlax_partial",
+      "role": "snorlax",
+      "label": "snorlax",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-e6fc4b27-6008a3e07dd4.png",
+      "video_second": null,
+      "source_sha256": "6230d6ceea7a5b8dbdc7d31ab79e8931590cdde0b743fc0b8d3ed29844304e81",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        400,
+        385,
+        480,
+        466
+      ],
+      "point": [
+        33,
+        33
+      ],
+      "box": [
+        -132,
+        -18,
+        282,
+        345
+      ],
+      "sha256": "9cd1e404c8a2d1d26ac623ba10b364b3af9d179288079006086aa78d373945d8"
+    },
+    {
+      "asset_id": "salamence_day",
+      "role": "helper",
+      "label": "salamence",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 28.5,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        323,
+        532,
+        415,
+        604
+      ],
+      "point": [
+        53,
+        41
+      ],
+      "box": [
+        -63,
+        -90,
+        169,
+        108
+      ],
+      "sha256": "0f530b972f4d57a731253c69d4f8e44f68fb66fcff4c58f0e280393019342bbf"
+    },
+    {
+      "asset_id": "salamence_turned",
+      "role": "helper",
+      "label": "salamence",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 31.0,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        290,
+        534,
+        380,
+        604
+      ],
+      "point": [
+        67,
+        44
+      ],
+      "box": [
+        -24,
+        -98,
+        198,
+        105
+      ],
+      "sha256": "c28dc1dec8c3d60c3929b0e8ef8b0d361515e1c266d442193f74f8ba08562761"
+    },
+    {
+      "asset_id": "shuckle_front",
+      "role": "helper",
+      "label": "shuckle",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 31.0,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        250,
+        690,
+        308,
+        736
+      ],
+      "point": [
+        28,
+        21
+      ],
+      "box": [
+        -31,
+        -31,
+        82,
+        65
+      ],
+      "sha256": "3807eef0b425bd5af93c2381dc9691660e049e09f1a14f38666c7280f0f3d075"
+    },
+    {
+      "asset_id": "heracross_front",
+      "role": "helper",
+      "label": "heracross",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 8.0,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        105,
+        476,
+        157,
+        527
+      ],
+      "point": [
+        27,
+        38
+      ],
+      "box": [
+        -50,
+        -37,
+        106,
+        93
+      ],
+      "sha256": "6fdbbce4938a84138b548592f5597a68beb255d3691c70d5c3a6887441b987cf"
+    },
+    {
+      "asset_id": "basket_full",
+      "role": "forbid",
+      "label": "basket",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 58.1,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        86,
+        430,
+        171,
+        503
+      ],
+      "point": [
+        35,
+        39
+      ],
+      "box": [
+        -10,
+        -16,
+        97,
+        85
+      ],
+      "sha256": "a9669765673ac474bd85e9b2f4fe12b4da0f32acecbe42d5a6e5a169935c4fba"
+    },
+    {
+      "asset_id": "candy_blue",
+      "role": "bubble",
+      "label": "candy",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 28.5,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        353,
+        448,
+        382,
+        478
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "6dd4cbd89d7c68a2e5aa81d6117c99dfcfd47f8a3991bfdce600a97022b7a5b8"
+    },
+    {
+      "asset_id": "lum_night",
+      "role": "drop",
+      "label": "lumberry",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-bff1c31c-1b56d8353e39.png",
+      "video_second": null,
+      "source_sha256": "e01a69940b8347492dcad46fa5caad6747dbe6ca86253fe21d9c72e6079d59a8",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        241,
+        594,
+        269,
+        625
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "0688b3a93cec99b5e45a18079710fa79e1aa44b60b39501521021f5d45fb2ab9"
+    },
+    {
+      "asset_id": "lum_day",
+      "role": "drop",
+      "label": "lumberry",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 44.0,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        187,
+        572,
+        214,
+        599
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "ef73ee2a9b2c94d6093c5668cdde6fa01065757a20b9b35da07d57742099d2f8"
+    },
+    {
+      "asset_id": "salamence_east",
+      "role": "helper",
+      "label": "salamence",
+      "source": "psleep-current-east.png",
+      "video_second": null,
+      "source_sha256": "f4719af0b743e76924f207e1d09d09d35e1f30acef7fe9f6f71bef84ba1b68ba",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        10,
+        594,
+        124,
+        668
+      ],
+      "point": [
+        75,
+        40
+      ],
+      "box": [
+        -85,
+        -121,
+        180,
+        114
+      ],
+      "sha256": "a337db61c1d77398af0a1e65a759ecf337052dc35803912cc8c4d0c71ff33307"
+    },
+    {
+      "asset_id": "help_small",
+      "role": "bubble",
+      "label": "help",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-e6fc4b27-6008a3e07dd4.png",
+      "video_second": null,
+      "source_sha256": "6230d6ceea7a5b8dbdc7d31ab79e8931590cdde0b743fc0b8d3ed29844304e81",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        193,
+        396,
+        225,
+        431
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "132af0cda5d81f78ec9ea44de9ba88f8d0d4db955bc522a9549c35ef9e059318"
+    },
+    {
+      "asset_id": "help_icon",
+      "role": "bubble",
+      "label": "help",
+      "source": "patrol_data/runs/2026-11-16/20261116-074503-dec4f3e6/screenshots/after-b3b93ed4-676d6cb3c00a.png",
+      "video_second": null,
+      "source_sha256": "78c82868e6ed61231ecc2a88985c2bf553a6d36a0c0e9fd259eeb2ab37922aeb",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        301,
+        460,
+        334,
+        496
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "998ab21ba7b928db27db0c25c0c6c8d227f72a0beed5f229ebf84f9069baff0e"
+    },
+    {
+      "asset_id": "candy_green",
+      "role": "bubble",
+      "label": "candy",
+      "source": "圖示樣本/pokemon-sleep-candy-split-image.avif",
+      "video_second": null,
+      "source_sha256": "7e6bc601938daf91b15aad9adb85650b89ec9d825ea961257d8821a86a3100e8",
+      "source_size": [
+        1200,
+        628
+      ],
+      "working_size": [
+        1200,
+        628
+      ],
+      "roi": [
+        185,
+        91,
+        268,
+        180
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "7f9382706900917b049b554bd0e29c1750a4d6fc94f8f9d5543d27bba1deda73"
+    },
+    {
+      "asset_id": "candy_yellow",
+      "role": "bubble",
+      "label": "candy",
+      "source": "圖示樣本/pokemon-sleep-candy-split-image.avif",
+      "video_second": null,
+      "source_sha256": "7e6bc601938daf91b15aad9adb85650b89ec9d825ea961257d8821a86a3100e8",
+      "source_size": [
+        1200,
+        628
+      ],
+      "working_size": [
+        1200,
+        628
+      ],
+      "roi": [
+        872,
+        34,
+        1050,
+        221
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "db89d23287c84d19bebbf6aa0d2c0e0f5d99a428b5aa0ecd4b1a76cc61180a1d"
+    },
+    {
+      "asset_id": "home_snorlax_foot",
+      "role": "home_evidence",
+      "label": "snorlax",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 3.6,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        257,
+        490,
+        349,
+        565
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "cd123fa5eca15e6cd9baddbd2393ded71ec3636319b64094aaa5acc8f080120d"
+    },
+    {
+      "asset_id": "home_snorlax_face",
+      "role": "home_evidence",
+      "label": "snorlax",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 3.6,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        325,
+        239,
+        456,
+        289
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "5aa285c1dfc2b83cf7ece4c75b6f0480abf5f523b7c7435bb31fd87420043bab"
+    },
+    {
+      "asset_id": "home_snorlax_happy",
+      "role": "home_evidence",
+      "label": "snorlax",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 25.5,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        44,
+        587,
+        136,
+        642
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "9af47d3b96ed2f6faa059fba1b6d16d825ada4232d9f5fd883abfcd0f9c0acef"
+    },
+    {
+      "asset_id": "home_dragonite",
+      "role": "home_evidence",
+      "label": "helper",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 3.6,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        26,
+        286,
+        106,
+        386
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "03beb8c19ec3896b9ec4b1f23efec19fab2dc928376c0fdaa52227524c68a0a4"
+    },
+    {
+      "asset_id": "home_dragonite_wings",
+      "role": "home_evidence",
+      "label": "helper",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 24,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        5,
+        594,
+        145,
+        691
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "f2ee0e036796b31c740b9d848f5babf8b14b7b7c98de66b58fb6d5f0ed5cf911"
+    },
+    {
+      "asset_id": "home_shuckle",
+      "role": "home_evidence",
+      "label": "helper",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 25.5,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        350,
+        691,
+        410,
+        737
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "0ce9a80b07965593df260b120499c09c991f9d6f1990c7710ca0813bf1ad1eca"
+    },
+    {
+      "asset_id": "home_shuckle_neck",
+      "role": "home_evidence",
+      "label": "helper",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 75,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        292,
+        678,
+        351,
+        756
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "c74c91b6be7e5343643cdf99c27660ea9636eec65b0f1224e967fe1dd8983e77"
+    },
+    {
+      "asset_id": "home_snorlax_eating",
+      "role": "home_evidence",
+      "label": "snorlax",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 24,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        354,
+        565,
+        464,
+        629
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "c5dd30e5b9c38aad4643847dd62ecf75bea12b22e9c3ef3e64996c127dd9a482"
+    },
+    {
+      "asset_id": "home_snorlax_ear",
+      "role": "home_evidence",
+      "label": "snorlax",
+      "source": "Screenrecorder-2026-11-20-13-36-30-479.mp4",
+      "video_second": 75,
+      "source_sha256": "10a272dae22ccf527fadaab18130f689b3b76274c9385414fab068573424c33b",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        8,
+        584,
+        106,
+        645
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "a5784ea14d0bed5179f70f15d610e074b86353cab28c3978f8ada190502c603d"
+    },
+    {
+      "asset_id": "heracross_silhouette",
+      "role": "body_mask",
+      "label": "heracross",
+      "source": "psleep-last-collect.png",
+      "source_sha256": "0f0924d5817e740d758091e2da6f86ef6f05f29bb01e2acb006b0d14c9b2fe05",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        110,
+        610,
+        270,
+        737
+      ],
+      "point": [
+        78,
+        80
+      ],
+      "box": [
+        0,
+        0,
+        160,
+        127
+      ],
+      "sha256": "e6e18e8660f770c5df3527db6f9d553cda8a21649bb9979ad78490f8ef963157"
+    },
+    {
+      "asset_id": "dragonite_clipped",
+      "role": "helper",
+      "label": "dragonite",
+      "source": "psleep-review-p0.png",
+      "source_sha256": "0dc654090c7af0f43aa2abfb6273da77fcda762d2190e50eaec74ca026e95719",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        416,
+        475,
+        482,
+        583
+      ],
+      "point": [
+        42,
+        79
+      ],
+      "box": [
+        -47,
+        -30,
+        72,
+        201
+      ],
+      "sha256": "4d1654bcc6cb65a46a53957d1696075aff26abcbde642545e62bd770e9cbde99"
+    },
+    {
+      "asset_id": "dragonite_front_belly",
+      "role": "helper",
+      "label": "dragonite",
+      "source": "patrol_data/runs/2026-11-20/cmd-145112-bc3d0543/screenshots/594d786a62080034bd8fbf06ad13e0148ae5b15ca00c6d286afbca05894fb621.png",
+      "source_sha256": "594d786a62080034bd8fbf06ad13e0148ae5b15ca00c6d286afbca05894fb621",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        405,
+        328,
+        467,
+        460
+      ],
+      "point": [
+        32,
+        91
+      ],
+      "box": [
+        -61,
+        -19,
+        120,
+        194
+      ],
+      "sha256": "2024008f1a13b6c4fd4bcce8e48d251259d17454b0c50011774328b335f107cd"
+    },
+    {
+      "asset_id": "dragonite_front_sun",
+      "role": "helper",
+      "label": "dragonite",
+      "source": "patrol_data/runs/2026-11-20/cmd-145112-bc3d0543/screenshots/22a72c1f53e7f41b0ab1fecdf1d321598250023105ad88257dbf355845b667cd.png",
+      "source_sha256": "22a72c1f53e7f41b0ab1fecdf1d321598250023105ad88257dbf355845b667cd",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        401,
+        379,
+        471,
+        468
+      ],
+      "point": [
+        36,
+        38
+      ],
+      "box": [
+        -57,
+        -72,
+        125,
+        144
+      ],
+      "sha256": "9a4e1e471b1647e3501187a3f317ea4ef3a0355706393ffeb381dd29c2d50067"
+    },
+    {
+      "asset_id": "honey_field",
+      "role": "drop",
+      "kind": "ingredient",
+      "label": "honey",
+      "source": "patrol_data/runs/2026-11-20/cmd-145717-c5bad9c4/screenshots/79c7c2d8797c3589fb84947ae993aa6b805cb9b780e22413300209d9b3a3ccc9.png",
+      "source_sha256": "79c7c2d8797c3589fb84947ae993aa6b805cb9b780e22413300209d9b3a3ccc9",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        1220,
+        2712
+      ],
+      "roi": [
+        599,
+        1137,
+        647,
+        1188
+      ],
+      "mask": "sealed outer brown jar rim, excluding cast shadow",
+      "sha256": "1b55568ad01b18617996480211d289bc6993ca3d1254a7bd9f17e440d20b506a"
+    },
+    {
+      "asset_id": "shuckle_upright_shell",
+      "role": "helper",
+      "label": "shuckle",
+      "source": "patrol_data/datasets/zoom_samples/d2aad5bc06213400a04ffdfc918408b3d951476657a39b07be6b219e7fc264b6.png",
+      "source_sha256": "d2aad5bc06213400a04ffdfc918408b3d951476657a39b07be6b219e7fc264b6",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        281,
+        451,
+        320,
+        510
+      ],
+      "point": [
+        20,
+        51
+      ],
+      "box": [
+        -38,
+        -1,
+        58,
+        84
+      ],
+      "sha256": "100a2a00455b5c82850890957db9e1c11d87848c831f5fd98805a6cd1052c4d0"
+    },
+    {
+      "asset_id": "shuckle_red_shell",
+      "role": "shell_mask",
+      "label": "shuckle",
+      "source": "patrol_data/datasets/zoom_samples/d2aad5bc06213400a04ffdfc918408b3d951476657a39b07be6b219e7fc264b6.png",
+      "source_sha256": "d2aad5bc06213400a04ffdfc918408b3d951476657a39b07be6b219e7fc264b6",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        273,
+        481,
+        326,
+        524
+      ],
+      "point": [
+        28,
+        21
+      ],
+      "sha256": "15b63d64d68afb27f32bfd0cc378fd1f63b921137d74337221ff347569cc1aac"
+    },
+    {
+      "asset_id": "home_heracross_horn",
+      "role": "home_evidence",
+      "label": "helper",
+      "source": "patrol_data/runs/2026-11-20/cmd-145112-bc3d0543/screenshots/dd5be8c17e220569d1cfb810c100004fb70e93d00b5e9dc1cbf9505cbc470132.png",
+      "source_sha256": "dd5be8c17e220569d1cfb810c100004fb70e93d00b5e9dc1cbf9505cbc470132",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        246,
+        463,
+        296,
+        528
+      ],
+      "sha256": "b775f3e8e9163726357c8cf832cbc531e842ce3092209c9499a692bb0b648586"
+    },
+    {
+      "asset_id": "home_snorlax_right_paw",
+      "role": "home_evidence",
+      "label": "snorlax",
+      "source": "patrol_data/runs/2026-11-20/cmd-154837-4996107e/screenshots/c039ffe10ccfed770a138bf8c41d2d4bb0aa18bb5617a775e148ef88d511f039.png",
+      "source_sha256": "c039ffe10ccfed770a138bf8c41d2d4bb0aa18bb5617a775e148ef88d511f039",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        283,
+        623,
+        361,
+        696
+      ],
+      "sha256": "0d8ff3a08937fd4bbccd783169072bba5f3241afdf67c2d2023cb2c48e10633d"
+    },
+    {
+      "asset_id": "canyon_flowering_cactus",
+      "role": "empty_background",
+      "label": "flowering_cactus",
+      "source": "patrol_data/runs/2026-11-20/cmd-145717-c5bad9c4/screenshots/834087e8324df7ad1012ed77cec3ae16af1e8af9b68a479bdfc24b203a7fb1b7.png",
+      "source_sha256": "834087e8324df7ad1012ed77cec3ae16af1e8af9b68a479bdfc24b203a7fb1b7",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        117,
+        561,
+        201,
+        655
+      ],
+      "sha256": "4c316f860a5bb721c205c4d08793a6a96120cd2d018a05a55a6b61141672080a"
+    },
+    {
+      "asset_id": "cyan_grass_near",
+      "role": "scene_reference",
+      "label": "cyan_grass",
+      "source": "patrol_data/runs/2026-11-23/cmd-194203-eccdab00/screenshots/3be97c22507d943dfa685d9816fc5b004ce406563d98588d2768a6c1da48532c.png",
+      "source_sha256": "3be97c22507d943dfa685d9816fc5b004ce406563d98588d2768a6c1da48532c",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        0,
+        0,
+        488,
+        1085
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "a240c5ea5a3b25e98f9536527312bba6b237b0025797324add519747f95815f1",
+      "mask_note": "HUD and reviewed moving actors/facilities excluded; alpha is static-background support, not a click mask."
+    },
+    {
+      "asset_id": "cyan_grass_wide",
+      "role": "scene_reference",
+      "label": "cyan_grass",
+      "source": "patrol_data/runs/2026-11-23/cmd-195934-5eb737ba/screenshots/714e89f09f4e143b95e0a9911d8001c35e7158ecc27b97ce0882b715e0c8f5da.png",
+      "source_sha256": "714e89f09f4e143b95e0a9911d8001c35e7158ecc27b97ce0882b715e0c8f5da",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        0,
+        0,
+        488,
+        1085
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "894cafd79f44da9475f711cba7b9ba1fb8340cfba989b2a78b4c3dfe022f5e4d",
+      "mask_note": "HUD and reviewed moving actors/facilities excluded; alpha is static-background support, not a click mask."
+    },
+    {
+      "asset_id": "lapis_mew",
+      "role": "helper",
+      "scene": "cyan_grass",
+      "label": "mew",
+      "source": "patrol_data/runs/2026-11-23/cmd-200458-b3ddfae0/screenshots/7a3ae000df8a4c04755f5c0494beca594c5a92560e78b0e9add33b83ed97f020.png",
+      "source_sha256": "7a3ae000df8a4c04755f5c0494beca594c5a92560e78b0e9add33b83ed97f020",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        17,
+        458,
+        86,
+        537
+      ],
+      "point": [
+        30,
+        44
+      ],
+      "box": [
+        -9,
+        -10,
+        77,
+        122
+      ],
+      "sha256": "fcfa5f43eded6a5efc5bb511f35190843ce6f8d8477686f24bb00da5c89b2872"
+    },
+    {
+      "asset_id": "lapis_sceptile",
+      "role": "helper",
+      "scene": "cyan_grass",
+      "label": "sceptile",
+      "source": "patrol_data/runs/2026-11-23/cmd-200458-b3ddfae0/screenshots/7a3ae000df8a4c04755f5c0494beca594c5a92560e78b0e9add33b83ed97f020.png",
+      "source_sha256": "7a3ae000df8a4c04755f5c0494beca594c5a92560e78b0e9add33b83ed97f020",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        132,
+        150,
+        326,
+        260
+      ],
+      "point": [
+        117,
+        47
+      ],
+      "box": [
+        -12,
+        -14,
+        208,
+        122
+      ],
+      "sha256": "18915fec65daafd9cfc51fd720bcc86fe65b7e52171e00cbea62aba7feb169dd"
+    },
+    {
+      "asset_id": "lapis_shuckle",
+      "role": "helper",
+      "scene": "cyan_grass",
+      "label": "shuckle",
+      "source": "patrol_data/runs/2026-11-23/cmd-195934-5eb737ba/screenshots/714e89f09f4e143b95e0a9911d8001c35e7158ecc27b97ce0882b715e0c8f5da.png",
+      "source_sha256": "714e89f09f4e143b95e0a9911d8001c35e7158ecc27b97ce0882b715e0c8f5da",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        0,
+        624,
+        90,
+        718
+      ],
+      "point": [
+        42,
+        60
+      ],
+      "box": [
+        0,
+        -10,
+        100,
+        104
+      ],
+      "sha256": "d576e832836d06b928d911f53ce998f48a576090fe8c61ea002bc91cca986f16"
+    },
+    {
+      "asset_id": "lapis_heracross",
+      "role": "helper",
+      "scene": "cyan_grass",
+      "label": "heracross",
+      "source": "patrol_data/runs/2026-11-23/cmd-195934-5eb737ba/screenshots/714e89f09f4e143b95e0a9911d8001c35e7158ecc27b97ce0882b715e0c8f5da.png",
+      "source_sha256": "714e89f09f4e143b95e0a9911d8001c35e7158ecc27b97ce0882b715e0c8f5da",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        220,
+        716,
+        360,
+        848
+      ],
+      "point": [
+        66,
+        49
+      ],
+      "box": [
+        -12,
+        -12,
+        150,
+        144
+      ],
+      "sha256": "449e59201a66fce3a68c9d5e2f9995eb577ddb697f650a2dbda1efa681be3716"
+    },
+    {
+      "asset_id": "cyan_grass_east",
+      "role": "scene_reference",
+      "label": "cyan_grass",
+      "source": "patrol_data/runs/2026-11-23/cmd-201236-11b996ef/screenshots/969e268ea07a39b5d54ac0fb532e491ddc1a6b9a5c5fc33082158e5ea9c7ae57.png",
+      "source_sha256": "969e268ea07a39b5d54ac0fb532e491ddc1a6b9a5c5fc33082158e5ea9c7ae57",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        0,
+        0,
+        488,
+        1085
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "78f2e234e9b7e7689521a25ff7c332586a2f7451c41109456d18345d2a72abbb"
+    },
+    {
+      "asset_id": "lapis_mew_side",
+      "role": "helper",
+      "scene": "cyan_grass",
+      "label": "mew",
+      "source": "patrol_data/runs/2026-11-23/cmd-200613-e9deae0c/screenshots/60f66f3b2cfaf2ed72452252258bc25c4de5048114db61c8b200c88b6ebfc232.png",
+      "source_sha256": "60f66f3b2cfaf2ed72452252258bc25c4de5048114db61c8b200c88b6ebfc232",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        40,
+        472,
+        96,
+        515
+      ],
+      "point": [
+        28,
+        28
+      ],
+      "box": [
+        -40,
+        -20,
+        80,
+        112
+      ],
+      "sha256": "003a1365585330c46ca6186c8cc5d436e28b1ab0a2da2842dee891df16c1956e",
+      "mirror": true
+    },
+    {
+      "asset_id": "lapis_heracross_head",
+      "role": "helper",
+      "scene": "cyan_grass",
+      "label": "heracross",
+      "source": "patrol_data/runs/2026-11-23/cmd-200613-e9deae0c/screenshots/60f66f3b2cfaf2ed72452252258bc25c4de5048114db61c8b200c88b6ebfc232.png",
+      "source_sha256": "60f66f3b2cfaf2ed72452252258bc25c4de5048114db61c8b200c88b6ebfc232",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        156,
+        712,
+        224,
+        776
+      ],
+      "point": [
+        36,
+        48
+      ],
+      "box": [
+        -36,
+        -10,
+        124,
+        144
+      ],
+      "sha256": "1fd59fcec6319eda8610db4d9ffbc37653d2eaa703776ed61f43716d7c612676"
+    },
+    {
+      "asset_id": "lapis_nap_island",
+      "role": "protected",
+      "scene": "cyan_grass",
+      "label": "nap_island",
+      "source": "patrol_data/runs/2026-11-23/cmd-201236-11b996ef/screenshots/969e268ea07a39b5d54ac0fb532e491ddc1a6b9a5c5fc33082158e5ea9c7ae57.png",
+      "source_sha256": "969e268ea07a39b5d54ac0fb532e491ddc1a6b9a5c5fc33082158e5ea9c7ae57",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        336,
+        736,
+        420,
+        850
+      ],
+      "point": [
+        40,
+        56
+      ],
+      "box": [
+        -8,
+        -8,
+        94,
+        122
+      ],
+      "sha256": "3e36f9c280d31e0171f5dd82985434f8e28f057167faf60f5b659285c39427fc"
+    },
+    {
+      "asset_id": "lapis_crate",
+      "role": "protected",
+      "scene": "cyan_grass",
+      "label": "crate",
+      "source": "patrol_data/runs/2026-11-23/cmd-195934-5eb737ba/screenshots/714e89f09f4e143b95e0a9911d8001c35e7158ecc27b97ce0882b715e0c8f5da.png",
+      "source_sha256": "714e89f09f4e143b95e0a9911d8001c35e7158ecc27b97ce0882b715e0c8f5da",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        374,
+        648,
+        454,
+        724
+      ],
+      "point": [
+        38,
+        32
+      ],
+      "box": [
+        -6,
+        -6,
+        86,
+        84
+      ],
+      "sha256": "7865e677a29a5ae68971b75569c44ff45854ee6b29ab950754193d3bac7ae206"
+    },
+    {
+      "asset_id": "lapis_heracross_front",
+      "role": "helper",
+      "scene": "cyan_grass",
+      "label": "heracross",
+      "source": "patrol_data/runs/2026-11-23/cmd-201236-11b996ef/screenshots/969e268ea07a39b5d54ac0fb532e491ddc1a6b9a5c5fc33082158e5ea9c7ae57.png",
+      "source_sha256": "969e268ea07a39b5d54ac0fb532e491ddc1a6b9a5c5fc33082158e5ea9c7ae57",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        140,
+        344,
+        286,
+        460
+      ],
+      "point": [
+        74,
+        72
+      ],
+      "box": [
+        -10,
+        -10,
+        156,
+        132
+      ],
+      "sha256": "2adcb72de7e62356dbf0dfb51249fc1a5e6116766dcfd0cf87380055a6665820"
+    },
+    {
+      "asset_id": "lapis_heracross_silhouette",
+      "role": "body_mask",
+      "label": "heracross_lapis",
+      "source": "patrol_data/runs/2026-11-23/cmd-201236-11b996ef/screenshots/969e268ea07a39b5d54ac0fb532e491ddc1a6b9a5c5fc33082158e5ea9c7ae57.png",
+      "source_sha256": "969e268ea07a39b5d54ac0fb532e491ddc1a6b9a5c5fc33082158e5ea9c7ae57",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        140,
+        343,
+        283,
+        457
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "443872bc95baf872c9f05062ccf137dc981bdff27ac80c8e054e799075d803f7"
+    },
+    {
+      "asset_id": "lapis_mew_flying",
+      "role": "helper",
+      "scene": "cyan_grass",
+      "label": "mew",
+      "source": "patrol_data/runs/2026-11-23/cmd-203503-5c5db2d7/screenshots/4f85cd8d91667b38664d05bf5946327eb7c911278953e0bbb3302111db51c1fa.png",
+      "source_sha256": "4f85cd8d91667b38664d05bf5946327eb7c911278953e0bbb3302111db51c1fa",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        173,
+        586,
+        244,
+        642
+      ],
+      "point": [
+        39,
+        36
+      ],
+      "box": [
+        -11,
+        -10,
+        127,
+        114
+      ],
+      "sha256": "cf34ed0e7b79981ea14870daedcf5de2a92898319acd21817ebddbdd1b5c70fc",
+      "mirror": true
+    },
+    {
+      "asset_id": "camp_research",
+      "role": "hud_lower",
+      "label": "research capsule icon+text; fallback HUD anchor when a system heads-up banner covers camp_title",
+      "source": "patrol_data/datasets/anomalies/heads_up_notification_20261124/source_lower_hud/e1dc81ba87383392490c92cc158dfff6131c22c0e557b39bc8858524f169dc98.png",
+      "video_second": null,
+      "source_sha256": "e1dc81ba87383392490c92cc158dfff6131c22c0e557b39bc8858524f169dc98",
+      "source_size": [
+        1220,
+        2712
+      ],
+      "working_size": [
+        488,
+        1085
+      ],
+      "roi": [
+        40,
+        181,
+        128,
+        205
+      ],
+      "point": null,
+      "box": null,
+      "sha256": "7bc4968ab78dbf77879487fc50e3fedb8b976c2c07abea303ee69917c7f6db76"
+    }
+  ],
+  "detector": "sleep_vision-canyon-1",
+  "label_source": "人工逐圖核對並標記。身體點在辨識出的圖塊內，整體物件範圍包含遮擋餘量。",
+  "scope": "POCO F6 原生直向 1220×2712，沙地峽谷日／夜。熱鍵控制器提供狀態、畫面穩定及動作後驗證。",
+  "validation": "tests/test_sleep_vision.py 離線重播原圖及可選用的使用者影片。各素材僅是標註外觀，個別實機事件以執行紀錄為準。",
+  "source_resolution": "source 表示專案相對原始截圖、使用者參考影片檔名或當日診斷截圖檔名。從影片依 video_second 取幀。working_size 為原圖經 INTER_AREA 縮放後標註的尺寸。",
+  "mask": "lum_day 和 lum_night 的 alpha 由已標記單顆綠果 ROI 的外輪廓產生。其餘場景、角色和 HUD 使用圖塊特徵。"
+}

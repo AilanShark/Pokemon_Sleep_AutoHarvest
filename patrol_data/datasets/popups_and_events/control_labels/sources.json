@@ -1,0 +1,154 @@
+{
+  "camp_menu": {
+    "source": "patrol_data/runs/2026-11-16/20261116-012835-a2fb0ae9/screenshots/after-36be197e-9359046b60b3.png",
+    "source_sha256": "7e35c5b151920277de89aaf59781a37a0bf0f559f6b765ed55be02d95b87e200",
+    "source_size": [
+      1220,
+      2712
+    ],
+    "reference_size": [
+      366,
+      814
+    ],
+    "crop_xyxy": [
+      142,
+      739,
+      219,
+      771
+    ],
+    "crop_sha256": "f8efb3e277d9004e1bfec24a230c0f45693a76bbe3ca6f60531d407b36059792"
+  },
+  "main_header": {
+    "source": "patrol_data/runs/2026-11-16/20261116-012835-a2fb0ae9/screenshots/after-67b66d65-0ce1d89f44fd.png",
+    "source_sha256": "5e667fa29d769774c039e4a14bfd86333a9c11899eb31728042f2f313cb13cf5",
+    "source_size": [
+      1220,
+      2712
+    ],
+    "reference_size": [
+      366,
+      814
+    ],
+    "crop_xyxy": [
+      79,
+      92,
+      145,
+      119
+    ],
+    "crop_sha256": "ca1f565090c6182ddec3c4798d03b16d0142017be9306d91937e0fad676d9b5a"
+  },
+  "research_entry": {
+    "source": "patrol_data/runs/2026-11-16/20261116-012835-a2fb0ae9/screenshots/after-67b66d65-0ce1d89f44fd.png",
+    "source_sha256": "5e667fa29d769774c039e4a14bfd86333a9c11899eb31728042f2f313cb13cf5",
+    "source_size": [
+      1220,
+      2712
+    ],
+    "reference_size": [
+      366,
+      814
+    ],
+    "crop_xyxy": [
+      202,
+      608,
+      320,
+      643
+    ],
+    "crop_sha256": "419d6adfda58cb3ddaa927e5aa95594794d3a2e24d2f5ef1cc5f88c8dd46150a"
+  },
+  "menu_close": {
+    "source": "patrol_data/runs/2026-11-16/20261116-012835-a2fb0ae9/screenshots/after-67b66d65-0ce1d89f44fd.png",
+    "source_sha256": "5e667fa29d769774c039e4a14bfd86333a9c11899eb31728042f2f313cb13cf5",
+    "source_size": [
+      1220,
+      2712
+    ],
+    "reference_size": [
+      366,
+      814
+    ],
+    "crop_xyxy": [
+      159,
+      743,
+      202,
+      785
+    ],
+    "crop_sha256": "6e65b852cc25d7c6934acd7a35ff7ffcd2c08c20c4059090dd0115fde58b8893"
+  },
+  "back": {
+    "source": "patrol_data/runs/2026-11-16/20261116-012835-a2fb0ae9/screenshots/after-722ecfa4-c0990bebb6dc.png",
+    "source_sha256": "2cc5988b65a0ffe93a0ab277a1f46c3b8f9ac2464769925d897c6fb4ad098e13",
+    "source_size": [
+      1220,
+      2712
+    ],
+    "reference_size": [
+      366,
+      814
+    ],
+    "crop_xyxy": [
+      16,
+      740,
+      86,
+      778
+    ],
+    "crop_sha256": "e92dd85420826e46f1a626cb2dbc900f3966beaa2e06a5c43221b531dd09301c"
+  },
+  "bag_title": {
+    "source": "patrol_data/datasets/skill_bag_full_prompt/Screenshot_2026-11-16-14-08-45-189_jp.pokemon.pokemonsleep.jpg",
+    "source_sha256": "891526a42ce007aaba387d5bcf5ae4e7e0e438ae829a9d5d58c21385cd330d91",
+    "source_size": [
+      1220,
+      2712
+    ],
+    "reference_size": [
+      366,
+      814
+    ],
+    "crop_xyxy": [
+      23,
+      287,
+      140,
+      313
+    ],
+    "crop_sha256": "b2d1b6f629a43b9d4fc65b413d5a9ee403d1fbd674840f9e1d8edf586e117917"
+  },
+  "bag_skill_body": {
+    "source": "patrol_data/datasets/skill_bag_full_prompt/Screenshot_2026-11-16-14-08-45-189_jp.pokemon.pokemonsleep.jpg",
+    "source_sha256": "891526a42ce007aaba387d5bcf5ae4e7e0e438ae829a9d5d58c21385cd330d91",
+    "source_size": [
+      1220,
+      2712
+    ],
+    "reference_size": [
+      366,
+      814
+    ],
+    "crop_xyxy": [
+      74,
+      360,
+      289,
+      409
+    ],
+    "crop_sha256": "4594c5e322b4296ee1a5fb097e60268cc36a490ae88adefa2666ba206748be7b"
+  },
+  "ok_button": {
+    "source": "patrol_data/datasets/skill_bag_full_prompt/Screenshot_2026-11-16-14-08-45-189_jp.pokemon.pokemonsleep.jpg",
+    "source_sha256": "891526a42ce007aaba387d5bcf5ae4e7e0e438ae829a9d5d58c21385cd330d91",
+    "source_size": [
+      1220,
+      2712
+    ],
+    "reference_size": [
+      366,
+      814
+    ],
+    "crop_xyxy": [
+      101,
+      445,
+      265,
+      489
+    ],
+    "crop_sha256": "e757c6c9df7eab27c354e2ee778dd0e293a72519f211bd8f2b036c1630f4c8a8"
+  }
+}

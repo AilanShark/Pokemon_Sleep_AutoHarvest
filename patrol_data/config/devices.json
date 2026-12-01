@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "spec_version": "0.2",
+  "_note": "Desensitized template. Fill in adb_serial / adb_backup_serials / mumu_vm / model / android_id for your own device; see 使用手冊.txt section 3 and 5.",
+  "profiles": {
+    "poco-f6-usb": {
+      "profile_id": "poco-f6-usb",
+      "device_type": "usb_phone",
+      "model": "24069PC21G",
+      "marketing_name": "POCO F6",
+      "connection_type": "USB",
+      "android_user_or_profile": "u0",
+      "screen_geometry": {
+        "width": 1220,
+        "height": 2712,
+        "orientation": "portrait"
+      },
+      "zoom_method": "ANDROID_MONKEY_TWO_POINTER",
+      "zoom_calibration": {
+        "game_version": "3.9.1",
+        "geometry": [
+          1220,
+          2712
+        ],
+        "before": "1c8bed1192f645284af688b542462572703cdafe98c1baae1b468ce4a6ff4eab",
+        "after": "d2aad5bc06213400a04ffdfc918408b3d951476657a39b07be6b219e7fc264b6",
+        "observed_scale": 0.7174
+      },
+      "game_package": "jp.pokemon.pokemonsleep",
+      "game_version": {
+        "name": "3.9.1",
+        "code": 1609
+      },
+      "device_timezone_policy": "leave_untouched",
+      "adb_path": "",
+      "adb_serial": "YOUR_PHONE_SERIAL",
+      "account_key": "main-account"
+    },
+    "mumu-4": {
+      "profile_id": "mumu-4",
+      "device_type": "emulator_mumu",
+      "manufacturer": "samsung (MuMu)",
+      "model": "SM-A528B",
+      "marketing_name": "MuMu 實例 4（Galaxy A52s 5G）",
+      "mumu_vm": "MuMuPlayerGlobal-15.0-4",
+      "adb_path": "C:\\Program Files\\Netease\\MuMuPlayer\\nx_main\\adb.exe",
+      "adb_serial": "127.0.0.1:16512",
+      "adb_backup_serials": [
+        "127.0.0.1:5563"
+      ],
+      "connection_type": "TCP",
+      "android_user_or_profile": "u0",
+      "multi_display": true,
+      "default_display": 0,
+      "screen_geometry": {
+        "width": 1440,
+        "height": 3440,
+        "orientation": "portrait"
+      },
+      "virtual_display": {
+        "bands": [
+          [
+            143,
+            590,
+            78
+          ],
+          [
+            590,
+            1937,
+            663
+          ],
+          [
+            1937,
+            2712,
+            2228
+          ]
+        ],
+        "source": "v13 量測帶狀對應；2026-11-28 實例 4 上方介面比實例 0 低 78 縮放 px（約 92 原生 px），以 HUD 錨點比對（camp_title 2.0、研究膠囊 2.7）校正為 78"
+      },
+      "safe_zone_native": {
+        "x0": 8,
+        "y0": 648,
+        "x1": 1432,
+        "y1": 2769,
+        "source": "圖片1.png「資訊欄以內」新邊界（原生 y 605–640、2777–2812 兩條紅線，左右不限）內縮 8 px；2026-11-30 17:43 使用者指令直接覆寫圖片2.png 紅線（原 y 658–2573）；參考圖 patrol_data/datasets/safe_zone_20261130/圖片1.png"
+      },
+      "game_package": "jp.pokemon.pokemonsleep",
+      "game_version": {
+        "name": "3.9.1",
+        "code": 1609
+      },
+      "zoom_method": "ROOT_SENDEVENT_TWO_POINTER",
+      "zoom_calibration": {
+        "game_version": "3.9.1",
+        "geometry": [
+          1220,
+          2712
+        ],
+        "before": "1c8bed1192f645284af688b542462572703cdafe98c1baae1b468ce4a6ff4eab",
+        "after": "d2aad5bc06213400a04ffdfc918408b3d951476657a39b07be6b219e7fc264b6",
+        "observed_scale": 0.7174
+      },
+      "device_timezone_policy": "leave_untouched",
+      "android_id": "",
+      "adb_forbidden_serials": [],
+      "account_key": "main-account"
+    }
+  }
+}

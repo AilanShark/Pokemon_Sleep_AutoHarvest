@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.env
+
+# Logs, temporary and system files
+*.log
+*.tmp
+*.bak
+*.BAK
+*.zip
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local ADB copy (download Android platform-tools yourself)
+platform-tools/
+
+# Runtime data written by the program (contains device serials, screenshots, progress)
+patrol_data/state/
+patrol_data/runs/
+patrol_data/locks/
+patrol_data/control/
+patrol_data/backups/
+patrol_data/code_snapshots/
+patrol_data/index.jsonl
+patrol_data/*.zip
+patrol_data/datasets/popups_and_events/intercepted_*/
+patrol_data/datasets/anomalies/
+
+# Personal configuration / identity evidence (not used by the program)
+patrol_data/config/accounts.json
+patrol_data/config/ui_map.*.json
+patrol_data/config/session-request-*.md
+
+# Local-only development material (personal paths, screenshots, metadata)
+backups/
+PokemonSleep_NoRoot_Backup/
+HANDOVER.md
+docs/舊文件/
+data/date.xlsx
+patrol_data/datasets/user_20261121/codex-clipboard-*.jpg
