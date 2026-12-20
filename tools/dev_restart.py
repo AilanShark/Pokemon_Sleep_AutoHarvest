@@ -2,7 +2,7 @@
 
 Usage (from the project folder):
     python tools\\dev_restart.py [--rules STAGED_AGENTS.md] [--fresh] [--tests] [--no-start]
-                                  [其他參數原樣交給 start.cmd／sleep_supervisor.py]
+                                  [其他參數原樣交給 start.ps1／sleep_supervisor.py]
 
 Order (each step is bounded and stops on the first problem):
   1. Refuse while the user is in control: a STOP/PAUSE file the user created,

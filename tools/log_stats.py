@@ -1,4 +1,4 @@
-"""Summarise a CMD run log (start.cmd output) into comparable counts.
+"""Summarise a CMD run log (start.ps1 output) into comparable counts.
 
 Usage: py -3.12 tools\\log_stats.py <log or summary.txt> [...]
 Offline helper for development comparisons; the patrol program never needs it.
@@ -21,7 +21,7 @@ PATTERNS = [
     ("drag_variant", r"改用同向替代路徑"),
     ("auto_resume", r"此為局部／暫時性阻礙"),
     ("blocked_stop", r"巡場已停在目前進度"),
-    ("cycle_completed", r"COMPLETED 第 \d+ 循環已完成三圈"),
+    ("cycle_completed", r"COMPLETED 第 \d+ 循環已完成[三四]圈"),
     ("cancel_total", r"畫面已變動，本次未送出操作"),
     ("cancel_harvest", r"採集前的目標或優先順序改變"),
     ("cancel_path", r"營地鏡頭或拖曳路徑已變動"),
@@ -29,7 +29,7 @@ PATTERNS = [
     ("cancel_camp_changed", r"拖曳前營地已改變"),
     ("manual_wait", r"疑似人工操作，停止觸控並等待固定 120 秒"),
     ("top_banner", r"頂部出現手機系統通知橫幅"),
-    ("lap_progress", r"（\d/3 圈）"),
+    ("lap_progress", r"（\d/[34] 圈）"),
 ]
 
 
@@ -46,7 +46,7 @@ def main(paths):
             m = re.search(r"重新觀察（([^）]*)）", line)
             if m:
                 reasons[m.group(1)] += 1
-            m = re.search(r"（(\d)/3 圈）", line)
+            m = re.search(r"（(\d)/[34] 圈）", line)
             if m:
                 laps.append(int(m.group(1)))
         stamps = [m.group(1) for line in text for m in [re.search(r"\[(\d\d:\d\d:\d\d)\]", line)] if m]

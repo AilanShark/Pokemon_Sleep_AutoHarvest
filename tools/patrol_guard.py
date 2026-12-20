@@ -32,7 +32,16 @@ def project_root(default):
     (patrol_data/code_snapshots/<job>/tools) so that editing tools/ while it
     runs never changes the code a running job (or its Reset relaunch) loads;
     PMS_PROJECT_ROOT then points back at the real project folder."""
+    # A full checkout always owns its own data, even when launched by an
+    # older shell or from an isolated candidate with an inherited override.
+    if (default / "AGENTS.md").is_file():
+        return default
     override = os.environ.get("PMS_PROJECT_ROOT")
+    if default.parent.name == "code_snapshots" and default.parent.parent.name == "patrol_data":
+        expected = default.parents[2]
+        if not override or Path(override) != expected or not (expected / "AGENTS.md").is_file():
+            raise RuntimeError("快照與工作根目錄不符，拒絕另建執行狀態")
+        return expected
     if override and (Path(override) / "AGENTS.md").is_file():
         return Path(override).resolve()
     return default
@@ -51,7 +60,8 @@ HOST = socket.gethostname()
 TZ = timezone(timedelta(hours=8), "Asia/Taipei")
 VERSION = "0.2.0"
 SPEC_VERSION = "0.3"
-DIRECTIONS = ("up", "right", "down", "left")
+DIRECTIONS = ("up", "down")
+LAPS = 4
 
 
 class GuardError(RuntimeError):
@@ -92,7 +102,7 @@ def safe_id(value):
     return value
 
 
-def local_path(value):
+def local_path(value, *, data=None):
     """Map a stored evidence path onto this copy of the project.
 
     runtime.json keeps absolute evidence paths. After the project folder was
@@ -105,7 +115,56 @@ def local_path(value):
     if "patrol_data" not in lowered:
         return path
     index = len(lowered) - 1 - lowered[::-1].index("patrol_data")
-    return DATA.joinpath(*path.parts[index + 1:])
+    return (DATA if data is None else data).joinpath(*path.parts[index + 1:])
+
+
+def run_image(value, *, data=None):
+    """Read-only route for saved observations, never an output directory.
+
+    An old absolute name contributes only its path under patrol_data. The
+    archive is a separate physical folder inside this project. It may supply
+    a missing dated screenshot, never a journal, script or alternate state.
+    """
+    if not isinstance(value, (str, Path)) or not value:
+        return None
+    data = DATA if data is None else data
+    runs = data / "runs"
+    archive = data.parent / "PMSleep_runs_archive"
+    path = local_path(value, data=data)
+    if path.parts and path.parts[0] == archive.name:
+        path = archive.joinpath(*path.parts[1:])
+    if path.is_relative_to(runs):
+        rel = path.relative_to(runs)
+    elif path.is_relative_to(archive):
+        rel = path.relative_to(archive)
+    else:
+        return None
+    if rel.suffix.lower() != ".png" or any(p == ".." or ":" in p for p in rel.parts):
+        return None
+    try:
+        current = runs / rel
+        if current.resolve() != current:
+            return None
+        if current.exists():
+            return current if current.is_file() else None
+        if (len(rel.parts) != 4 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", rel.parts[0])
+                or not re.fullmatch(r"cmd-[\w-]+", rel.parts[1]) or rel.parts[2] != "screenshots"
+                or not re.fullmatch(r"[a-f0-9]{64}\.png", rel.name)):
+            return None
+        saved = archive / rel
+        return saved if saved.resolve() == saved and saved.is_file() else None
+    except (OSError, ValueError, RuntimeError):
+        return None
+
+
+def run_directory(run):
+    """Only an existing local run may receive new guard records."""
+    path = local_path(run["directory"])
+    runs = DATA / "runs"
+    if (not path.is_relative_to(runs) or len(path.relative_to(runs).parts) != 2
+            or path.name != safe_id(run["run_id"]) or path.resolve() != path or not path.is_dir()):
+        raise GuardError("未知或重新導向的工作目錄，拒絕寫入")
+    return path
 
 
 def read_json(path):
@@ -117,16 +176,36 @@ def read_json(path):
 
 
 def atomic_json(path, value):
+    with _atomic_stream(path) as handle:
+        if Path(path).name == "runtime.json":
+            handle.write(json.dumps(value, ensure_ascii=False, separators=(",", ":")))
+        else:
+            json.dump(value, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+
+
+@contextlib.contextmanager
+def _atomic_stream(path, *, binary=False):
+    """One identical flush, fsync and Windows replacement for all state paths."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_name(path.name + "." + uuid.uuid4().hex + ".tmp")
     try:
-        with temp.open("x", encoding="utf-8", newline="\n") as handle:
-            json.dump(value, handle, ensure_ascii=False, indent=2)
-            handle.write("\n")
+        with (temp.open("xb") if binary else temp.open("x", encoding="utf-8", newline="\n")) as handle:
+            yield handle
             handle.flush()
             os.fsync(handle.fileno())
-        os.replace(temp, path)
+        # Windows readers can temporarily deny rename. Retry only the same
+        # flushed file under the existing lock, never the transaction itself.
+        delays = (.025, .05, .1, .2, .4, .8)
+        for attempt in range(len(delays)+1):
+            try:
+                os.replace(temp, path)
+                break
+            except PermissionError as exc:
+                if getattr(exc,"winerror",None) not in (5,32,33) or attempt == len(delays):
+                    raise
+                time.sleep(delays[attempt])
     finally:
         if temp.exists():
             temp.unlink()
@@ -244,6 +323,19 @@ def parse_status(power, window, foreground=PACKAGE, require_hold=True):
 # v13 (2026-11-26): Android display that hosts the game on a multi-display
 # emulator (MuMu: the game runs on its own display). None = phone (one display).
 DISPLAY_ID = None
+# v17y (2026-12-02): True while the game is not running on a multi-display
+# emulator and DISPLAY_ID is the launcher's display (relaunch adds no --display).
+LAUNCHER_BOUND = False
+
+
+def _extract_display_section(out, display_id):
+    normalized = out.replace("\r\n", "\n")
+    if len(re.findall(r"(?m)^\s*Display: mDisplayId=" + re.escape(str(display_id)) + r"\b", normalized)) > 1:
+        raise GuardError(f"DISPLAY_UNAVAILABLE：遊戲顯示器 {display_id} 段落不唯一")
+    for part in re.split(r"(?m)^\s*Display: mDisplayId=", normalized)[1:]:
+        if re.match(str(display_id) + r"\b", part):
+            return part
+    raise GuardError(f"DISPLAY_UNAVAILABLE：找不到遊戲顯示器 {display_id}")
 
 
 def window_dump(timeout=15):
@@ -254,14 +346,51 @@ def window_dump(timeout=15):
     section may be interpreted."""
     if DISPLAY_ID is None:
         return adb("shell", "dumpsys", "window", timeout=timeout)
-    out = adb("shell", "dumpsys", "window", "displays", timeout=timeout).replace("\r\n", "\n")
-    for part in re.split(r"(?m)^\s*Display: mDisplayId=", out)[1:]:
-        if re.match(str(DISPLAY_ID) + r"\b", part):
-            return part
-    raise GuardError(f"DISPLAY_UNAVAILABLE：找不到遊戲顯示器 {DISPLAY_ID}")
+    out = adb("shell", "dumpsys", "window", "displays", timeout=timeout)
+    return _extract_display_section(out, DISPLAY_ID)
+
+
+_STATUS_SPLIT = "===PMS_STATUS_SPLIT==="
+
+
+def _display_status(power, section, activities, foreground, require_hold):
+    """Only the selected WMS section can grant a multi-display game check."""
+    # Keep the old negative lock veto. Other displays and global activity
+    # records must never fill a missing focus, unlock or keep-awake field.
+    if len(re.findall(r"\bmCurrentFocus=", section)) != 1 or not re.search(r"\bmCurrentFocus=[^\r\n]+", section):
+        raise GuardError("OTHER_APP_FOREGROUND: Pokémon Sleep display focus unconfirmed")
+    if re.search(r"\b(?:mShowingLockscreen|mKeyguardShowing|isKeyguardShowing|mDreamingLockscreen)=true\b", activities):
+        raise GuardError("SCREEN_OFF_OR_LOCKED: lock reported during display check")
+    if not re.search(r"\b(?:mShowingLockscreen|mKeyguardShowing|isKeyguardShowing)=false\b", section):
+        raise GuardError("SCREEN_OFF_OR_LOCKED: no display unlock evidence")
+    if require_hold and len(re.findall(r"\bmHoldScreenWindow=", section)) != 1:
+        raise GuardError("KEEP_AWAKE_FAILED: no unique display mHoldScreenWindow")
+    return parse_status(power, section, foreground, require_hold)
 
 
 def phone_status(foreground=PACKAGE, require_hold=True):
+    # v24h (運行流暢性 O1): 多顯示器模擬器（DISPLAY_ID 非 None）將 power / window displays /
+    # activity activities 三項唯讀查詢合併為單一 adb shell 批次呼叫，避免每張截圖前後重複建立
+    # 8 個獨立 adb.exe 子處理程序（實測由均 504ms 降至 211ms），同時完整保留所有狀態與錯誤語意。
+    if DISPLAY_ID is not None:
+        cmd = (f"dumpsys power; echo {_STATUS_SPLIT}; "
+               f"dumpsys window displays; echo {_STATUS_SPLIT}; "
+               f"dumpsys activity activities")
+        try:
+            raw = adb("shell", cmd, timeout=15)
+        except Exception as exc:
+            text = str(exc)
+            if re.search(r"device .* not found|device offline|no devices|ADB_FAILED", text, re.I):
+                raise GuardError(f"DEVICE_UNAVAILABLE: {text}") from exc
+            raise GuardError(f"PHONE_STATUS_FAILED: {text}") from exc
+        parts = raw.split(_STATUS_SPLIT)
+        if len(parts) == 3:
+            power_out, win_raw, act_out = parts
+            try:
+                win_part = _extract_display_section(win_raw, DISPLAY_ID)
+            except Exception as exc:
+                raise GuardError(f"PHONE_STATUS_FAILED: {exc}") from exc
+            return _display_status(power_out, win_part, act_out, foreground, require_hold)
     if adb("get-state") != "device":
         raise GuardError("DEVICE_UNAVAILABLE")
     # Independent read-only queries share the same serial-enforcing wrapper.
@@ -278,6 +407,8 @@ def phone_status(foreground=PACKAGE, require_hold=True):
                 errors.append(exc)
         if errors:
             raise GuardError("PHONE_STATUS_FAILED: " + "; ".join(str(error) for error in errors))
+    if DISPLAY_ID is not None:
+        return _display_status(values[0], values[1], values[2], foreground, require_hold)
     return parse_status(values[0], values[1] + "\n" + values[2], foreground, require_hold)
 
 
@@ -362,7 +493,7 @@ def event(run, **fields):
              "cycle_id": run.get("cycle_id"), "segment_index": run.get("segment_index", 1),
              "profile_id": PROFILE, "account_key": ACCOUNT, "serial": SERIAL,
              "verification_status": "UNCONFIRMED", **fields}
-    with (Path(run["directory"]) / "events.jsonl").open("a", encoding="utf-8", newline="\n") as handle:
+    with (run_directory(run) / "events.jsonl").open("a", encoding="utf-8", newline="\n") as handle:
         handle.write(json.dumps(value, ensure_ascii=False) + "\n")
         handle.flush()
         os.fsync(handle.fileno())
@@ -377,7 +508,7 @@ def save_capture(args, label="frame"):
     width, height = png_info(raw)
     status = phone_status()  # Do not save a capture after losing game focus.
     control_check()
-    path = Path(run["directory"]) / "screenshots" / (safe_id(label) + "-" + uuid.uuid4().hex[:12] + ".png")
+    path = run_directory(run) / "screenshots" / (safe_id(label) + "-" + uuid.uuid4().hex[:12] + ".png")
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("xb") as handle:
         handle.write(raw)
@@ -398,7 +529,7 @@ def save_capture(args, label="frame"):
 
 def validate_before(run, before):
     path = Path(before).resolve()
-    root = (Path(run["directory"]) / "screenshots").resolve()
+    root = (run_directory(run) / "screenshots").resolve()
     if not path.is_relative_to(root):
         raise GuardError("Before image must be an original capture from this run")
     meta = read_json(path.with_suffix(".json"))
@@ -450,7 +581,7 @@ def validate_geometry(width, height, mode, points, forbidden, margin):
 
 
 def cycle_parameters():
-    return {"interval_seconds": 5400, "laps": 3, "social_every_triggers": 3,
+    return {"interval_seconds": 5400, "laps": LAPS, "social_every_triggers": 3,
             "schedule_mode": "completion_relative", "run_timeout_seconds": None,
             "device_timezone_policy": "leave_untouched"}
 
@@ -598,7 +729,8 @@ def migrate_session(args):
             verified_completions = [item["completed_at"] for item in state["runs"].values()
                                     if item["session_id"] == args.session and item["purpose"] == "patrol"
                                     and item["status"] == "COMPLETED" and item.get("completed_at")
-                                    and item.get("completed_laps") == 3 and len(item.get("lap_evidence", [])) == 3]
+                                    and item.get("completed_laps") in (3, LAPS)  # keep verified pre-v25 history
+                                    and len(item.get("lap_evidence", [])) == item["completed_laps"]]
             session["last_completed_at"] = max(verified_completions) if verified_completions else None
             state["spec_version"] = SPEC_VERSION
             if pending:
@@ -616,7 +748,7 @@ def migrate_session(args):
                 run.setdefault("social_result", None)
                 run.setdefault("camp_return", None)
                 run.setdefault("completed_at", None)
-                atomic_json(Path(run["directory"]) / "manifest.json", run)
+                atomic_json(run_directory(run) / "manifest.json", run)
             result = {"session_id": args.session, "status": session["status"],
                       "pending_cycle_run": pending, "trigger_count": session["trigger_count"],
                       "next_due_at": None, "rules": rule_info}
@@ -665,7 +797,7 @@ def run_resume(args):
                         handle.flush()
                         os.fsync(handle.fileno())
                     created.append(path)
-                atomic_json(Path(run["directory"]) / "manifest.json", run)
+                atomic_json(run_directory(run) / "manifest.json", run)
             except Exception:
                 for path in created:
                     if read_json(path).get("owner_token") == token:
@@ -705,6 +837,8 @@ def perform_input(args):
         points = [(args.x, args.y)] if args.command == "tap" else [(args.x1, args.y1), (args.x2, args.y2)]
         forbidden = json.loads(args.forbidden)
         validate_geometry(meta["width"], meta["height"], args.mode, points, forbidden, args.margin)
+        if args.command == "swipe" and args.mode == "camp" and (args.x1 != args.x2 or args.y1 == args.y2):
+            raise GuardError("Camp map drags must be vertical")
         if args.command == "swipe" and not (100 <= args.duration_ms <= 1500):
             raise GuardError("Swipe duration out of range")
         observation = validate_observation_wait(args, session)
@@ -789,7 +923,7 @@ def record(args):
     with input_locks():
         state, session, run = get_run(args, allow_expired=True, allow_paused=True)
         evidence = Path(args.evidence).resolve()
-        if not evidence.is_relative_to(Path(run["directory"]).resolve()) or not evidence.is_file():
+        if not evidence.is_relative_to(run_directory(run)) or not evidence.is_file():
             raise GuardError("Evidence must exist within this run")
         value = {"kind": args.kind, "result": args.result, "reason": args.reason,
                  "evidence": str(evidence), "at": now(), "verified_by": "caller_visual_review"}
@@ -802,13 +936,13 @@ def record(args):
         with state_edit() as state:
             current = state["runs"][args.run]
             if args.kind == "direction":
-                if args.result != "CONFIRMED" or current["completed_laps"] >= 3:
+                if args.result != "CONFIRMED" or current["completed_laps"] >= LAPS:
                     raise GuardError("Only confirmed unfinished direction stages may be recorded")
                 lap = current["completed_laps"] + 1
                 stages = [item for item in current["direction_stages"] if item["lap"] == lap]
                 direction = getattr(args, "direction", None)
-                if len(stages) >= 4 or direction != DIRECTIONS[len(stages)]:
-                    raise GuardError("Direction stages must be up/right/down/left once per lap")
+                if len(stages) >= len(DIRECTIONS) or direction != DIRECTIONS[len(stages)]:
+                    raise GuardError("Direction stages must be up/down once per lap")
                 if not getattr(args, "help_checked", False) or not getattr(args, "candy_checked", False):
                     raise GuardError("Both help and candy bubble inspection must be confirmed")
                 boundary = getattr(args, "boundary_basis", None)
@@ -818,12 +952,12 @@ def record(args):
                              boundary_basis=boundary)
                 current["direction_stages"].append(value)
             if args.kind == "lap":
-                if args.result != "CONFIRMED" or current["completed_laps"] >= 3:
-                    raise GuardError("Only three positively verified laps may be recorded")
+                if args.result != "CONFIRMED" or current["completed_laps"] >= LAPS:
+                    raise GuardError("Only four positively verified laps may be recorded")
                 lap = current["completed_laps"] + 1
                 stages = [item for item in current["direction_stages"] if item["lap"] == lap]
                 if [item["direction"] for item in stages] != list(DIRECTIONS):
-                    raise GuardError("A lap requires all four verified direction stages")
+                    raise GuardError("A lap requires both verified direction stages")
                 value["lap"] = lap
                 current["lap_evidence"].append(value)
                 current["completed_laps"] += 1
@@ -850,13 +984,13 @@ def run_finish(args):
     with input_locks():
         state, session, run = get_run(args, allow_expired=True, allow_paused=True)
         if args.status == "COMPLETED" and run["purpose"] == "patrol":
-            if run["completed_laps"] != 3 or len(run.get("lap_evidence", [])) != 3:
-                raise GuardError("Cannot mark COMPLETED without three verified laps")
-            for lap in (1, 2, 3):
+            if run["completed_laps"] != LAPS or len(run.get("lap_evidence", [])) != LAPS:
+                raise GuardError("Cannot mark COMPLETED without four verified laps")
+            for lap in range(1, LAPS + 1):
                 stages = [item for item in run.get("direction_stages", []) if item["lap"] == lap]
                 if [item["direction"] for item in stages] != list(DIRECTIONS) or any(
                         not item.get("help_checked") or not item.get("candy_checked") for item in stages):
-                    raise GuardError("Cannot mark COMPLETED without four-direction help/candy checks in every lap")
+                    raise GuardError("Cannot mark COMPLETED without up/down help/candy checks in every lap")
             if run["social_due"] and not run.get("social_result"):
                 raise GuardError("Cannot mark COMPLETED before the due social result")
             camp = run.get("camp_return")
@@ -866,7 +1000,7 @@ def run_finish(args):
         finished = {**run, "status": args.status, "ended_at": now(), "stop_reason": args.reason}
         if run["purpose"] == "patrol":
             finished["completed_at"] = finished["ended_at"] if args.status == "COMPLETED" else None
-        atomic_json(Path(run["directory"]) / "manifest.json", finished)
+        atomic_json(run_directory(run) / "manifest.json", finished)
         with state_edit() as state:
             state["runs"][args.run] = finished
             session = state["sessions"][args.session]

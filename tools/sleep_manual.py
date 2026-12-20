@@ -37,11 +37,14 @@ class ManualRecovery:
         self.clock = clock
 
     def _phase(self, phase, **details):
-        with self.engine._update() as (_, checkpoint, __, ___):
-            checkpoint.setdefault("manual_recovery", {}).update(phase=phase, **details)
+        if getattr(self.engine, "cycle_id", None) or not hasattr(self.engine, "start_recovery"):
+            with self.engine._update() as (_, checkpoint, __, ___):
+                checkpoint.setdefault("manual_recovery", {}).update(phase=phase, **details)
+        else:
+            self.engine.start_recovery.setdefault("manual_recovery", {}).update(phase=phase, **details)
         message = {"WAITING": "疑似人工操作，停止觸控並等待固定 120 秒",
                    "VERIFYING": "120 秒已到，重新確認目前畫面與控制權",
-                   "RETURNING": "畫面已穩定，核對安全退出方式及最遠視角",
+                   "RETURNING": "畫面已穩定，核對安全退出方式及預設鏡頭",
                    "RESUMED": "已恢復營地與鏡頭，接續原巡場進度",
                    "BLOCKED": "無法安全恢復，保留進度並停止觸控"}[phase]
         self.phone.record(message)
@@ -49,6 +52,8 @@ class ManualRecovery:
 
     def _wait_window(self, reason, window):
         self.phone.manual_wait = True
+        if window > 1:
+            self._protect_window()
         started = self.clock()
         deadline = started + MANUAL_WAIT_SECONDS
         self._phase("WAITING", reason=reason, window=window,
@@ -62,6 +67,10 @@ class ManualRecovery:
                 break
             self.phone.wait(min(5.0, left))
             self.phone.status(require_hold=False)
+        if hasattr(self.engine, "on_manual_wait_finished"):
+            self.engine.on_manual_wait_finished()
+        if hasattr(self.phone, "end_manual"):
+            self.phone.end_manual()
         self._phase("VERIFYING", remaining_seconds=0.0,
                     elapsed_seconds=self.clock() - started)
 
@@ -80,7 +89,13 @@ class ManualRecovery:
             state = "STABLE" if page_stable(frame1, frame2) else "UNKNOWN"
         return state, (frame1, view1, frame2, view2)
 
+    def _protect_window(self):
+        if hasattr(self.phone, "protect_manual"):
+            dialog = getattr(self.engine, "error_001100_state", {}).get("active", False)
+            self.phone.protect_manual(MANUAL_WAIT_SECONDS, dialog)
+
     def run(self, reason):
+        self._protect_window()  # Persist before checkpointing or any interruptible wait.
         self.engine.enter_manual_wait(str(reason))
         self.phone.manual_wait = True
         try:
@@ -118,6 +133,11 @@ class ManualRecovery:
                         self.phone.manual_wait = True
                     if outcome == "REWAIT":
                         break
+                    if outcome == "HANDOFF_REENTRY":
+                        self.engine.handoff_manual_reentry()
+                        self._phase("RESUMED")
+                        self.phone.manual_wait = False
+                        return
                     if outcome == "READY":
                         self.engine.complete_manual_recovery()
                         self._phase("RESUMED")
@@ -139,6 +159,11 @@ class ManualRecovery:
                             self.phone.manual_wait = True
                         if outcome == "REWAIT":
                             break
+                        if outcome == "HANDOFF_REENTRY":
+                            self.engine.handoff_manual_reentry()
+                            self._phase("RESUMED")
+                            self.phone.manual_wait = False
+                            return
                         if outcome == "UNKNOWN":
                             raise EngineBlocked("MANUAL_RECOVERY_UNKNOWN：沒有已辨識的安全退出方式")
                         if outcome == "READY":
