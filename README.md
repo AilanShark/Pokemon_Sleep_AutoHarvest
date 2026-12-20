@@ -1,12 +1,18 @@
-# Pokémon Sleep 自動巡場收穫程式（Pokemon_Sleep_AutoHarvest）
+# Pokémon Sleep AutoHarvest（直立視窗版）
 
 在 Windows 上透過 **ADB** 操作 Android 模擬器（MuMu）或實體手機上的 Pokémon Sleep，自動完成**營地巡視、幫忙／糖果氣泡採集、樹果與食材回收**，並具備異常偵測與有限次數的自動復原。正式運作不需要任何 AI，只需要 Python 3.12、ADB 與本專案檔案。
 
-> 對應程式版本 `2026-12-01-claude-v17x`、規則 `AGENTS.md` SPEC_VERSION 0.3。完整說明請見同目錄的 [`使用手冊.txt`](使用手冊.txt)（內容與本頁一致）。
+> 對應程式版本 `2026-12-01-claude-v17x`、規則 `AGENTS.md` SPEC_VERSION 0.3。完整說明請見同目錄的 [`使用手冊.txt`](使用手冊.txt)。
 >
 > ⚠️ 本程式為個人製作的**非官方**自動化工具。使用前請自行評估遊戲服務條款與帳號風險，後果由使用者自行承擔。
 
 ---
+
+## 直立版目前狀況
+
+- 本分支說明的是公開直立版 `2026-12-01-claude-v17x`。這是本分支的程式版本，不代表後續開發中的版本。
+- 在 MuMu 直立視窗或已校準的實體手機上運作。從左下角開始，固定縮至最遠，每循環 3 圈，順時針「上 → 右 → 下 → 左」。首次設定、啟動方式和已知限制請依下方手冊。
+- 若要使用 16:10 橫向全螢幕、四圈垂直巡場及首次設定精靈，請前往 [Landscape 分支](https://github.com/AilanShark/Pokemon_Sleep_AutoHarvest/tree/landscape)。兩版腳本及設定不要混用。
 
 ## 目錄
 
