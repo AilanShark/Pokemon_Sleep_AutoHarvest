@@ -38,27 +38,11 @@ The console and the setup wizard are in Traditional Chinese. Menu keys and messa
 
 ## 2. Installation
 
-1. Download the project (GitHub **Code → Download ZIP**, or the FullScreen ZIP on the Releases page). Extract it and put the `fullscreen` folder where you like, for example `D:\PMSleep\fullscreen`. Paths with Chinese characters or spaces are fine.
-2. In the `fullscreen` folder, Shift + right-click an empty area and choose "Open in Terminal" (or "Open PowerShell window here").
-3. Remove the Windows "downloaded file" block (the setup wizard also handles the OCR script):
+1. Download the [v1.0.0 landscape ZIP](https://github.com/AilanShark/Pokemon_Sleep_AutoHarvest/releases/tag/fullscreen-v1.0.0), extract it and open the folder containing `setup.ps1`. If you downloaded the entire repository ZIP, use its `fullscreen/` folder, not the portrait edition at the root.
+2. Open Windows PowerShell in that folder and run first-time setup (section 4). The wizard checks dependencies and offers to install missing packages. You can also run `py -3.12 -m pip install -r requirements.txt` yourself.
+3. For shortcuts, run `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\make_shortcuts.ps1`. It creates Setup, Open Console and Foreground Patrol shortcuts in this folder. Re-create them if you move the folder.
 
-   ```powershell
-   Get-ChildItem -Recurse | Unblock-File
-   ```
-
-4. Run the setup wizard (section 4). It checks the Python packages and offers to install missing ones. You can also install them first:
-
-   ```powershell
-   py -3.12 -m pip install -r requirements.txt
-   ```
-
-5. Create shortcuts inside the `fullscreen` folder:
-
-   ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\make_shortcuts.ps1
-   ```
-
-   This creates "首次設定" (setup), "開啟控制台" (open console) and "前景啟動巡場" (foreground patrol). Run it again after moving the folder.
+You do not need to unblock the entire folder. The launch scripts handle the download mark on the OCR script; do not change your system execution policy.
 
 > On Windows 11, right-click → "Run with PowerShell" does not bypass the execution policy and closes immediately under the default policy. Use the shortcuts or the `powershell -NoProfile -ExecutionPolicy Bypass -File ...` commands above. This project never changes the system execution policy.
 
@@ -129,7 +113,7 @@ The main screen shows only the current status and a short note, for example:
 | 6 | Open today's run folder. |
 | 7 | Open the dialog and anomaly screenshot folder. |
 | 8 | Open the user guide (Traditional Chinese). |
-| 9 | Read-only diagnosis: connects, takes one screenshot and recognises the camp without sending input. Not recommended while the background program runs. |
+| 9 | No-input diagnosis: connects, runs startup checks and captures a frame without tapping or dragging the game. Startup checks can still initialize the game display or Android compatibility settings. Use only while patrol is stopped. |
 | D | Details: opens a separate window with the full information (section 6). |
 | S | First-run setup / reconfigure. Not available while the background program runs. |
 | R | Refresh. |
@@ -181,7 +165,7 @@ Double-click "前景啟動巡場" or run `start.ps1`: the log shows in the windo
 
 ### Supervisor
 
-- When the patrol ends because of a program error, crashes, or its heartbeat is not updated for 600 s, the supervisor waits a fixed 30 s (time already spent in a no-touch window is deducted) and restarts it with `--resume`, without a count limit. Cases related to manual input wait a fixed 120 s.
+- The supervisor uses a 30-second cooldown for ordinary program errors or hangs, a fixed 120-second no-input wait for suspected manual input, and 60/120/180-second backoff for safety or fingerprint rechecks. Individual stages still have retry limits. User pauses and stops are not overridden.
 - A user stop (Q, Ctrl+C, STOP) is never restarted, and a manual pause (P, PAUSE) is never lifted automatically.
 - Only one program may control the emulator on a PC: if a patrol or supervisor from another folder is running, the launcher refuses to start.
 
@@ -190,8 +174,7 @@ Double-click "前景啟動巡場" or run `start.ps1`: the log shows in the windo
 ### Patrol
 
 - **Four laps per cycle, with vertical movement only.** A lap starts and ends at the camp centre: centre → top edge → centre → bottom edge → centre. Viewed from the top edge, the repeating path is top → centre → bottom → centre → top. Initial positioning does not count as a lap. A lap counts only after returning to the centre and verifying that stop.
-- **Zoom is calibrated for the current camp; it is not always set to the widest view.** The patrol uses a verified anti-rebound zoom where applicable. Otherwise it confirms the default camera or establishes a usable local view from current frames. If a skill changes the zoom or the camera springs back, the patrol waits for a stable view and repositions before continuing. Unverified edges do not count toward a lap.
-- **For example:** In the tested setup, Greengrass Isle can be patrolled vertically at its default zoom without routine zoom changes. Taupe Hollow can use an anti-rebound zoom when matching calibration is available.
+- Uses fixed terrain to verify zoom, horizontal alignment and endpoints. Moving shadows, leaves and camera rebound do not establish movement. In the tested setup, Greengrass Isle can use the default zoom; Taupe Hollow can use an anti-rebound zoom only with matching calibration. After a skill or transition moves the camera, the program waits for a stable view and repositions without reusing invalid coordinates.
 
 Drags use the same X for the start and end points, and turning requires real edge evidence. The next cycle starts automatically.
 
@@ -199,24 +182,22 @@ Drags use the same X for the start and end points, and turning requires real edg
 
 ### Helping, candy and drops
 
-- Taps the helper's body to trigger a help; after a help it taps two horizontal rows under the helper, and after a main skill it waits for the screen to settle and taps again.
-- After the rows it collects the remaining berries and ingredients one by one. Candy bubbles do not get rows.
+- Identifies which helper owns a bubble and taps the helper rather than the bubble itself. After a help it collects with two horizontal rows of verified taps, then checks fresh frames for leftover drops. After a main skill moves the view, it waits and repositions first. Candy bubbles do not trigger the two rows. It defers obscured or uncertain targets rather than tapping blindly.
 
 ### Ingredient bag and sale
 
-- Sells only when ingredients really cannot be collected, or a main skill is blocked by a full bag.
-- Each sale is 11 of one ingredient: the one you hold the most of that is confirmed not to be Slowpoke Tail (ties follow the on-screen order). In the sale dialog it starts from 1, presses "+10" once and checks 11. Slowpoke Tail is never sold.
-- After a sale it returns to the camp even if the bag is still full and sells again the next time collection is blocked. The transaction journal prevents duplicate sales.
-- The fixed 11 per sale is built in and has no setting, so the sale amount always matches its checks.
+- Sells only when a full or over-capacity bag blocks pickup, or a clear prompt says the bag blocked a main skill. Reads capacity as X/Y rather than assuming 800. Each sale is 11 units, excludes Slowpoke Tail, and checks quantity and the difference in holdings. Unclear transactions are reconciled rather than resent.
+- From the holdings-sorted list, chooses a verified non-tail ingredient with at least 11 units. Usually it starts at 1 and presses “+10” once; the final screen still has to show 11 and a matching difference. The local pre-sale notification must also be confirmed, or the sale is cancelled.
+- Handles one sale per event and returns to camp. A new sale requires another confirmed blockage. The quantity is not configurable.
 
 ### Research with friends
 
-- Due at 00, 04, 08, 12, 16 and 20 Taiwan time (UTC+8) every day and run at a safe moment, regardless of the PC's time zone.
-- No Windows Task Scheduler entry is needed; it runs while the background program runs.
+- Due daily at 00, 04, 08, 12, 16 and 20 Taiwan time. Processes the latest due slot when safe, collects existing rewards, and does not manage friends or claim a recorded receipt twice. It can close a verified list of Ingredient Ticket S rewards already received; it never spends a ticket.
+- At most three attempts per slot, at least 120 seconds apart; no Windows Task Scheduler job is needed.
 
 ### Reload the camp through the Pokémon page
 
-- In the background, if the previous cycle left drops that were not confirmed collected, it returns to the camp through the bottom-left "寶可夢" (Pokémon) page at most once every 30 minutes so the game reloads the drops.
+- With automatic reload enabled, the program can return through the bottom-left Pokémon page when conditions are met, including to reload unconfirmed drops. A separate verified recovery path can restore the default camera if persistent main-skill zoom blocks station patrol. It does not open the page every lap or on every rebound.
 - On by default (same as the original). You can turn it off in the setup wizard; it is stored as `pokemon_reload_auto` in `patrol_data\config\user_settings.json`.
 
 ### Start options (advanced)
@@ -225,7 +206,7 @@ Drags use the same X for the start and end points, and turning requires real edg
 |---|---|
 | `--resume` | Continue the unfinished cycle. |
 | `--cycles N` | Stop after N cycles (default: unlimited). |
-| `--diagnose` | Read-only diagnosis, then exit. |
+| `--diagnose` | Run the no-input diagnostic and exit (see option 9 in section 5). |
 | `--pokemon-reload-auto` | Enable reloading the camp through the Pokémon page (the background launcher adds it according to your setting). |
 
 In the foreground you can add them after `start.ps1`, for example `.\start.ps1 --cycles 1`.
@@ -269,7 +250,7 @@ Notes:
 |---|---|
 | Window closes immediately | Use the shortcuts or `powershell -NoProfile -ExecutionPolicy Bypass -File ...`. |
 | 尚未完成首次設定，未啟動 (setup not complete) | Run `setup.ps1` or console option S. |
-| `Runtime absent; use init` | The state file is missing. Run `setup.ps1` again, or `py -3.12 tools\patrol_guard.py init --session cmd --authorization "本機自動巡場"`. |
+| `Runtime absent; use init` | The state file is missing. Stop normally, then run `setup.ps1` or console option S so the wizard initializes it. Do not use the portrait edition's manual `patrol_guard.py init` workflow. |
 | Another automation program is running | Only one copy per PC. Stop the other one first. |
 | `ADB_NOT_FOUND` | Extract platform-tools into `fullscreen\platform-tools\`, or enter the adb.exe path in setup. |
 | `MUMU_PORT_NOT_READY`, `ADB_NOT_CONNECTED` | The MuMu instance is not running or still booting. The program waits up to 180 s after it starts. |
@@ -279,19 +260,19 @@ Notes:
 | `LANDSCAPE_UNVERIFIED` | The game display is not 16:10 landscape. The program retries within limits; it never changes Display 0, so check MuMu's settings. |
 | `EMULATOR_GRAPHICS_UNAVAILABLE` | The emulator's graphics service is gone. Restart the instance in MuMu's multi-instance manager. |
 | `UNSUPPORTED_CAMP_SCENE` | The camp interface was recognised but the terrain is not calibrated (new island or game version). No touches are sent. |
-| `RULES_CHANGED` | `AGENTS.md` was changed or lost its version line or end marker. Restore it; edit it only while stopped. |
+| `RULES_CHANGED` | The rule file changed during a run, or its required header or footer is missing. Stop with option 4 and verify the file. If the rules were updated, choose option 1 for a new cycle instead of forcing an old checkpoint to resume. |
 | OCR fails, buttons not found | Make sure Traditional Chinese Windows OCR is installed and the game is in Traditional Chinese. |
 | Keeps waiting 120 s | The program detected manual input. Do not touch the emulator while it runs in the background; pause with option 3 first. |
-| Antivirus ends the program | Some antivirus products may flag python.exe automation as suspicious. If needed, add Python and this folder to your trusted list yourself (the program never changes antivirus settings). |
+| Antivirus stops the program | Check the antivirus event, the flagged file and its release source first. Do not disable antivirus or add a blanket exception for Python. |
 
-When reporting a problem, attach the matching `summary.txt` from `patrol_data\runs\<date>\` and the stop reason, with personal data removed.
+When reporting a problem, share the error code and a redacted excerpt of `summary.txt`. Do not upload full state files, logs or screenshots.
 
 ## 11. Testing on another PC
 
 1. Check the preparation items in section 1 and copy this folder to the new PC (do not copy personal data such as `patrol_data\state\`, `patrol_data\runs\` or `devices.json`).
-2. Unblock the files as in section 2 and run the setup wizard. Resolve every open problem it reports first.
+2. Run the setup wizard and resolve all issues it reports.
 3. Run `setup.ps1 --check` and confirm "全部通過" (all passed).
-4. Open the game on the camp screen, choose console option 9 (read-only diagnosis) and confirm it shows "營地 True" (camp True).
+4. Open the game on the camp screen and choose option 9 for no-input diagnosis. Check both “營地 True” (camp detected) and the scene status: `UNSUPPORTED_CAMP_SCENE` is not a successful patrol check.
 5. Choose option 1 to start in the background. The main screen should change to "運行中" (running); open D and check that the device, steps and inputs increase.
 6. Try option 3 to pause and 3 again to resume, then 4 to stop; the status should change to "人工等待中", "運行中" and "已停止".
 7. Watch at least one full cycle (4 laps) before running for a long time.

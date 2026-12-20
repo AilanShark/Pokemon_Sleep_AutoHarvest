@@ -39,7 +39,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 
 - The wizard lists the devices and asks for a number. The user must choose the device; an agent must not guess one on their behalf.
 - Check only, without writing: `setup.ps1 --check`. Exit code 0 means everything passed; 1 means there are open problems (listed in the output).
-- The wizard only reads from the device and writes this folder's settings; it never taps the game.
+- Setup reads the MuMu instance you select and writes this folder's configuration and initial state. It can connect an unconnected ADB port with your approval. It does not launch or touch the game. `--check` only checks the environment and existing setup.
 
 ## 4. Start, pause and stop
 
@@ -51,7 +51,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 | Pause / resume | Console option 3, or `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\control_background.ps1 -Action pause` |
 | Stop normally | Console option 4, or `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\control_background.ps1 -Action stop` |
 | Foreground run | `powershell -NoProfile -ExecutionPolicy Bypass -File .\start.ps1` (P pauses, Q stops) |
-| Read-only diagnosis | Console option 9 (while the program is stopped) |
+| No-input diagnosis | No-input diagnosis: connects, runs startup checks and captures a frame without tapping or dragging the game. Startup checks can still initialize the game display or Android compatibility settings. Use only while patrol is stopped. |
 
 Rules:
 
@@ -79,16 +79,17 @@ Rules:
 
 1. Read the heartbeat `state` and `reason`, then the last lines of the latest `summary.txt`.
 2. Use the error table in `docs\USER_GUIDE.en.md` section 10. Common ones: `MUMU_PORT_NOT_READY` (emulator not running), `DEVICE_MISMATCH` (wrong instance; run setup again), `Runtime absent; use init` (run setup.ps1 again), `LANDSCAPE_UNVERIFIED` (game display is not 16:10 landscape).
-3. Temporary errors (load timeouts, unknown screens and so on) resume by themselves after 30 seconds, and the supervisor restarts the patrol automatically; the agent does not need to restart anything.
+3. The supervisor uses a 30-second cooldown for ordinary program errors or hangs, a fixed 120-second no-input wait for suspected manual input, and 60/120/180-second backoff for safety or fingerprint rechecks. Individual stages still have retry limits. User pauses and stops are not overridden.
 4. To change the code, stop the program first, follow the development rules in `AGENTS.md` section 10, and run the offline tests (`docs\USER_GUIDE.en.md` section 9).
 
 ## 7. What the program does and does not do
 
 | Feature | Status | Notes |
 |---|---|---|
-| Camp harvest (helping, candy, berries, ingredients) | Implemented | Image recognition and taps by the program, including collection after main skills and leftover drops. |
-| Selling ingredients when the bag is full | Implemented | Only when collection is really blocked or a main skill is blocked; 11 of the most-held ingredient that is not Slowpoke Tail each time. |
-| Research with friends | Implemented | Fixed slots at 00, 04, 08, 12, 16, 20 Taiwan time, scheduled inside the program. |
+| Vertical camp patrol | Implemented | Centre → top → centre → bottom → centre; four verified laps per cycle. Zoom is calibrated for the current camp. |
+| Camp harvest | Implemented | Identifies which helper owns a bubble and taps the helper rather than the bubble itself. After a help it collects with two horizontal rows of verified taps, then checks fresh frames for leftover drops. After a main skill moves the view, it waits and repositions first. Candy bubbles do not trigger the two rows. It defers obscured or uncertain targets rather than tapping blindly. |
+| Selling ingredients when the bag is full | Implemented | Sells only when a full or over-capacity bag blocks pickup, or a clear prompt says the bag blocked a main skill. Reads capacity as X/Y rather than assuming 800. Each sale is 11 units, excludes Slowpoke Tail, and checks quantity and the difference in holdings. Unclear transactions are reconciled rather than resent. |
+| Research with friends | Implemented | Due daily at 00, 04, 08, 12, 16 and 20 Taiwan time. Processes the latest due slot when safe, collects existing rewards, and does not manage friends or claim a recorded receipt twice. It can close a verified list of Ingredient Ticket S rewards already received; it never spends a ticket. |
 | Error dialogs, recovery and supervisor restart | Implemented | See `AGENTS.md` section 8. |
 | Automatic cooking (three meals, custom recipes, extra ingredients) | Not implemented | Possible future work; the user cooks by hand for now. |
 | Automatic team building / team changes | Not implemented | Possible future work. |

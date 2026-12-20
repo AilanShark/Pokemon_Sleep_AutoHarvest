@@ -6,30 +6,18 @@ Automates Pokémon Sleep running in the MuMu emulator on Windows, through ADB. I
 
 > This is an unofficial tool made by an individual. It is not affiliated with, endorsed by, or a partner of Nintendo, Creatures, GAME FREAK, The Pokémon Company or SELECT BUTTON. Using automation may violate the game's terms of service. Use it at your own risk.
 
-## How it differs from the portrait edition
+## Scope
 
-This `fullscreen/` folder is a separate edition that sits next to the "portrait window" edition at the repository root. The two do not depend on each other.
-
-| Item | Portrait edition (repository root) | FullScreen edition (this folder) |
-|---|---|---|
-| Game screen | MuMu portrait window (1440×3440) or a phone | MuMu game display, 16:10 landscape full screen |
-| Patrol | 3 laps per cycle: up, right, down, left | Vertical only, 4 laps per cycle, counted at the centre |
-| Setup | Edit `devices.json` by hand, run `patrol_guard.py init` | First-run setup wizard detects and writes the settings |
-| Launch | `start.cmd`, `控制台.cmd` | `控制台.ps1` (console), `start.ps1` |
-| Supervision and recovery | At most 3 consecutive Resets | Program errors resume after a fixed 30 s; the supervisor restarts without a count limit |
-| Research with friends | Once after 3 hours of patrol per launch | Fixed slots at 00, 04, 08, 12, 16, 20 Taiwan time |
-| Ingredient sale | After a full inventory check, 11 items once per full-bag event | 11 items each time collection is blocked; supports over-capacity `X/Y` |
-| Console | One screen with all information | Main screen shows only the status; details open in a separate window |
+This guide covers **v1.0.0 of the landscape edition** in `fullscreen/` (program baseline `v35e06`). The portrait edition has a separate [portrait branch](https://github.com/AilanShark/Pokemon_Sleep_AutoHarvest/tree/portrait). Do not mix scripts, configuration or logs across editions.
 
 ## Features
 
 - Vertical patrol: calibrates the camera for the current camp and checks the map edges; runs four laps per cycle and starts the next cycle automatically.
-- Helping and candy bubbles: confirms which helper owns a bubble, then taps the helper's body. After a help, it taps two horizontal rows under the helper to collect drops; after a main skill it waits for the screen to settle and taps again.
-- Drops: after the rows, it finds and taps the remaining berries and ingredients one by one.
-- Ingredient bag: when ingredients can no longer be collected, or a main skill is blocked by a full bag, it sells 11 of the ingredient you hold the most of that is not Slowpoke Tail. A transaction journal prevents duplicate sales; an unclear result is audited, never resent.
-- Research with friends: claims existing rewards at fixed time slots.
-- Known events: Snorlax rank-up, info dialogs, connection errors, back-to-title errors (including the 001100 login-conflict guard), and relaunching the game after a crash or freeze.
-- Safety: on suspected manual input it stops touching for a fixed 120 seconds; a P pause never resumes by itself; only one automation program may control the emulator on a PC.
+- Helping, candy and drops: Identifies which helper owns a bubble and taps the helper rather than the bubble itself. After a help it collects with two horizontal rows of verified taps, then checks fresh frames for leftover drops. After a main skill moves the view, it waits and repositions first. Candy bubbles do not trigger the two rows. It defers obscured or uncertain targets rather than tapping blindly.
+- Ingredient bag: Sells only when a full or over-capacity bag blocks pickup, or a clear prompt says the bag blocked a main skill. Reads capacity as X/Y rather than assuming 800. Each sale is 11 units, excludes Slowpoke Tail, and checks quantity and the difference in holdings. Unclear transactions are reconciled rather than resent.
+- Research with friends: Due daily at 00, 04, 08, 12, 16 and 20 Taiwan time. Processes the latest due slot when safe, collects existing rewards, and does not manage friends or claim a recorded receipt twice. It can close a verified list of Ingredient Ticket S rewards already received; it never spends a ticket.
+- Recovery: handles known notices, connection errors, Snorlax rank-ups and game crashes. The supervisor uses a 30-second cooldown for ordinary program errors or hangs, a fixed 120-second no-input wait for suspected manual input, and 60/120/180-second backoff for safety or fingerprint rechecks. Individual stages still have retry limits. User pauses and stops are not overridden.
+- Safety: uses only the MuMu instance selected during setup. It checks fresh frames and excluded areas before touching the game. Only one copy may control the emulator on a PC.
 - Console: the main screen shows only the current status; press D to open a separate details window (PIDs, device, version, patrol progress, recent sale, research, and more).
 
 ### Camp patrol
@@ -74,7 +62,7 @@ Step-by-step instructions: [docs/USER_GUIDE.en.md](docs/USER_GUIDE.en.md).
    powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
    ```
 
-   The setup wizard checks Python, the packages and OCR, finds adb.exe, lists the available emulators for you to choose from, and writes `patrol_data\config\devices.json`. It only reads from the device; it never taps the game.
+   Setup reads the MuMu instance you select and writes this folder's configuration and initial state. It can connect an unconnected ADB port with your approval. It does not launch or touch the game. `--check` only checks the environment and existing setup.
 2. Create shortcuts (double-click them afterwards):
 
    ```powershell
@@ -83,7 +71,7 @@ Step-by-step instructions: [docs/USER_GUIDE.en.md](docs/USER_GUIDE.en.md).
 
 3. Open the game in the emulator and stay on the camp screen. Double-click "開啟控制台" (Open console) and choose **1** to start in the background.
 
-Choose **D** for details, **3** to pause or resume, **4** to stop normally.
+Use **D** for details, **L** for the live log, **3** to pause/resume, and **4** to stop normally. Stop first, then choose **S** to change the device or rerun setup.
 
 ## Documents
 
@@ -104,5 +92,5 @@ The game screenshots, icons and names in `images\`, `data\` and `patrol_data\dat
 - Verified only on MuMu, 16:10 landscape and the Traditional Chinese interface. A game update may require recalibration of screens or samples.
 - The anti-rebound zoom requires a compatible calibration. If the camera or an edge cannot be verified, the patrol does not force movement or count a lap.
 - One emulator at a time; you cannot run two copies of this program on the same PC.
-- No automatic cooking, team building, daily gifts or sleep features.
+- No automatic cooking, team or island changes, daily gifts, item use, spending, sleep tracking or sleep research. These remain manual.
 - Long continuous runs need to be verified in your own environment.
