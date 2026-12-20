@@ -1,5 +1,25 @@
 # Pokémon Sleep 自動巡場收穫程式（Pokemon_Sleep_AutoHarvest）
 
+## 和直立視窗版的差別
+
+**要使用橫向版？** 請看 [橫向版 README](fullscreen/README.md)，或到 [v1.0.0 Release](https://github.com/AilanShark/Pokemon_Sleep_AutoHarvest/releases/tag/fullscreen-v1.0.0) 下載橫向版專用 ZIP。兩版各自獨立，請勿混用啟動腳本、裝置設定或執行紀錄。
+
+| 項目 | [直立視窗版（Portrait）](https://github.com/AilanShark/Pokemon_Sleep_AutoHarvest/tree/portrait) | [全螢幕橫向版（Landscape）](fullscreen/README.md) |
+|---|---|---|
+| 遊戲畫面 | MuMu 直立視窗（驗證環境 1440×3440）或實體手機 | MuMu 內獨立的 16:10 橫向遊戲顯示器 |
+| 巡場 | 每循環 3 圈，順時針「上 → 右 → 下 → 左」 | 每循環 4 圈，只沿垂直軸移動：「中 → 上 → 中 → 下 → 中」，回到中心並核對才計一圈 |
+| 鏡頭 | 縮至最遠，從左下角開始 | 依當前營地校正倍率，不固定縮至最遠 |
+| 首次設定 | 手動編輯 `devices.json`，使用 `patrol_guard.py init` | 執行 `setup.ps1`，在精靈中選擇 MuMu 實例 |
+| 啟動 | `start.cmd`、`控制台.cmd` | `start.ps1`、`控制台.ps1` |
+| 異常復原 | 監督程序連續最多 3 次 Reset | 一般程式異常冷卻 30 秒；疑似人工操作停手 120 秒；安全複查另有退避規則 |
+| 社群研究 | 每次啟動後累積 3 小時有效巡場，於完成巡場後執行一次 | 臺灣時間每日 00、04、08、12、16、20 時到期，在安全空檔處理 |
+| 食材出售 | 核對完整庫存；同一滿包事件出售 11 個一次 | 確認食材因滿額或超額受阻才出售；每筆 11 個，讀取實際容量 `X/Y` |
+| 控制台 | 單頁顯示狀態與資訊 | 主畫面顯示狀態，按 **D** 另開詳細資訊，按 **L** 看即時紀錄 |
+
+## 直立視窗版使用說明
+
+以下原有說明僅適用於**直立版**。使用橫向版請依 [fullscreen 文件](fullscreen/README.md) 操作。
+
 在 Windows 上透過 **ADB** 操作 Android 模擬器（MuMu）或實體手機上的 Pokémon Sleep，自動完成**營地巡視、幫忙／糖果氣泡採集、樹果與食材回收**，並具備異常偵測與有限次數的自動復原。正式運作不需要任何 AI，只需要 Python 3.12、ADB 與本專案檔案。
 
 > 對應程式版本 `2026-12-01-claude-v17x`、規則 `AGENTS.md` SPEC_VERSION 0.3。完整說明請見同目錄的 [`使用手冊.txt`](使用手冊.txt)（內容與本頁一致）。
