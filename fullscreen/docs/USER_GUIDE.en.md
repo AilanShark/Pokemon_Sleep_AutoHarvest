@@ -189,8 +189,13 @@ Double-click "前景啟動巡場" or run `start.ps1`: the log shows in the windo
 
 ### Patrol
 
-- Each start checks the default camera, zoom and horizontal centre, first finds the bottom edge (not counted as a lap), then counts top-to-bottom as one lap, 4 laps per cycle, and continues with the next cycle.
-- Drags are vertical only, with the same X for the start and end points; turning needs real edge evidence.
+- **Four laps per cycle, with vertical movement only.** A lap starts and ends at the camp centre: centre → top edge → centre → bottom edge → centre. Viewed from the top edge, the repeating path is top → centre → bottom → centre → top. Initial positioning does not count as a lap. A lap counts only after returning to the centre and verifying that stop.
+- **Zoom is calibrated for the current camp; it is not always set to the widest view.** The patrol uses a verified anti-rebound zoom where applicable. Otherwise it confirms the default camera or establishes a usable local view from current frames. If a skill changes the zoom or the camera springs back, the patrol waits for a stable view and repositions before continuing. Unverified edges do not count toward a lap.
+- **For example:** In the tested setup, Greengrass Isle can be patrolled vertically at its default zoom without routine zoom changes. Taupe Hollow can use an anti-rebound zoom when matching calibration is available.
+
+Drags use the same X for the start and end points, and turning requires real edge evidence. The next cycle starts automatically.
+
+**Island testing:** The landscape edition has been tested live on Greengrass Isle. The package includes recognition assets for other islands, but an asset or an offline recognition check does not establish that landscape patrol, collection and camera calibration all passed live testing on that island.
 
 ### Helping, candy and drops
 

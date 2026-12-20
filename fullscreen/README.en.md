@@ -2,7 +2,7 @@
 
 [繁體中文](README.md)
 
-Automates Pokémon Sleep running in the MuMu emulator on Windows, through ADB. It patrols the camp, taps helping and candy bubbles, collects berries and ingredients, and handles a full ingredient bag, Research with friends (社群研究), Snorlax rank-ups and common error dialogs.
+Automates Pokémon Sleep running in the MuMu emulator on Windows, through ADB. It patrols the camp, taps helping and candy bubbles, collects berries and ingredients, and handles a full ingredient bag, Research with friends (社群研究), Snorlax rank-ups and common error dialogs. It runs without an AI agent or a separate scheduler.
 
 > This is an unofficial tool made by an individual. It is not affiliated with, endorsed by, or a partner of Nintendo, Creatures, GAME FREAK, The Pokémon Company or SELECT BUTTON. Using automation may violate the game's terms of service. Use it at your own risk.
 
@@ -13,7 +13,7 @@ This `fullscreen/` folder is a separate edition that sits next to the "portrait 
 | Item | Portrait edition (repository root) | FullScreen edition (this folder) |
 |---|---|---|
 | Game screen | MuMu portrait window (1440×3440) or a phone | MuMu game display, 16:10 landscape full screen |
-| Patrol | 3 laps per cycle: up, right, down, left | Vertical only, 4 laps per cycle |
+| Patrol | 3 laps per cycle: up, right, down, left | Vertical only, 4 laps per cycle, counted at the centre |
 | Setup | Edit `devices.json` by hand, run `patrol_guard.py init` | First-run setup wizard detects and writes the settings |
 | Launch | `start.cmd`, `控制台.cmd` | `控制台.ps1` (console), `start.ps1` |
 | Supervision and recovery | At most 3 consecutive Resets | Program errors resume after a fixed 30 s; the supervisor restarts without a count limit |
@@ -23,7 +23,7 @@ This `fullscreen/` folder is a separate edition that sits next to the "portrait 
 
 ## Features
 
-- Vertical patrol: finds the game display, checks the default camera and the map edges, runs 4 laps per cycle and starts the next cycle automatically.
+- Vertical patrol: calibrates the camera for the current camp and checks the map edges; runs four laps per cycle and starts the next cycle automatically.
 - Helping and candy bubbles: confirms which helper owns a bubble, then taps the helper's body. After a help, it taps two horizontal rows under the helper to collect drops; after a main skill it waits for the screen to settle and taps again.
 - Drops: after the rows, it finds and taps the remaining berries and ingredients one by one.
 - Ingredient bag: when ingredients can no longer be collected, or a main skill is blocked by a full bag, it sells 11 of the ingredient you hold the most of that is not Slowpoke Tail. A transaction journal prevents duplicate sales; an unclear result is audited, never resent.
@@ -32,7 +32,15 @@ This `fullscreen/` folder is a separate edition that sits next to the "portrait 
 - Safety: on suspected manual input it stops touching for a fixed 120 seconds; a P pause never resumes by itself; only one automation program may control the emulator on a PC.
 - Console: the main screen shows only the current status; press D to open a separate details window (PIDs, device, version, patrol progress, recent sale, research, and more).
 
-The full behaviour rules are in [AGENTS.md](AGENTS.md) (Traditional Chinese).
+### Camp patrol
+
+- **Four laps per cycle, with vertical movement only.** A lap starts and ends at the camp centre: centre → top edge → centre → bottom edge → centre. Viewed from the top edge, the repeating path is top → centre → bottom → centre → top. Initial positioning does not count as a lap. A lap counts only after returning to the centre and verifying that stop.
+- **Zoom is calibrated for the current camp; it is not always set to the widest view.** The patrol uses a verified anti-rebound zoom where applicable. Otherwise it confirms the default camera or establishes a usable local view from current frames. If a skill changes the zoom or the camera springs back, the patrol waits for a stable view and repositions before continuing. Unverified edges do not count toward a lap.
+- **For example:** In the tested setup, Greengrass Isle can be patrolled vertically at its default zoom without routine zoom changes. Taupe Hollow can use an anti-rebound zoom when matching calibration is available.
+
+**Island testing:** The landscape edition has been tested live on Greengrass Isle. The package includes recognition assets for other islands, but an asset or an offline recognition check does not establish that landscape patrol, collection and camera calibration all passed live testing on that island.
+
+See [AGENTS.md](AGENTS.md) for operating and safety rules (Traditional Chinese) and the [landscape patrol implementation](tools/sleep_station_route.py) for the station route and lap counting.
 
 ## Requirements
 
@@ -51,7 +59,7 @@ Other emulators, phones, other game languages and other aspect ratios are not ve
 
 ## Download and install
 
-1. Download the project: on the GitHub repository page choose **Code → Download ZIP** and use the `fullscreen` folder inside (you can move it anywhere, for example `D:\PMSleep\fullscreen`). If the Releases page offers a FullScreen-only ZIP, you can download that instead.
+1. Download the project: use the [landscape-only v1.0.0 ZIP](https://github.com/AilanShark/Pokemon_Sleep_AutoHarvest/releases/tag/fullscreen-v1.0.0). If you use GitHub’s **Code → Download ZIP**, use only the `fullscreen/` folder after extraction (for example, move it to `D:\PMSleep\fullscreen`). The repository root is the portrait edition.
 2. Install Python 3.12 (tick "Add python.exe to PATH" and keep the py launcher).
 3. In Windows Settings, add the "Chinese (Taiwan)" language and install "Optical character recognition".
 4. Open MuMu, enable Root and ADB, install Pokémon Sleep and sign in.
@@ -94,7 +102,7 @@ The game screenshots, icons and names in `images\`, `data\` and `patrol_data\dat
 ## Known limitations
 
 - Verified only on MuMu, 16:10 landscape and the Traditional Chinese interface. A game update may require recalibration of screens or samples.
-- Some camera calibration (the anti-rebound target camera) applies only to a specific environment; elsewhere the program uses the default camera automatically.
+- The anti-rebound zoom requires a compatible calibration. If the camera or an edge cannot be verified, the patrol does not force movement or count a lap.
 - One emulator at a time; you cannot run two copies of this program on the same PC.
 - No automatic cooking, team building, daily gifts or sleep features.
 - Long continuous runs need to be verified in your own environment.
