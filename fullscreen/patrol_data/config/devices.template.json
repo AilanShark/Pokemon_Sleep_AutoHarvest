@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "spec_version": "0.2",
+  "_note": "範本 / template. 請執行 setup.ps1（首次設定精靈）產生 devices.json，不要直接改這個檔案。Run setup.ps1 to create devices.json from this template.",
+  "device_aliases": {
+    "mumu": "mumu-0-fs"
+  },
+  "profiles": {
+    "mumu-0-fs": {
+      "profile_id": "mumu-0-fs",
+      "device_type": "emulator_mumu",
+      "manufacturer": "MuMu 模擬器",
+      "model": "(由首次設定填入)",
+      "marketing_name": "MuMu 模擬器，全螢幕 16:10 橫向",
+      "mumu_vm": "(由首次設定填入)",
+      "adb_path": "",
+      "adb_serial": "(由首次設定填入，例如 127.0.0.1:16384)",
+      "adb_backup_serials": [],
+      "connection_type": "TCP",
+      "android_user_or_profile": "u0",
+      "multi_display": true,
+      "screen_geometry": {
+        "width": 3840,
+        "height": 2400,
+        "orientation": "landscape"
+      },
+      "game_package": "jp.pokemon.pokemonsleep",
+      "game_version": {
+        "name": "3.9.1",
+        "code": 1609
+      },
+      "zoom_method": "ROOT_SENDEVENT_TWO_POINTER",
+      "host_wheel": false,
+      "zoom_calibration": {
+        "game_version": "3.9.1",
+        "geometry": [
+          1220,
+          2712
+        ],
+        "before": "1c8bed1192f645284af688b542462572703cdafe98c1baae1b468ce4a6ff4eab",
+        "after": "d2aad5bc06213400a04ffdfc918408b3d951476657a39b07be6b219e7fc264b6",
+        "observed_scale": 0.7174
+      },
+      "device_timezone_policy": "leave_untouched",
+      "android_id": "",
+      "adb_forbidden_serials": [],
+      "account_key": "main-account",
+      "virtual_display": {
+        "mode": "landscape_scale",
+        "size": [
+          4666,
+          2916
+        ],
+        "source": "2026-12-03 SIFT：最遠鏡頭下橫向原生物件 = 直視窗版虛擬畫面 0.823 倍（10 組 0.8225–0.8237），等比放大 1.2151 倍"
+      },
+      "landscape": {
+        "aspect_ratio": "16:10",
+        "size_source": "game_display",
+        "preferred_size": [
+          2304,
+          1440
+        ],
+        "rotation": 1,
+        "ignore_orientation_request": true,
+        "fixed_to_user_rotation": "enabled",
+        "note": "只對遊戲所屬邏輯顯示器設定；不得修改 Display 0 或 MuMu 本體設定"
+      },
+      "safe_zone_native": {
+        "x0": 8,
+        "y0": 290,
+        "x1": 3832,
+        "y1": 2122,
+        "source": "2026-12-03 橫向營地截圖：上方卡比獸資訊列下緣約 y 270、最下方「寶可夢／選單／睡覺」列上緣 y 2130；中間 HUD 方框另列禁點（sleep_geometry.HUD_NATIVE）"
+      },
+      "host_wheel_note": "FullScreen 版不使用 Windows 滑鼠／鍵盤／Ctrl＋滾輪，只用 ADB 雙指"
+    }
+  }
+}

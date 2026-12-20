@@ -1,0 +1,444 @@
+{
+ "run": {
+  "run_id": "cmd-20261215-214827-3ee3ca37",
+  "attempts": {
+   "patrol:lap-1-up": 10,
+   "recheck-feet": 13,
+   "hud-reframe:up": 1,
+   "patrol:lap-1-down": 11,
+   "hud-reframe:down": 2,
+   "patrol:lap-2-up": 6,
+   "patrol:lap-2-down": 7,
+   "reframe-bubble-help": 1,
+   "patrol:lap-3-up": 7,
+   "patrol:lap-3-down": 8,
+   "patrol:seek-down": 21
+  },
+  "stage_recovery_history": null
+ },
+ "cp": {
+  "island_observations": {
+   "scene": "greengrass_isle",
+   "key": "75694ce45cd4fc2e.json",
+   "shots": 14,
+   "top_helpers": 0,
+   "visible_drops": 0,
+   "clear_drop_targets": 0,
+   "unresolved_bubbles": 0,
+   "traversal": [
+    {
+     "at": "2026-12-15T22:36:11.400+08:00",
+     "serial": 1052,
+     "dy": -0.0,
+     "scale": 0.9998,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:36:31.471+08:00",
+     "serial": 1053,
+     "dy": 21.9,
+     "scale": 0.99971,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:36:51.619+08:00",
+     "serial": 1054,
+     "dy": 50.3,
+     "scale": 0.99949,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:37:14.090+08:00",
+     "serial": 1055,
+     "dy": 65.5,
+     "scale": 0.99959,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:37:33.367+08:00",
+     "serial": 1056,
+     "dy": 91.9,
+     "scale": 0.9994,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:37:54.234+08:00",
+     "serial": 1057,
+     "dy": -140.3,
+     "scale": 0.99972,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:38:13.895+08:00",
+     "serial": 1058,
+     "dy": -97.0,
+     "scale": 0.99971,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:38:33.489+08:00",
+     "serial": 1059,
+     "dy": -95.4,
+     "scale": 0.99967,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:38:51.541+08:00",
+     "serial": 1060,
+     "dy": -65.4,
+     "scale": 1.00019,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:41:23.756+08:00",
+     "serial": 1061,
+     "dy": -33.8,
+     "scale": 0.99972,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:41:41.029+08:00",
+     "serial": 1062,
+     "dy": 11.0,
+     "scale": 0.99967,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:42:00.512+08:00",
+     "serial": 1063,
+     "dy": 27.4,
+     "scale": 0.99998,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:42:16.475+08:00",
+     "serial": 1064,
+     "dy": 65.3,
+     "scale": 0.99918,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-15T22:42:34.513+08:00",
+     "serial": 1065,
+     "dy": -159.7,
+     "scale": 0.99927,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    }
+   ],
+   "border": [],
+   "station_review": 0,
+   "settling": [
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1052,
+     "elapsed_s": 6.547,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/63e000cf807b68736a2a7df432c80afcab4c01d46ea526fcc18cd35b0f38b11a.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/1d388986533106dea0658346867d5e6cf337268644b6c27a5b1f5a1015f70db9.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1053,
+     "elapsed_s": 6.203,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/15123dde88c9498cc68bde622e3d20827aa8f8a9917b2a2a6b0615b8cbb66aa7.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/4a2dcb6f687bf1622ee02bb6e8051205f521505a3d01c050a4ab5f59b6e2962c.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1054,
+     "elapsed_s": 6.141,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/9626597a54aa45c0347f04b1ec180b6b4fae5876012b666446914bcffa0aff19.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/28126fbcc6cb4d8cc580078fb64e19c5f039c756e270b0e80da1746a9ca435df.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1055,
+     "elapsed_s": 6.094,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/21a99fa1e1aa96526c1935e3152511721fda6e95e12541dc4d8f2ba935c40a84.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/87a8aa9f8e6fa16db4f6103ab17663bec2fda5759a220ede4d2f5fbb89486d9c.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1056,
+     "elapsed_s": 8.031,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/f5c46d10e1201012dc6f22f909bdcfbe08ada9b5b15bda33b20579469d639d62.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/9680dfdd06ba19be2af27dc5ff68bcbef2f234600dbb67657d912ebafda5b121.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1057,
+     "elapsed_s": 7.0,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/d9c3376bdef75a183b64f2c25bb5b4ce4eef88d990f815a21388ed5cfde51e03.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/b85e5b5c2435b5754f96e15aef3fd60e5b71305a73042d01221286f63b0abb16.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1058,
+     "elapsed_s": 7.266,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/184f0c6a3cd63a5f1398c61555e9019f3ff7e178ef91e948dd712c02d2d72a75.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/ae1ad10eb4d11fcf085436f9c0c36796ad910f1f4b4361cf967c1cfeb6bd529f.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1059,
+     "elapsed_s": 6.047,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/a04420cf0ec0496da40019d843a7b21af77d346ba01a2b6b2d923847018a30af.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/3ec4fe1e77807ecae9bf2a2b97ae5d4dbc534482bb65b223ffa13c09a40d8781.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1060,
+     "elapsed_s": 6.75,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/33cabe438c7f96894b654148ae59c0c3e1596ad55483e099f9770f5a0fee69e1.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/42b799d84e6f465180aceaf23e13a63ee59c3ba628bba06c090a44d7208fa48c.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1061,
+     "elapsed_s": 7.016,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/274915450c99e6c365a9d0c63031734d1cdcffbc2914c3eb6ae853baeb3ebfcb.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/33665b567701529637569318330e9d6880e7d24ae78e89fbedcbe6242d4bad75.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1062,
+     "elapsed_s": 5.704,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/5b85595af56d3ea323c88dcb8a520fc5aa69c2e3f1cd717e5334715c33566635.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/bfc61c820e4218caf3f87205982b9842ea8b6c201f7fa33f3ed049693d729949.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1063,
+     "elapsed_s": 5.547,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/0f7c5ee4f459dca00d8a991f7e878cd43faa1d1d0dc95c15242f7ac000046377.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/4174cfeafc0c1de38b9d609dd0777473af6b32a3ce643e179128da0dc6073b6d.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1064,
+     "elapsed_s": 6.328,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/b4dccaf0c7f71783e8e41ccaa82e6b4c8dc0b0a03cdbfc02df5fb2af8ade59b5.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/94c9c784bd961cc6b09896ba72d2283b23ac0b56397912348eee1fff480119ea.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 1065,
+     "elapsed_s": 5.828,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/9cf6bb1c29ed5f55be6662fac8252da3e283c7ac8ae9e5859df9be3f3b701c13.png",
+      "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/df9c8e5919b29e04871dc76fc85f93c6d060d1f5a75c266bc311012315a19a61.png"
+     ]
+    }
+   ]
+  },
+  "seek": "down",
+  "last_stage": "patrol:seek-down",
+  "scene_key": "greengrass_isle",
+  "field_binding": {
+   "base": {
+    "scene": "greengrass_isle",
+    "profile": "mumu-0-fs",
+    "model": "SM-A546E",
+    "version": "3.10.0",
+    "native": [
+     3840,
+     2400
+    ],
+    "virtual": [
+     4666,
+     2916
+    ],
+    "work": [
+     1866,
+     1166
+    ],
+    "rotation": 90
+   },
+   "source": "2c9a173cb0ba38ad139a8a24f227453284564a4b38c688cfd8a15be50483bd3d",
+   "mode": "observed",
+   "key": "75694ce45cd4fc2e.json",
+   "at": "2026-12-15T22:35:50.351+08:00"
+  },
+  "camera_key": "75694ce45cd4fc2e.json",
+  "last_motion": "UNKNOWN",
+  "still": 0,
+  "unknown": 1,
+  "position": [
+   0.0,
+   -273.0
+  ]
+ },
+ "stamp": "2026-12-15T22:42:35.021+08:00",
+ "serial": 1065,
+ "directory": "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6",
+ "ground": "6af157e79605df033c49016abd36672686c30461fae75e02876412d0151e3a63",
+ "pair": [
+  "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/506058b900e6623e2507efb28dcd0bd640752b777250aecc52a9ed4925dbce99.png",
+  "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/df9c8e5919b29e04871dc76fc85f93c6d060d1f5a75c266bc311012315a19a61.png"
+ ]
+}

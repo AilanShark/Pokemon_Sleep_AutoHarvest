@@ -1,0 +1,19 @@
+# 全螢幕版本機資料：由程式或首次設定產生，含個人裝置與執行紀錄，不要提交。
+# Local data created by the program or the setup wizard (personal; never commit).
+patrol_data/config/devices.json
+patrol_data/config/user_settings.json
+patrol_data/config/setup_complete.json
+patrol_data/config/*.tmp
+patrol_data/state/
+patrol_data/runs/
+patrol_data/locks/
+patrol_data/control/
+patrol_data/cache/
+patrol_data/code_snapshots/
+patrol_data/backups/
+patrol_data/datasets/popups_and_events/intercepted_*/
+patrol_data/datasets/anomalies/
+platform-tools/
+*.lnk
+__pycache__/
+*.pyc

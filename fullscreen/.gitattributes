@@ -1,0 +1,5 @@
+# Keep every file in this folder byte-for-byte as released: no line-ending
+# conversion on commit or checkout. The patrol program checks the code
+# fingerprint of tools\ and several images and data files by SHA-256, and the
+# PowerShell scripts must stay UTF-8 with BOM and CRLF for Windows PowerShell 5.1.
+* -text

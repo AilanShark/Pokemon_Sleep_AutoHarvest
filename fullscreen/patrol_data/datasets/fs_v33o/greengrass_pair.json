@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "environment": {
+    "scene": "greengrass_isle",
+    "profile": "mumu-0-fs",
+    "model": "SM-A546E",
+    "version": "3.10.0",
+    "native": [
+      3840,
+      2400
+    ],
+    "virtual": [
+      4666,
+      2916
+    ],
+    "work": [
+      1866,
+      1166
+    ],
+    "rotation": 90,
+    "layout": "greengrass-f2ba912c64909507"
+  },
+  "key": "8786885acf84abc1.json",
+  "at": "2026-12-14T11:14:24.118+08:00",
+  "source": "pokemon-return",
+  "checks": {
+    "old": "58f395fd69281d2982a5ee7f1e6ea5bf67610296a60824b9b53913adc6a41b73",
+    "both_ways": [
+      {
+        "i": 0,
+        "j": 1,
+        "regular": {
+          "scale": 0.99997,
+          "dx": 0.2,
+          "dy": -0.0,
+          "inliers": 417
+        },
+        "wide": {
+          "scale": 0.99997,
+          "dx": -0.1,
+          "dy": -0.0,
+          "inliers": 783
+        }
+      },
+      {
+        "i": 0,
+        "j": 2,
+        "regular": {
+          "scale": 0.99983,
+          "dx": -0.1,
+          "dy": -0.0,
+          "inliers": 332
+        },
+        "wide": {
+          "scale": 0.99989,
+          "dx": -0.2,
+          "dy": 0.1,
+          "inliers": 617
+        }
+      },
+      {
+        "i": 0,
+        "j": 3,
+        "regular": {
+          "scale": 1.00001,
+          "dx": 0.4,
+          "dy": 0.0,
+          "inliers": 358
+        },
+        "wide": {
+          "scale": 0.99981,
+          "dx": 0.1,
+          "dy": -0.1,
+          "inliers": 671
+        }
+      },
+      {
+        "i": 1,
+        "j": 0,
+        "regular": {
+          "scale": 1.00008,
+          "dx": -0.2,
+          "dy": 0.1,
+          "inliers": 423
+        },
+        "wide": {
+          "scale": 1.00015,
+          "dx": -0.0,
+          "dy": 0.2,
+          "inliers": 791
+        }
+      },
+      {
+        "i": 1,
+        "j": 2,
+        "regular": {
+          "scale": 0.99998,
+          "dx": -0.3,
+          "dy": 0.1,
+          "inliers": 343
+        },
+        "wide": {
+          "scale": 0.99985,
+          "dx": -0.2,
+          "dy": 0.1,
+          "inliers": 761
+        }
+      },
+      {
+        "i": 1,
+        "j": 3,
+        "regular": {
+          "scale": 0.99988,
+          "dx": 0.3,
+          "dy": 0.0,
+          "inliers": 377
+        },
+        "wide": {
+          "scale": 0.99976,
+          "dx": 0.1,
+          "dy": -0.1,
+          "inliers": 780
+        }
+      },
+      {
+        "i": 2,
+        "j": 0,
+        "regular": {
+          "scale": 1.00013,
+          "dx": 0.1,
+          "dy": 0.0,
+          "inliers": 334
+        },
+        "wide": {
+          "scale": 1.0002,
+          "dx": 0.2,
+          "dy": 0.2,
+          "inliers": 614
+        }
+      },
+      {
+        "i": 2,
+        "j": 1,
+        "regular": {
+          "scale": 0.99999,
+          "dx": 0.4,
+          "dy": -0.1,
+          "inliers": 338
+        },
+        "wide": {
+          "scale": 1.00012,
+          "dx": 0.3,
+          "dy": 0.0,
+          "inliers": 746
+        }
+      },
+      {
+        "i": 2,
+        "j": 3,
+        "regular": {
+          "scale": 0.99976,
+          "dx": 0.1,
+          "dy": -0.1,
+          "inliers": 356
+        },
+        "wide": {
+          "scale": 0.99989,
+          "dx": 0.2,
+          "dy": -0.2,
+          "inliers": 802
+        }
+      },
+      {
+        "i": 3,
+        "j": 0,
+        "regular": {
+          "scale": 1.00012,
+          "dx": -0.5,
+          "dy": 0.0,
+          "inliers": 354
+        },
+        "wide": {
+          "scale": 1.00023,
+          "dx": -0.3,
+          "dy": 0.1,
+          "inliers": 667
+        }
+      },
+      {
+        "i": 3,
+        "j": 1,
+        "regular": {
+          "scale": 1.00009,
+          "dx": -0.3,
+          "dy": -0.0,
+          "inliers": 373
+        },
+        "wide": {
+          "scale": 1.00024,
+          "dx": -0.1,
+          "dy": 0.1,
+          "inliers": 769
+        }
+      },
+      {
+        "i": 3,
+        "j": 2,
+        "regular": {
+          "scale": 1.00032,
+          "dx": 0.2,
+          "dy": 0.1,
+          "inliers": 364
+        },
+        "wide": {
+          "scale": 1.00014,
+          "dx": -0.2,
+          "dy": 0.2,
+          "inliers": 805
+        }
+      }
+    ]
+  },
+  "proof": "docs/maintenance_v33/o-485-pair01.json",
+  "proof_sha256": "0e434c1b5d9d3efc33c4c3ea19ec8d999ebe6164901ef7b5b002bdde2e9049da",
+  "returns": [
+    {
+      "path": "patrol_data/runs/2026-12-14/cmd-104611-0aca8365/screenshots/f2ba912c6490950740e3e84aac8c49b195bebd5521b4c761265551dfcde54e4e.png",
+      "sha256": "f2ba912c6490950740e3e84aac8c49b195bebd5521b4c761265551dfcde54e4e",
+      "pid": 29400,
+      "run": "cmd-20261214-104823-ea3a3e03",
+      "exit": "2026-12-14T10:53:45.988+08:00  退出複查已送出 POKEMON_PAGE，目標 (1380, 2290)，截圖 0.547s，核對含前景 0.156s",
+      "back": "2026-12-14T10:54:08.223+08:00  已確認回到營地主畫面，接續巡場",
+      "elapsed": 127.375,
+      "after_sha": "9a283538c7851cd5c060633645d370e5716d0a1fcf5a21e3d0269fcddb599e56"
+    },
+    {
+      "path": "patrol_data/runs/2026-12-14/cmd-110933-4c9d5801/screenshots/6f0eb3b9dac339eae3078381c5b9ce3e49384c46e9b4c50313dd183cd560ef68.png",
+      "sha256": "6f0eb3b9dac339eae3078381c5b9ce3e49384c46e9b4c50313dd183cd560ef68",
+      "pid": 25932,
+      "run": "cmd-20261214-104823-ea3a3e03",
+      "exit": "2026-12-14T11:12:22.636+08:00  退出複查已送出 POKEMON_PAGE，目標 (1380, 2290)，截圖 0.875s，核對含前景 0.219s",
+      "back": "2026-12-14T11:12:40.169+08:00  已確認回到營地主畫面，接續巡場",
+      "elapsed": 127.718,
+      "after_sha": "405976c0f5ce1aedbfb72687a6bb75de19f00cabd4cbc3858f31554e139b0117"
+    }
+  ]
+}

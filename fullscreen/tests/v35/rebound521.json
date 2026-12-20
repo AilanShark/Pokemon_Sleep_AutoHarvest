@@ -1,0 +1,678 @@
+{
+ "source": "f2cbcf74d794ca51e5019cf40c97ac78127c79ea4b75c373f7e39c5372619f62",
+ "camera_src": "fbbcc6d0be2e110342804a1f7fca7feb09723faa0d831cab88da330e3daedbad",
+ "at": "2026-12-16T03:07:17.727+08:00",
+ "run": {
+  "run_id": "cmd-20261216-003708-7fec6ef3",
+  "attempts": {
+   "hud-reframe:down": 1,
+   "hud-reframe:up": 2,
+   "recheck-feet": 3,
+   "recover-drop:37beefc6": 1,
+   "reframe-bubble-help": 1,
+   "recover-drop:1dcdc751": 1,
+   "recover-drop:92c7ae21": 1,
+   "recover-drop:e90c5463": 1,
+   "recover-drop:2dbbaa62": 1,
+   "recover-drop:83b3aed2": 1,
+   "patrol:seek-down": 16
+  },
+  "social_due": false,
+  "status": "ACTIVE",
+  "completed_laps": 0,
+  "direction_stages": [],
+  "started_at": "2026-12-16T00:37:08.622+08:00",
+  "segment_started_at": "2026-12-16T02:51:46.267+08:00",
+  "stage_recovery_history": [
+   {
+    "at": "2026-12-16T02:35:41.748+08:00",
+    "reason": "BOUNDARY_UNCONFIRMED：patrol:seek-down 已達 24 次拖曳",
+    "stage": "patrol:seek-down",
+    "attempts": {
+     "patrol:seek-down": 24
+    }
+   }
+  ]
+ },
+ "cp": {
+  "seek": "down",
+  "last_stage": "patrol:seek-down",
+  "scene_key": "greengrass_isle",
+  "island_observations": {
+   "scene": "greengrass_isle",
+   "key": "1b601cdaef498789.json",
+   "shots": 18,
+   "top_helpers": 0,
+   "visible_drops": 0,
+   "clear_drop_targets": 0,
+   "unresolved_bubbles": 0,
+   "traversal": [
+    {
+     "at": "2026-12-16T03:04:29.508+08:00",
+     "serial": 89,
+     "dy": -1426.4,
+     "scale": 0.99881,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:04:47.343+08:00",
+     "serial": 90,
+     "dy": -1493.1,
+     "scale": 1.00338,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:05:04.994+08:00",
+     "serial": 91,
+     "dy": -1573.3,
+     "scale": 1.00171,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:05:24.346+08:00",
+     "serial": 92,
+     "dy": -1505.8,
+     "scale": 1.0002,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:05:42.888+08:00",
+     "serial": 93,
+     "dy": -1303.6,
+     "scale": 1.00278,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:06:00.634+08:00",
+     "serial": 94,
+     "dy": -1337.6,
+     "scale": 0.99824,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:06:19.575+08:00",
+     "serial": 95,
+     "dy": -1387.1,
+     "scale": 1.00056,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:06:38.037+08:00",
+     "serial": 96,
+     "dy": -1498.4,
+     "scale": 1.00131,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:06:58.803+08:00",
+     "serial": 97,
+     "dy": -1563.8,
+     "scale": 1.00351,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    },
+    {
+     "at": "2026-12-16T03:07:16.270+08:00",
+     "serial": 98,
+     "dy": -1324.0,
+     "scale": 0.99911,
+     "helpers": 0,
+     "feet": [
+      "CLEAR",
+      "CLEAR"
+     ],
+     "scene": "greengrass_isle",
+     "five_verified": false,
+     "named_in_view": []
+    }
+   ],
+   "border": [],
+   "station_review": 0,
+   "settling": [
+    {
+     "stage": "patrol:seek-down",
+     "serial": 89,
+     "elapsed_s": 6.078,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/613009dc037b151a7387fcd94d5dfcab1174579a708d41db7dcee86254a87708.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/c9bfa0dcda0e3be96e0d0e150c3574bbaaf15046fe0787a64436d7463ccc20bf.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 90,
+     "elapsed_s": 6.359,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/df76832e4788e4ac01d61ee068d2c018337a473b3cee4747a760b4760036d576.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/b75e7a331ec5d85e293183a416588cf2973e8bee4890cd3c57221742290666a7.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 91,
+     "elapsed_s": 5.766,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/563d806bb5fab3034fe9fb418cc6089ca0db5443196762cd727c9cb24b7d808e.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/cbdc6499594f1ab099504d53a3da8b369b7d8ff3f50bfb864188b7bbbc28fcc4.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 92,
+     "elapsed_s": 6.219,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/a2ff3d023f275f37139df7447cfb5e5fa6f5835a9b29665b9cd342169dee3630.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/f6464834a5f8f351d31f400aea5fa906c5a047ef23b8ffe1a3c01c40596c92be.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 93,
+     "elapsed_s": 5.719,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/a39c7823ae3c7d533a58968261afbcf446927d5d0d5710d48b6a18ca536ee956.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/40a0fee3ac0cfe2e94cc5cb014ac3b0eb03aff22863c633d85230b55adb255b8.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 94,
+     "elapsed_s": 5.766,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/05964f5b4fc335db3ac5a2277c86ca7a9c2e1dad88c2cf56f9982a4f257546de.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/490277c91169571a210c77d3faf8cb3fcc6fbc9a45e969594c224bf055725a78.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 95,
+     "elapsed_s": 6.641,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/7e49ce993a230e5e89b109e33ec80a2e86e6a274d578aa9d8b097abc2e1115da.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/fe7413afea5b3d9d5d1a34f8146c2c533811d92f7cf542f4f72b605007ab1de7.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 96,
+     "elapsed_s": 6.047,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/f4363f55b183bfdd7cb3e4949e904fd16472c4265afe0f02c898e0a11aff94fa.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/c3e353df183c149eb326864b0b38230187d9d502cc37785883637515a4301dc5.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 97,
+     "elapsed_s": 6.563,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/c64194e62dbd6fa7dd0e3c7e267dec8a9b4dac419a90fafaace2d7646a753706.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/c445ce2a0ba5d1995aa1e5cec097bfe3600b2ecc82b8e3785b29554bfb650c04.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 98,
+     "elapsed_s": 7.031,
+     "rechecked": true,
+     "rebound_px": null,
+     "timing_is_upper_bound": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/5df8d6be97d77333cafb1b6ae1d16939071f810e5075edd0884a59a98358ac54.png",
+      "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/f1e751db0cd82cc27e395387f4f19703f42d8a48e8c5ce089ac573be2c11c75f.png"
+     ]
+    }
+   ]
+  },
+  "field_binding": {
+   "base": {
+    "scene": "greengrass_isle",
+    "profile": "mumu-0-fs",
+    "model": "SM-A546E",
+    "version": "3.10.0",
+    "native": [
+     3840,
+     2400
+    ],
+    "virtual": [
+     4666,
+     2916
+    ],
+    "work": [
+     1866,
+     1166
+    ],
+    "rotation": 90
+   },
+   "source": "b20ced3eee051823d97d91db7710bc2a1119d323897d75938726150873ba20a9",
+   "mode": "observed",
+   "key": "1b601cdaef498789.json",
+   "at": "2026-12-16T02:45:47.160+08:00"
+  },
+  "camera_key": "1b601cdaef498789.json"
+ },
+ "camera": {
+  "environment": {
+   "scene": "greengrass_isle",
+   "profile": "mumu-0-fs",
+   "model": "SM-A546E",
+   "version": "3.10.0",
+   "native": [
+    3840,
+    2400
+   ],
+   "virtual": [
+    4666,
+    2916
+   ],
+   "work": [
+    1866,
+    1166
+   ],
+   "rotation": 90,
+   "layout": "observed-b20ced3eee051823"
+  },
+  "center": "patrol_data\\runs\\2026-12-16\\cmd-023255-35e022e6\\screenshots\\b20ced3eee051823d97d91db7710bc2a1119d323897d75938726150873ba20a9.png",
+  "sha256": "b20ced3eee051823d97d91db7710bc2a1119d323897d75938726150873ba20a9",
+  "at": "2026-12-16T02:45:47.160+08:00",
+  "version": "field-1",
+  "source": "live-observed",
+  "checks": {
+   "first": "patrol_data/runs/2026-12-16/cmd-023255-35e022e6/screenshots/d3ded98a7aecc96d8f5b4924947ea09ce310dcc96226f5c046f1d5c5c3cda960.png",
+   "second": "patrol_data/runs/2026-12-16/cmd-023255-35e022e6/screenshots/b20ced3eee051823d97d91db7710bc2a1119d323897d75938726150873ba20a9.png",
+   "original": {
+    "scene": "greengrass_isle",
+    "terrain": {
+     "geometry": {
+      "scale": 0.99988,
+      "dx": -0.99,
+      "dy": -0.15,
+      "inliers": 982,
+      "p80": 2.163,
+      "closure": 0.0,
+      "sites": [
+       355,
+       434
+      ]
+     },
+     "ground": [
+      {
+       "chroma": [
+        75,
+        159
+       ],
+       "bands": [
+        {
+         "pixels": 21748,
+         "texture": 11.7,
+         "sites": 80
+        },
+        {
+         "pixels": 24821,
+         "texture": 16.29,
+         "sites": 66
+        }
+       ],
+       "supported": true
+      },
+      {
+       "chroma": [
+        75,
+        159
+       ],
+       "bands": [
+        {
+         "pixels": 21702,
+         "texture": 11.81,
+         "sites": 80
+        },
+        {
+         "pixels": 24969,
+         "texture": 16.66,
+         "sites": 72
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "stable": true,
+     "ground_agrees": true,
+     "input_authority": false
+    },
+    "centers_x": [
+     null,
+     null
+    ],
+    "helpers": [
+     [
+      "helper",
+      [
+       3591,
+       1876
+      ]
+     ],
+     [
+      "helper",
+      [
+       815,
+       1180
+      ]
+     ],
+     [
+      "helper",
+      [
+       3221,
+       465
+      ]
+     ]
+    ],
+    "walkable_pixels": [
+     176637,
+     206735
+    ],
+    "corridors": [
+     616,
+     516
+    ],
+    "absolute_default_known": false,
+    "confirmed_by": "bilateral_clear_ground"
+   },
+   "fresh": {
+    "scene": "greengrass_isle",
+    "terrain": {
+     "geometry": {
+      "scale": 1.000199,
+      "dx": -0.5,
+      "dy": -0.18,
+      "inliers": 794,
+      "p80": 2.641,
+      "closure": 0.0,
+      "sites": [
+       320,
+       315
+      ]
+     },
+     "ground": [
+      {
+       "chroma": [
+        75,
+        159
+       ],
+       "bands": [
+        {
+         "pixels": 21754,
+         "texture": 11.96,
+         "sites": 75
+        },
+        {
+         "pixels": 25659,
+         "texture": 16.09,
+         "sites": 78
+        }
+       ],
+       "supported": true
+      },
+      {
+       "chroma": [
+        75,
+        159
+       ],
+       "bands": [
+        {
+         "pixels": 21802,
+         "texture": 11.89,
+         "sites": 74
+        },
+        {
+         "pixels": 25802,
+         "texture": 15.59,
+         "sites": 76
+        }
+       ],
+       "supported": true
+      }
+     ],
+     "stable": true,
+     "ground_agrees": true,
+     "input_authority": false
+    },
+    "centers_x": [
+     null,
+     null
+    ],
+    "helpers": [
+     [
+      "helper",
+      [
+       815,
+       1238
+      ]
+     ],
+     [
+      "helper",
+      [
+       3443,
+       513
+      ]
+     ]
+    ],
+    "walkable_pixels": [
+     172688,
+     202100
+    ],
+    "corridors": [
+     532,
+     513
+    ],
+    "absolute_default_known": false,
+    "confirmed_by": "bilateral_clear_ground"
+   },
+   "direct": {
+    "geometry": {
+     "scale": 0.999968,
+     "dx": 0.67,
+     "dy": 0.16,
+     "inliers": 638,
+     "p80": 2.448,
+     "closure": 0.0,
+     "sites": [
+      263,
+      252
+     ]
+    },
+    "ground": [
+     {
+      "chroma": [
+       75,
+       159
+      ],
+      "bands": [
+       {
+        "pixels": 21688,
+        "texture": 11.81,
+        "sites": 79
+       },
+       {
+        "pixels": 24973,
+        "texture": 16.68,
+        "sites": 69
+       }
+      ],
+      "supported": true
+     },
+     {
+      "chroma": [
+       75,
+       159
+      ],
+      "bands": [
+       {
+        "pixels": 21785,
+        "texture": 11.89,
+        "sites": 77
+       },
+       {
+        "pixels": 25799,
+        "texture": 15.61,
+        "sites": 76
+       }
+      ],
+      "supported": true
+     }
+    ],
+    "stable": true,
+    "ground_agrees": true,
+    "input_authority": false
+   },
+   "at": "2026-12-16T02:45:47.044+08:00",
+   "supports_touch": false
+  },
+  "absolute_default_known": false,
+  "safe": {
+   "x0": 8,
+   "y0": 290,
+   "x1": 3832,
+   "y1": 2122
+  },
+  "exclusions": [
+   [
+    1296,
+    1652,
+    1885,
+    1824
+   ],
+   [
+    2340,
+    298,
+    2565,
+    493
+   ],
+   [
+    1290,
+    20,
+    2535,
+    280
+   ],
+   [
+    1305,
+    318,
+    1875,
+    468
+   ],
+   [
+    1290,
+    1862,
+    1890,
+    2080
+   ],
+   [
+    2000,
+    1878,
+    2560,
+    2052
+   ],
+   [
+    0,
+    2130,
+    3840,
+    2400
+   ]
+  ],
+  "units": "native px; relative to recorded pose"
+ },
+ "serial": 98,
+ "segment": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4",
+ "pair": [
+  "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/f1e751db0cd82cc27e395387f4f19703f42d8a48e8c5ce089ac573be2c11c75f.png",
+  "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/f6f1cd2cf51c4d0918dbb6fa20858c4b6a41a9862c2e3d7f5b6ce587ab62f398.png"
+ ]
+}

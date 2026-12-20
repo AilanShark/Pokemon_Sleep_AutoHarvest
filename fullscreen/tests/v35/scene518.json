@@ -1,0 +1,27 @@
+{
+ "scope": "Read-only regression from cycle 518. No route or touch authority.",
+ "directory": "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6",
+ "images": {
+  "origin": "6ed2725bf270a8f482802bad8a197c6ac0ac921d8b2238912f898b166c1cdb4f",
+  "preflight": "c524ac837a849974ef066d47ebe55183e63f202cc14aefe051c998356d5f64b1",
+  "after": "67333a70077be7e612eb5c99564343193317706a24446aa38924e820f5956500",
+  "before": "31968faf2f075263ac29833f1e49dfd08f520a84ce69f2e4dc87cb7150b66da1",
+  "early": "340c7a7122f8e3c0b1b2541cc776a7f8a06a4fc2b417e4ec16f29bcd0498113b",
+  "layout": "860aa2f1fc20e8fef500586bb97fefbad84c9af193f1e94a694d60e43ec5d36b"
+ },
+ "stamp": "2026-12-15T22:04:26.668+08:00",
+ "approved": [
+  {
+   "scale": 1.05865,
+   "dx": -0.1,
+   "dy": -188.0,
+   "inliers": 200
+  },
+  {
+   "scale": 1.05886,
+   "dx": -0.1,
+   "dy": -187.8,
+   "inliers": 186
+  }
+ ]
+}

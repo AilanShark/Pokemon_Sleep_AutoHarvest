@@ -1,0 +1,425 @@
+{
+ "evidence_role": "additional 24-session holdout preserved, now a development and negative test",
+ "cases": [
+  {
+   "index": 1,
+   "session": "cmd-220020-d5765593",
+   "key": "89509c6d8ae4530b41b240a8d41361a08dec9018d587f73bd41f20091fc4b137",
+   "path": "patrol_data/runs/2026-12-03/cmd-220020-d5765593/screenshots/89509c6d8ae4530b41b240a8d41361a08dec9018d587f73bd41f20091fc4b137.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2376,
+      906,
+      2742,
+      1368
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      810,
+      1008,
+      1302,
+      1500
+     ]
+    },
+    {
+     "species_id": "38",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1596,
+      1830,
+      1992,
+      2124
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      1134,
+      1650,
+      1458,
+      1920
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      2502,
+      1746,
+      2760,
+      2010
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "session": "cmd-121337-65e0b23e",
+   "key": "81455b85570a85dd6555243ec51b09c602ff2ad37b9da820ae4eaf249cb53596",
+   "path": "patrol_data/runs/2026-12-04/cmd-121337-65e0b23e/screenshots/81455b85570a85dd6555243ec51b09c602ff2ad37b9da820ae4eaf249cb53596.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2418,
+      714,
+      2784,
+      1176
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      852,
+      948,
+      1338,
+      1446
+     ]
+    },
+    {
+     "species_id": "38",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      480,
+      1152,
+      756,
+      1452
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2640,
+      1608,
+      2964,
+      1866
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1686,
+      1884,
+      1896,
+      2142
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "session": "cmd-025114-38ed32ca",
+   "key": "8282243c7a56a0412a69b0b163e283beb143902e84f3dc11fd5a4759c56cf257",
+   "path": "patrol_data/runs/2026-12-05/cmd-025114-38ed32ca/screenshots/8282243c7a56a0412a69b0b163e283beb143902e84f3dc11fd5a4759c56cf257.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      1092,
+      1080,
+      1452,
+      1572
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2934,
+      1068,
+      3402,
+      1560
+     ]
+    },
+    {
+     "species_id": "38",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2436,
+      900,
+      2718,
+      1218
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      2106,
+      2034,
+      2436,
+      2142
+     ]
+    },
+    {
+     "species_id": null,
+     "unscored_cue": "214",
+     "form_id": null,
+     "pose": "tiny_fragment",
+     "box": [
+      1458,
+      2070,
+      1584,
+      2142
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "session": "cmd-125701-d6c84e89",
+   "key": "7975b9d073535ccafd16e88c0963a5ba8fe240105fadfd8ebc44f18f86b2ae50",
+   "path": "patrol_data/runs/2026-12-05/cmd-125701-d6c84e89/screenshots/7975b9d073535ccafd16e88c0963a5ba8fe240105fadfd8ebc44f18f86b2ae50.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2448,
+      762,
+      2784,
+      1254
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      810,
+      990,
+      1272,
+      1482
+     ]
+    },
+    {
+     "species_id": "38",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1314,
+      1938,
+      1602,
+      2142
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      912,
+      1692,
+      1224,
+      1950
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1950,
+      1794,
+      2172,
+      2028
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "session": "cmd-004539-fdb005c1",
+   "key": "72b35410b5baff9973b6f3adea2fd4bdadd9d5d4d0aafe262fa195efc9eb75f7",
+   "path": "patrol_data/runs/2026-12-05/cmd-004539-fdb005c1/screenshots/72b35410b5baff9973b6f3adea2fd4bdadd9d5d4d0aafe262fa195efc9eb75f7.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2388,
+      810,
+      2748,
+      1272
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      828,
+      1056,
+      1320,
+      1548
+     ]
+    },
+    {
+     "species_id": "38",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      2418,
+      1728,
+      2688,
+      2034
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1926,
+      1746,
+      2184,
+      2004
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2754,
+      1758,
+      3060,
+      2010
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "session": "cmd-204537-a9fbdb25",
+   "key": "7e893dc94ae844f8e2b34790f5825f1342e6ce98a46330b6d22e0960d669679a",
+   "path": "PMSleep_runs_archive/2026-12-11/cmd-204537-a9fbdb25/screenshots/7e893dc94ae844f8e2b34790f5825f1342e6ce98a46330b6d22e0960d669679a.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2454,
+      390,
+      3084,
+      900
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      618,
+      522,
+      1206,
+      1116
+     ]
+    },
+    {
+     "species_id": "254",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2916,
+      1284,
+      3408,
+      1698
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2568,
+      1296,
+      2952,
+      1626
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1578,
+      1800,
+      1950,
+      2034
+     ]
+    }
+   ]
+  }
+ ]
+}

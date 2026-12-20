@@ -1,0 +1,899 @@
+{
+ "dress": {
+  "sha256": "879b685e0e581d5172832291f60169412a9213c0494e82b15051785365cb24a8",
+  "audit": "docs/maintenance_v35/seek/garde526c04.json",
+  "actor": {
+   "role": "helper",
+   "species_id": "282",
+   "form_id": "standard",
+   "name_zh_tw": "沙奈朵",
+   "variant": null,
+   "status": "confirmed",
+   "score": 0.9639,
+   "reason": "實景姿態、局部特徵、輪廓與配色相符",
+   "candidates": [
+    {
+     "species_id": "282",
+     "name_zh": "沙奈朵",
+     "score": 0.9639
+    }
+   ],
+   "evidence": {
+    "pose_source_sha256": "7ac02f7972d0e549837b873d77c7e5c9ed3c2a90576b8e753186da58cf7a6ad2",
+    "calibration": "c0132",
+    "pose": "front",
+    "partial_hud": false,
+    "silhouette_iou": 0.9534,
+    "alternative": "151",
+    "margin": 0.5537,
+    "body_palette": 0.9866,
+    "face_palette": 1.0,
+    "shiny_palette": 0.699,
+    "local": {
+     "mint_head": 0.275,
+     "dress": 0.6529
+    },
+    "scale_ratio_xy": [
+     0.9841,
+     0.9971
+    ]
+   },
+   "box_work": [
+    857,
+    535,
+    1012,
+    755
+   ],
+   "contour_work": 13476,
+   "bbox_reference": [
+    1764,
+    1101,
+    2083,
+    1554
+   ],
+   "bbox_native": [
+    1058.4,
+    660.6,
+    1249.8,
+    932.4
+   ],
+   "width": 319,
+   "height": 453,
+   "center_x": 1923.5,
+   "model_bottom_y": 1554,
+   "core_reference": [
+    1974,
+    1484
+   ],
+   "contour_reference_est": 57081.22,
+   "mask_status": "visible_color_support",
+   "contour_native_est": 20549.24,
+   "bbox_area": 144507,
+   "zoom": 1.0,
+   "predicted_reference": {
+    "width": 335.92,
+    "height": 458.41,
+    "contour": 61847.56,
+    "source": "MODEL_L3",
+    "ppu": 66.66667,
+    "pose": {
+     "width": 324.19,
+     "height": 454.15,
+     "contour": 62911.56,
+     "n": 74,
+     "source": "round2"
+    }
+   },
+   "predicted_native": {
+    "width": 201.55,
+    "height": 275.04,
+    "contour": 22265.12,
+    "source": "MODEL_L3",
+    "ppu": 40.0,
+    "pose": {
+     "width": 194.51,
+     "height": 272.49,
+     "contour": 22648.16,
+     "n": 74,
+     "source": "round2"
+    }
+   },
+   "size_ratio": [
+    0.984,
+    0.997
+   ],
+   "geometry_verified": true,
+   "pose": "front",
+   "occluded": false,
+   "clipped": false,
+   "floating": false,
+   "ground_reference": null,
+   "bubble": [
+    2328,
+    1238
+   ],
+   "bubble_owner": "help",
+   "safe_body_virtual": [
+    2328,
+    1491
+   ],
+   "target_id": "59fe53f1",
+   "observation_id": null,
+   "v34_box_virtual": [
+    2138,
+    1335,
+    2556,
+    1893
+   ],
+   "display_name": "沙奈朵"
+  },
+  "work_sha256": "2ee07e1bfc97a0a57e1624ab54a64f1749fb67936ab545b0691ba3512949ab57",
+  "images": [
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/5246f13660b90808a639a6b915dab88ed075a2005d1304dbe65e8f23fb9f46ce.png",
+    "sha256": "5246f13660b90808a639a6b915dab88ed075a2005d1304dbe65e8f23fb9f46ce"
+   },
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/1cc590fbe3e92eac01a8e4c7e77d8dda4fcfe126b393862d6c0bee7b918db96e.png",
+    "sha256": "1cc590fbe3e92eac01a8e4c7e77d8dda4fcfe126b393862d6c0bee7b918db96e"
+   },
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/c44af3e0fc2a828f1139624d857507074b291d9e7b96101bfe8dced3dbbcab77.png",
+    "sha256": "c44af3e0fc2a828f1139624d857507074b291d9e7b96101bfe8dced3dbbcab77"
+   },
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/53bac11052d95963205a67af368f9372e490c86906a44cd58f34d724bf7b0073.png",
+    "sha256": "53bac11052d95963205a67af368f9372e490c86906a44cd58f34d724bf7b0073"
+   },
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/681d5f8902a8c8a955ca823bdc965254ceb0afdcee426ad3f4673ee0639c27c1.png",
+    "sha256": "681d5f8902a8c8a955ca823bdc965254ceb0afdcee426ad3f4673ee0639c27c1"
+   }
+  ],
+  "row": {
+   "label": "helper",
+   "tap_ack": "2026-12-16T17:35:13.653+08:00",
+   "track": "59fe53f1",
+   "serial": 199,
+   "actor": "沙奈朵"
+  },
+  "camera": {
+   "sha256": "bf5fb87b601f31341a1a4459c4b12acc4cbecef3ea8263eeaef6371da7304406",
+   "data": {
+    "environment": {
+     "scene": "greengrass_isle",
+     "profile": "mumu-0-fs",
+     "model": "SM-A546E",
+     "version": "3.10.0",
+     "native": [
+      3840,
+      2400
+     ],
+     "virtual": [
+      4666,
+      2916
+     ],
+     "work": [
+      1866,
+      1166
+     ],
+     "rotation": 90,
+     "layout": "greengrass-f2ba912c64909507"
+    },
+    "center": "patrol_data\\runs\\2026-12-14\\cmd-104611-0aca8365\\screenshots\\f2ba912c6490950740e3e84aac8c49b195bebd5521b4c761265551dfcde54e4e.png",
+    "sha256": "f2ba912c6490950740e3e84aac8c49b195bebd5521b4c761265551dfcde54e4e",
+    "at": "2026-12-14T12:18:00.865+08:00",
+    "version": "v25",
+    "checks": {
+     "second_return": {
+      "scale": 0.99976,
+      "dx": 0.1,
+      "dy": -0.1,
+      "inliers": 780
+     },
+     "reverse": {
+      "scale": 1.00024,
+      "dx": -0.1,
+      "dy": 0.1,
+      "inliers": 769
+     },
+     "pair_sha256": "4cebd3c99d0effccda65599e63880667a41b486368a459f5a298b6ed1d63b1ef",
+     "proof": "patrol_data/runs/2026-12-14/cmd-110933-4c9d5801/screenshots/6f0eb3b9dac339eae3078381c5b9ce3e49384c46e9b4c50313dd183cd560ef68.png",
+     "source": "docs/maintenance_v33/o-485-pair01.json"
+    },
+    "safe": {
+     "x0": 8,
+     "y0": 290,
+     "x1": 3832,
+     "y1": 2122
+    },
+    "exclusions": [
+     [
+      1296,
+      1652,
+      1885,
+      1824
+     ],
+     [
+      2340,
+      298,
+      2565,
+      493
+     ],
+     [
+      1290,
+      20,
+      2535,
+      280
+     ],
+     [
+      1305,
+      318,
+      1875,
+      468
+     ],
+     [
+      1290,
+      1862,
+      1890,
+      2080
+     ],
+     [
+      2000,
+      1878,
+      2560,
+      2052
+     ],
+     [
+      0,
+      2130,
+      3840,
+      2400
+     ]
+    ],
+    "source": "pokemon-return",
+    "units": "native px; vertical checkpoint uses virtual px",
+    "vertical": {
+     "down": {
+      "evidence": "patrol_data\\runs\\2026-12-16\\cmd-165500-4f222712\\screenshots\\b0008ac8ba85ba00467754b0ae7289c854541d46a006e1e1ff7c9c6a1011b439.png",
+      "at": "2026-12-16T17:46:57.222+08:00",
+      "position_y": -1342.0,
+      "gesture": [
+       [
+        665,
+        1355
+       ],
+       [
+        665,
+        821
+       ]
+      ],
+      "gain": null,
+      "camera_key": "8786885acf84abc1.json"
+     }
+    }
+   },
+   "center_sha256": "f2ba912c6490950740e3e84aac8c49b195bebd5521b4c761265551dfcde54e4e"
+  }
+ },
+ "columns": {
+  "sha256": "7a7264128d962efb4dbc3cd992b3c8a4a3c6597a6b7df5a3e4df4eee6e892966",
+  "audit": "docs/maintenance_v35/seek/beetle526c04.json",
+  "actor": {
+   "role": "helper",
+   "species_id": "214",
+   "form_id": "standard_female",
+   "name_zh_tw": "赫拉克羅斯",
+   "variant": "normal",
+   "status": "confirmed",
+   "score": 0.9085,
+   "reason": "實景姿態、局部特徵、輪廓與配色相符",
+   "candidates": [
+    {
+     "species_id": "214",
+     "name_zh": "赫拉克羅斯",
+     "score": 0.9085
+    }
+   ],
+   "evidence": {
+    "pose_source_sha256": "b3b94aec01a50f1c23dc9098727ed593256ba2c7141fcc00640c8f7eb0f570f8",
+    "calibration": "LIVE_021",
+    "pose": "front",
+    "partial_hud": false,
+    "silhouette_iou": 0.8756,
+    "alternative": "213",
+    "margin": 0.2825,
+    "body_palette": 1.0,
+    "face_palette": 1.0,
+    "shiny_palette": 0.0,
+    "local": {
+     "shell": 0.997,
+     "lower_plate": 0.2517,
+     "horn_iou": {
+      "standard": 0.45,
+      "standard_female": 0.9538
+     }
+    },
+    "scale_ratio_xy": [
+     0.9579,
+     0.9453
+    ]
+   },
+   "box_work": [
+    1185,
+    137,
+    1400,
+    306
+   ],
+   "contour_work": 12987,
+   "bbox_reference": [
+    2439,
+    282,
+    2881,
+    630
+   ],
+   "bbox_native": [
+    1463.4,
+    169.2,
+    1728.6,
+    378.0
+   ],
+   "width": 442,
+   "height": 348,
+   "center_x": 2660.0,
+   "model_bottom_y": 630,
+   "core_reference": [
+    2665,
+    527
+   ],
+   "contour_reference_est": 55009.93,
+   "mask_status": "visible_color_support",
+   "contour_native_est": 19803.57,
+   "bbox_area": 153816,
+   "zoom": 1.00003,
+   "predicted_reference": {
+    "width": 434.97,
+    "height": 375.6,
+    "contour": 60126.27,
+    "source": "MODEL_L3",
+    "ppu": 66.66867,
+    "pose": {
+     "width": 461.99,
+     "height": 367.99,
+     "contour": 81256.88,
+     "n": 61,
+     "source": "round2"
+    }
+   },
+   "predicted_native": {
+    "width": 260.98,
+    "height": 225.36,
+    "contour": 21645.46,
+    "source": "MODEL_L3",
+    "ppu": 40.0012,
+    "pose": {
+     "width": 277.19,
+     "height": 220.79,
+     "contour": 29252.48,
+     "n": 61,
+     "source": "round2"
+    }
+   },
+   "size_ratio": [
+    0.957,
+    0.946
+   ],
+   "geometry_verified": true,
+   "pose": "front",
+   "occluded": false,
+   "clipped": false,
+   "floating": false,
+   "ground_reference": null,
+   "bubble": [
+    3241,
+    208
+   ],
+   "bubble_owner": "help",
+   "safe_body_virtual": [
+    3238,
+    645
+   ],
+   "target_id": "0fb8a337",
+   "observation_id": null,
+   "v34_box_virtual": [
+    2956,
+    335,
+    3508,
+    775
+   ],
+   "display_name": "赫拉克羅斯（雌性）"
+  },
+  "work_sha256": "efadec7ea318503bbd5bd7a4698145b9339016a02df840baaa1c2e71d85198cd",
+  "images": [
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/8f377dbc1f9a9337a040d46f02d92109f7daccd6585d7038e9c41a86b721e371.png",
+    "sha256": "8f377dbc1f9a9337a040d46f02d92109f7daccd6585d7038e9c41a86b721e371"
+   },
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/a5270ef61860e7555f5fbe7677636af4295e811683db583381745af4a74c3a1d.png",
+    "sha256": "a5270ef61860e7555f5fbe7677636af4295e811683db583381745af4a74c3a1d"
+   },
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/2de97e0d934714cec9e40deeb5b698a9b2e585f81dac67315d0810da03ec3243.png",
+    "sha256": "2de97e0d934714cec9e40deeb5b698a9b2e585f81dac67315d0810da03ec3243"
+   }
+  ],
+  "row": {
+   "label": "heracross",
+   "tap_ack": "2026-12-16T17:14:02.437+08:00",
+   "track": "0fb8a337",
+   "body": [
+    3288,
+    603
+   ],
+   "model_box": [
+    3006,
+    293,
+    3558,
+    733
+   ],
+   "skill": true,
+   "sent_native": [
+    [
+     2599,
+     641
+    ],
+    [
+     2642,
+     641
+    ],
+    [
+     2685,
+     641
+    ],
+    [
+     2727,
+     641
+    ],
+    [
+     2770,
+     641
+    ],
+    [
+     2813,
+     641
+    ],
+    [
+     2856,
+     641
+    ],
+    [
+     2899,
+     641
+    ]
+   ],
+   "row_strategy": {
+    "source": "geometry",
+    "reason": "no_independent_skill_fit",
+    "zoom": 1.05842,
+    "center_x": 2706,
+    "bottom_y": 599,
+    "offset_x": 0,
+    "row_offsets": [
+     42,
+     116
+    ],
+    "floor_gap": 0,
+    "half_virtual": 234,
+    "base_half_virtual": 234,
+    "extra_extension": 0,
+    "spacing_bound_virtual": 55,
+    "rows_virtual": [
+     779,
+     869
+    ],
+    "left_right_reference": [
+     2513,
+     2899
+    ],
+    "proposed": 20,
+    "binding": {
+     "target_id": "0fb8a337",
+     "species_id": "214",
+     "form_id": "standard_female",
+     "name_zh_tw": "赫拉克羅斯",
+     "variant": "normal",
+     "status": "confirmed",
+     "pose": "front",
+     "bbox_reference": [
+      2439,
+      282,
+      2881,
+      630
+     ],
+     "geometry_verified": true,
+     "zoom": 1.00003,
+     "occluded": false,
+     "clipped": false
+    },
+    "measured": {
+     "target_id": "0fb8a337",
+     "species_id": "214",
+     "form_id": "standard_female",
+     "name_zh_tw": "赫拉克羅斯",
+     "variant": "normal",
+     "status": "confirmed",
+     "pose": "front",
+     "bbox_reference": [
+      2482,
+      241,
+      2930,
+      599
+     ],
+     "geometry_verified": true,
+     "zoom": 1.05842,
+     "occluded": false,
+     "clipped": false
+    },
+    "immediate": false,
+    "planning_ms": 121.27,
+    "device_dispatch": {
+     "viewport": [
+      2304,
+      1440
+     ],
+     "device_xy": [
+      [
+       1559,
+       385
+      ],
+      [
+       1585,
+       385
+      ],
+      [
+       1611,
+       385
+      ],
+      [
+       1636,
+       385
+      ],
+      [
+       1662,
+       385
+      ],
+      [
+       1688,
+       385
+      ],
+      [
+       1714,
+       385
+      ],
+      [
+       1739,
+       385
+      ]
+     ],
+     "sent_mono": [
+      239291.687,
+      239291.968,
+      239292.265,
+      239292.562,
+      239292.828,
+      239293.093,
+      239293.375,
+      239293.656
+     ],
+     "reference_match": true
+    }
+   },
+   "result": "INTERRUPTED"
+  }
+ },
+ "blocked": {
+  "sha256": "c6e356c5f54b73e2595a3a6570d26aee90aa8aae66303739a815de4ea6569b54",
+  "audit": "docs/maintenance_v35/seek/shell526c04.json",
+  "actor": {
+   "role": "helper",
+   "species_id": "213",
+   "form_id": "standard",
+   "name_zh_tw": "壺壺",
+   "variant": "normal",
+   "status": "confirmed",
+   "score": 0.969,
+   "reason": "實景姿態、局部特徵、輪廓與配色相符",
+   "candidates": [
+    {
+     "species_id": "213",
+     "name_zh": "壺壺",
+     "score": 0.969
+    }
+   ],
+   "evidence": {
+    "pose_source_sha256": "615c8a705cd5e8c6915919b74b9c0305763d1c76cf261b1a890f4ee741259bf6",
+    "calibration": "LIVE_032",
+    "pose": "front",
+    "partial_hud": false,
+    "silhouette_iou": 0.9743,
+    "alternative": "214",
+    "margin": 0.4148,
+    "body_palette": 0.9611,
+    "face_palette": 0.9868,
+    "shiny_palette": 0.5088,
+    "local": {
+     "red_shell": 0.2219,
+     "yellow": 0.6121,
+     "neck": 0.2065
+    },
+    "scale_ratio_xy": [
+     0.9923,
+     0.9822
+    ]
+   },
+   "box_work": [
+    1230,
+    533,
+    1376,
+    657
+   ],
+   "contour_work": 7584,
+   "bbox_reference": [
+    2531,
+    1097,
+    2832,
+    1352
+   ],
+   "bbox_native": [
+    1518.6,
+    658.2,
+    1699.2,
+    811.2
+   ],
+   "width": 301,
+   "height": 255,
+   "center_x": 2681.5,
+   "model_bottom_y": 1352,
+   "core_reference": [
+    2642,
+    1130
+   ],
+   "contour_reference_est": 32124.07,
+   "mask_status": "visible_color_support",
+   "contour_native_est": 11564.67,
+   "bbox_area": 76755,
+   "zoom": 0.99952,
+   "predicted_reference": {
+    "width": 307.29,
+    "height": 260.46,
+    "contour": 34338.12,
+    "source": "MODEL_L3",
+    "ppu": 66.63467,
+    "pose": {
+     "width": 302.83,
+     "height": 259.86,
+     "contour": 38458.61,
+     "n": 69,
+     "source": "round2"
+    }
+   },
+   "predicted_native": {
+    "width": 184.37,
+    "height": 156.28,
+    "contour": 12361.72,
+    "source": "MODEL_L3",
+    "ppu": 39.9808,
+    "pose": {
+     "width": 181.7,
+     "height": 155.92,
+     "contour": 13845.1,
+     "n": 69,
+     "source": "round2"
+    }
+   },
+   "size_ratio": [
+    0.994,
+    0.981
+   ],
+   "geometry_verified": true,
+   "pose": "front",
+   "occluded": false,
+   "clipped": false,
+   "floating": false,
+   "ground_reference": null,
+   "bubble": [
+    3248,
+    1220
+   ],
+   "bubble_owner": "help",
+   "safe_body_virtual": [
+    3223,
+    1541
+   ],
+   "target_id": "10412b15",
+   "observation_id": "view-5bf3b217-110",
+   "v34_box_virtual": [
+    3036,
+    1333,
+    3456,
+    1648
+   ],
+   "display_name": "壺壺"
+  },
+  "work_sha256": "99df00019624bf15d266401062cbf77519da9b3002b4ef9b1dd6df04a803e105",
+  "images": [
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/054a700a9b2145381970225601c4d59732309dcf17a001bd2faa81c50a4b6496.png",
+    "sha256": "054a700a9b2145381970225601c4d59732309dcf17a001bd2faa81c50a4b6496"
+   },
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/6b0faa8f753a40b566880d7fc87888b8f41b0d11e98dfe147d2cf2110f02a925.png",
+    "sha256": "6b0faa8f753a40b566880d7fc87888b8f41b0d11e98dfe147d2cf2110f02a925"
+   },
+   {
+    "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/92511d47c77479e37f1c6e466990733b901cc422b6c716c33c406bc241119df5.png",
+    "sha256": "92511d47c77479e37f1c6e466990733b901cc422b6c716c33c406bc241119df5"
+   }
+  ],
+  "row": {
+   "label": "shuckle",
+   "tap_ack": "2026-12-16T17:12:49.712+08:00",
+   "track": "10412b15",
+   "body": [
+    3218,
+    1541
+   ],
+   "model_box": [
+    3031,
+    1333,
+    3451,
+    1648
+   ],
+   "skill": false,
+   "sent_native": [
+    [
+     2550,
+     1392
+    ],
+    [
+     2593,
+     1392
+    ],
+    [
+     2637,
+     1392
+    ],
+    [
+     2680,
+     1392
+    ],
+    [
+     2722,
+     1392
+    ],
+    [
+     2766,
+     1392
+    ],
+    [
+     2809,
+     1392
+    ]
+   ],
+   "row_strategy": {
+    "source": "geometry",
+    "reason": "pooled cross-species transfer gave worse coverage",
+    "zoom": 0.99952,
+    "center_x": 2680,
+    "bottom_y": 1352,
+    "offset_x": 0,
+    "row_offsets": [
+     40,
+     110
+    ],
+    "floor_gap": 0,
+    "half_virtual": 157,
+    "base_half_virtual": 157,
+    "extra_extension": 0,
+    "spacing_bound_virtual": 55,
+    "rows_virtual": [
+     1691,
+     1776
+    ],
+    "left_right_reference": [
+     2550,
+     2809
+    ],
+    "proposed": 14,
+    "binding": {
+     "target_id": "10412b15",
+     "species_id": "213",
+     "form_id": "standard",
+     "name_zh_tw": "壺壺",
+     "variant": "normal",
+     "status": "confirmed",
+     "pose": "front",
+     "bbox_reference": [
+      2531,
+      1097,
+      2832,
+      1352
+     ],
+     "geometry_verified": true,
+     "zoom": 0.99952,
+     "occluded": false,
+     "clipped": false
+    },
+    "measured": {
+     "target_id": "10412b15",
+     "species_id": "213",
+     "form_id": "standard",
+     "name_zh_tw": "壺壺",
+     "variant": "normal",
+     "status": "confirmed",
+     "pose": "front",
+     "bbox_reference": [
+      2529,
+      1091,
+      2830,
+      1352
+     ],
+     "geometry_verified": true,
+     "zoom": 0.99952,
+     "occluded": false,
+     "clipped": false
+    },
+    "immediate": true,
+    "planning_ms": 5.66,
+    "device_dispatch": {
+     "viewport": [
+      2304,
+      1440
+     ],
+     "device_xy": [
+      [
+       1530,
+       835
+      ],
+      [
+       1556,
+       835
+      ],
+      [
+       1582,
+       835
+      ],
+      [
+       1608,
+       835
+      ],
+      [
+       1633,
+       835
+      ],
+      [
+       1660,
+       835
+      ],
+      [
+       1685,
+       835
+      ]
+     ],
+     "sent_mono": [
+      239192.89,
+      239193.125,
+      239193.375,
+      239195.015,
+      239195.296,
+      239195.531,
+      239195.796
+     ],
+     "reference_match": true
+    }
+   },
+   "result": "INTERRUPTED"
+  }
+ }
+}

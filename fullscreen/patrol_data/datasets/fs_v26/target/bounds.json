@@ -1,0 +1,88 @@
+{
+  "environment": {
+    "scene": "taupe_hollow",
+    "profile": "mumu-0-fs",
+    "model": "SM-A546E",
+    "version": "3.10.0",
+    "native": [
+      3840,
+      2400
+    ],
+    "virtual": [
+      4666,
+      2916
+    ],
+    "work": [
+      1866,
+      1166
+    ],
+    "rotation": 90,
+    "camera": "v26-target-0870"
+  },
+  "center": {
+    "file": "center.png",
+    "sha256": "c25ec65feaf1c896bedf17409f1bc46917c9d384773964a04fbc283aacf4d5a7",
+    "source": "patrol_data\\datasets\\fs_v26\\T870_a.png"
+  },
+  "display": 7,
+  "at": "2026-12-07T21:44:00+08:00",
+  "version": "v26",
+  "target": {
+    "tag": "v26-target-0870",
+    "scale_vs_default": 0.87,
+    "measured": [
+      0.86997,
+      0.87022
+    ],
+    "dx_vs_default": [
+      -135.4,
+      -135.1
+    ],
+    "travel_native_px": 65,
+    "row": 1350,
+    "half_span": 1750,
+    "center_x": 1920,
+    "method": "root two-finger sendevent pinch (Phone.native_pinch), 14 steps, from the page-return default camera"
+  },
+  "levels": null,
+  "edges": {
+    "up": {
+      "file": "edge_up.png",
+      "sha256": "6e2b5e7bffd027c7b81826f6d3319c5d08105d16012ae4692c7670f84d168fc4",
+      "match": {
+        "scale": 0.99994,
+        "dx": 0.3,
+        "dy": 392.6,
+        "inliers": 280
+      },
+      "rebound": {
+        "scale": 0.99994,
+        "dx": 0.3,
+        "dy": 392.6,
+        "inliers": 280
+      },
+      "proof": "patrol_data\\datasets\\fs_v26\\L3_up_4.png",
+      "behaviour": "hard clamp: two further overscroll drags moved <1 px, no spring-back, no lateral shift"
+    },
+    "down": {
+      "file": "edge_down.png",
+      "sha256": "c15f00ea110460129e7c26cc6a848e248bf19ee856516f0229933a8096bc9d9e",
+      "match": {
+        "scale": 1.00011,
+        "dx": -0.1,
+        "dy": -779.6,
+        "inliers": 185,
+        "method": "wide"
+      },
+      "rebound": {
+        "scale": 1.00011,
+        "dx": -0.1,
+        "dy": -779.6,
+        "inliers": 185,
+        "method": "wide"
+      },
+      "proof": "patrol_data\\datasets\\fs_v26\\L3_downB_1.png",
+      "behaviour": "hard clamp: two further overscroll drags moved <1 px, no spring-back, no lateral shift"
+    }
+  }
+}

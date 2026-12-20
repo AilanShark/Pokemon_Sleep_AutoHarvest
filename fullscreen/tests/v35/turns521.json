@@ -1,0 +1,96 @@
+{
+ "version": 1,
+ "phase": "202612160423",
+ "first_source": "06c3557e82a5219f42518c16ff1528f2a1ed00d666fddbd321f32bc5e90458ac",
+ "second_source": "ec95e4b8da4ef27820b3c684ac70e072052b2efa5b0c02968c82f3cb4c2f6be8",
+ "native": [
+  2304,
+  1440
+ ],
+ "items": [
+  {
+   "sequence": "vertical",
+   "index": 2,
+   "path": "patrol_data/runs/2026-12-16/cmd-035254-bda05b66/screenshots/3bbe39f66426a97af9014b5e9161b75c18336333a5b587bdc5178209e451228a.png",
+   "source": "3bbe39f66426a97af9014b5e9161b75c18336333a5b587bdc5178209e451228a"
+  },
+  {
+   "sequence": "vertical",
+   "index": 4,
+   "path": "patrol_data/runs/2026-12-16/cmd-035254-bda05b66/screenshots/33b6d326a7a8a2ff371bf05592983707db011f30f1df7afc4dfdaa11d1754692.png",
+   "source": "33b6d326a7a8a2ff371bf05592983707db011f30f1df7afc4dfdaa11d1754692"
+  },
+  {
+   "sequence": "vertical",
+   "index": 6,
+   "path": "patrol_data/runs/2026-12-16/cmd-035254-bda05b66/screenshots/f5c48b20f789c72d05c9de4c77146f1256e240e5b28a7c05dc4f0e635dec8db9.png",
+   "source": "f5c48b20f789c72d05c9de4c77146f1256e240e5b28a7c05dc4f0e635dec8db9"
+  },
+  {
+   "sequence": "vertical",
+   "index": 13,
+   "path": "patrol_data/runs/2026-12-16/cmd-035254-bda05b66/screenshots/afd814c94a835ac7b156787c0dcb7d3c7acd9f4a83269273bd383437757d0f9e.png",
+   "source": "afd814c94a835ac7b156787c0dcb7d3c7acd9f4a83269273bd383437757d0f9e"
+  },
+  {
+   "sequence": "vertical",
+   "index": 16,
+   "path": "patrol_data/runs/2026-12-16/cmd-035254-bda05b66/screenshots/8ad9756cd31edadac996102603d88585b966cb1b1426823b1152e5de7be94eae.png",
+   "source": "8ad9756cd31edadac996102603d88585b966cb1b1426823b1152e5de7be94eae"
+  },
+  {
+   "sequence": "vertical",
+   "index": 17,
+   "path": "patrol_data/runs/2026-12-16/cmd-035254-bda05b66/screenshots/74e5ac03ac3e7854e6e9d54d3e027d081db1c50985511877b67bf94221f540cd.png",
+   "source": "74e5ac03ac3e7854e6e9d54d3e027d081db1c50985511877b67bf94221f540cd"
+  },
+  {
+   "sequence": "appearance",
+   "index": 2,
+   "path": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/262869c945149ce0028bb7c2a1b29e4c9f98ce61c3ec966c5bd9d957ab47d437.png",
+   "source": "262869c945149ce0028bb7c2a1b29e4c9f98ce61c3ec966c5bd9d957ab47d437"
+  },
+  {
+   "sequence": "appearance",
+   "index": 3,
+   "path": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/071b2ca62d1faf0a1a359eb7742ccd20ef2dd4af5b520b081a5d4325f2c88bb1.png",
+   "source": "071b2ca62d1faf0a1a359eb7742ccd20ef2dd4af5b520b081a5d4325f2c88bb1"
+  },
+  {
+   "sequence": "appearance",
+   "index": 4,
+   "path": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/a3f173897195ef1838a1f9001c7b0844fe9dc75949ff88099501c7a5615da134.png",
+   "source": "a3f173897195ef1838a1f9001c7b0844fe9dc75949ff88099501c7a5615da134"
+  },
+  {
+   "sequence": "appearance",
+   "index": 5,
+   "path": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/73f71e66fab0e0b49ebd1ab42bd00d21639e219d5e6f54ad6f37fba1d9014254.png",
+   "source": "73f71e66fab0e0b49ebd1ab42bd00d21639e219d5e6f54ad6f37fba1d9014254"
+  },
+  {
+   "sequence": "appearance",
+   "index": 6,
+   "path": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/342446af792639d5e98db87a0e0b60a563933b37f235326604c60314f718675b.png",
+   "source": "342446af792639d5e98db87a0e0b60a563933b37f235326604c60314f718675b"
+  },
+  {
+   "sequence": "appearance",
+   "index": 7,
+   "path": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/30327b3104390a2a8ef204cfa6363382ef16166fe5a3f38e1f5a7ac32a2c7f30.png",
+   "source": "30327b3104390a2a8ef204cfa6363382ef16166fe5a3f38e1f5a7ac32a2c7f30"
+  },
+  {
+   "sequence": "appearance",
+   "index": 8,
+   "path": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/12e7623e1c27d9974784d7ff7bc660468c4ba296e8310726cac4973a0df65e33.png",
+   "source": "12e7623e1c27d9974784d7ff7bc660468c4ba296e8310726cac4973a0df65e33"
+  },
+  {
+   "sequence": "appearance",
+   "index": 10,
+   "path": "patrol_data/runs/2026-12-16/cmd-025139-28e0abc4/screenshots/1f2daa20aaad998b1f340d1484e44604ee7e1f68ba559f9b35994c983fe2f024.png",
+   "source": "1f2daa20aaad998b1f340d1484e44604ee7e1f68ba559f9b35994c983fe2f024"
+  }
+ ]
+}

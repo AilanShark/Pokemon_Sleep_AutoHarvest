@@ -1,0 +1,215 @@
+{
+ "sha": "03e8b2386daab53c06c5af6add1a6c56a342dd00187e057c4bc82fc099729f8d",
+ "files": [
+  "3052d740db2d18d2838d6a84084606c01aa0b7c18d5dee0c877d1a5685a934c0.png",
+  "b9f76ef7a96aec39b10ab016b125292692eed8ce1372773148e64917e3da15ff.png",
+  "ee0c21440253d063e67727236c97e58e9302b761760ae9e9976b6c98a3b2b59a.png",
+  "b7002b29315cb5ea53a651f8cd238c3ce6db3489aedda89b7f22343fee9d87ed.png",
+  "cf3589202aea63ccc050b026280c81ce4bf77ac89ac345b932d5d575a77275ff.png",
+  "24723515dcd932cec4f253d88413fc941207cafe903963dcf05d5c09bed7517d.png"
+ ],
+ "directory": "patrol_data/runs/2026-12-16/cmd-024633-2471df1f/screenshots",
+ "row": {
+  "at": "2026-12-16T02:48:30.713+08:00",
+  "label": "helper",
+  "body": [
+   3601,
+   1891
+  ],
+  "track": "23b94b9e",
+  "skill": true,
+  "model_box": [
+   3468,
+   1811,
+   3746,
+   2501
+  ],
+  "immediate": false,
+  "sent": 6,
+  "tap_ack": "2026-12-16T02:47:47.818+08:00",
+  "redo_count": 0,
+  "planned": 12,
+  "planned_rows_native": [
+   2078,
+   2098
+  ],
+  "sent_per_row": [
+   0,
+   6
+  ],
+  "sent_native": [
+   [
+    2870,
+    2098
+   ],
+   [
+    2909,
+    2098
+   ],
+   [
+    2949,
+    2098
+   ],
+   [
+    2988,
+    2098
+   ],
+   [
+    3028,
+    2098
+   ],
+   [
+    3067,
+    2098
+   ]
+  ],
+  "target_id": "23b94b9e",
+  "display_name": "夢幻",
+  "row_strategy": {
+   "source": "v34",
+   "reason": "unknown_absolute_scale",
+   "veto": false,
+   "binding": {
+    "target_id": "23b94b9e",
+    "species_id": "151",
+    "form_id": "standard",
+    "name_zh_tw": "夢幻",
+    "variant": null,
+    "status": "confirmed",
+    "pose": "front",
+    "bbox_reference": [
+     2854,
+     1490,
+     3083,
+     1772
+    ],
+    "geometry_verified": false,
+    "zoom": null,
+    "occluded": false,
+    "clipped": false
+   },
+   "measured": null,
+   "immediate": false,
+   "planning_ms": 0.33,
+   "device_dispatch": {
+    "viewport": [
+     2304,
+     1440
+    ],
+    "device_xy": [
+     [
+      1722,
+      1259
+     ],
+     [
+      1745,
+      1259
+     ],
+     [
+      1769,
+      1259
+     ],
+     [
+      1793,
+      1259
+     ],
+     [
+      1817,
+      1259
+     ],
+     [
+      1840,
+      1259
+     ]
+    ],
+    "sent_mono": [
+     187322.671,
+     187322.921,
+     187323.171,
+     187323.421,
+     187323.671,
+     187323.921
+    ],
+    "reference_match": true
+   }
+  },
+  "row_seconds": [
+   {
+    "row": 1,
+    "sent": 6,
+    "refreshed": 0,
+    "verify_s": 0.1267624000320211,
+    "tap_s": 0.44332439996651374,
+    "wait_s": 0.9218099000281654,
+    "prior_to_check_s": 0.8403042999852914,
+    "check_s": 1.9959371000004467,
+    "to_last_wait_s": 4.329399599984754
+   },
+   {
+    "row": 2,
+    "sent": 0,
+    "refreshed": 0,
+    "verify_s": 0.0,
+    "tap_s": 0.0,
+    "wait_s": 0.0,
+    "prior_to_check_s": 0.6976626999967266
+   }
+  ],
+  "frame_check": {
+   "phase": "pre-row",
+   "row": 2,
+   "serial_before": 1,
+   "serial_after": 7,
+   "sent": 6,
+   "checked_at": "2026-12-16T02:48:29.764+08:00",
+   "base_mono": 187315.562,
+   "checked_mono": 187324.843,
+   "reason": "連點重辨無法唯一確認同一幫手的位置",
+   "images": [
+    "ee0c21440253d063e67727236c97e58e9302b761760ae9e9976b6c98a3b2b59a.png",
+    "b7002b29315cb5ea53a651f8cd238c3ce6db3489aedda89b7f22343fee9d87ed.png"
+   ],
+   "complete": true,
+   "row_seconds": [
+    {
+     "row": 1,
+     "sent": 6,
+     "refreshed": 0,
+     "verify_s": 0.1267624000320211,
+     "tap_s": 0.44332439996651374,
+     "wait_s": 0.9218099000281654,
+     "prior_to_check_s": 0.8403042999852914,
+     "check_s": 1.9959371000004467,
+     "to_last_wait_s": 4.329399599984754
+    },
+    {
+     "row": 2,
+     "sent": 0,
+     "refreshed": 0,
+     "verify_s": 0.0,
+     "tap_s": 0.0,
+     "wait_s": 0.0,
+     "prior_to_check_s": 0.6976626999967266
+    }
+   ],
+   "fraction": 0.09798237476808905
+  },
+  "result": "INTERRUPTED",
+  "reason": "連點重辨無法唯一確認同一幫手的位置"
+ },
+ "body": [
+  3601,
+  1891
+ ],
+ "box": [
+  3468,
+  1811,
+  3746,
+  2501
+ ],
+ "bubble": [
+  3601,
+  1658
+ ],
+ "notice": "The last two pictures prove only placement. Synthetic clock and state are used for the ledger test. No replay of a real-time verification pair or new dispatch."
+}

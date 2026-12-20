@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "scene": "taupe_hollow",
+  "poses": [
+    {
+      "file": "standing.png",
+      "sha256": "REPLACE_WITH_LOWERCASE_SHA256",
+      "point": [160, 180],
+      "min_score": 0.92
+    }
+  ]
+}

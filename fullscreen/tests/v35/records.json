@@ -1,0 +1,676 @@
+{
+ "origin": "Archived real FullScreen decisions and v34 dynamic veto masks. Offline only.",
+ "vision_sha": "87ea206d72e78da6c52c909f8811a1e364bd0f02a9c61e299b8d635f0d0f3173",
+ "records": {
+  "243": {
+   "frame": "patrol_data/runs/2026-12-15/cmd-143118-7135c039/screenshots/3277f7c4f713c0e4800182945da917a1c6dc1aba6bd113049f3b217d67d41df3.png",
+   "mask": "243-before.png",
+   "mask_sha": "647a011964915d375c6058d76ab72953e80670a14bd1b70f15d8240786b6d0ec",
+   "workview": {
+    "sha": "3277f7c4f713c0e4800182945da917a1c6dc1aba6bd113049f3b217d67d41df3",
+    "mask": {
+     "path": "docs/maintenance_v35/event_audit/masks/243-before.png",
+     "sha256": "647a011964915d375c6058d76ab72953e80670a14bd1b70f15d8240786b6d0ec"
+    },
+    "camp": true,
+    "scene": "greengrass_isle",
+    "hud": true,
+    "targets": [
+     {
+      "label": "heracross",
+      "kind": "help",
+      "point": [
+       3468,
+       1050
+      ],
+      "box": [
+       3201,
+       763,
+       3743,
+       1203
+      ]
+     }
+    ],
+    "helpers": [
+     [
+      "heracross",
+      [
+       3468,
+       1050
+      ]
+     ],
+     [
+      "heracross",
+      [
+       1138,
+       1445
+      ]
+     ]
+    ],
+    "unresolved": [],
+    "seconds": 1.1763
+   },
+   "track": "d68ae91a",
+   "label": "heracross",
+   "owner": [
+    3201,
+    773,
+    3733,
+    1203
+   ],
+   "point": [
+    3456,
+    1053
+   ],
+   "zoom": 0.99985,
+   "ack": "2026-12-15T15:11:45.240+08:00",
+   "screen": [
+    2304,
+    1440
+   ]
+  },
+  "244": {
+   "frame": "patrol_data/runs/2026-12-15/cmd-151645-ee007f4c/screenshots/5bf26465918363a9b4b7c8f75114e133edfebe9651fb9d18cad056abfd48e35e.png",
+   "mask": "244-before.png",
+   "mask_sha": "1507ee089e692dfd6719b0c0a9f299166d2f5ffc2ca4952d711ab7c8a74fdb4d",
+   "workview": {
+    "sha": "5bf26465918363a9b4b7c8f75114e133edfebe9651fb9d18cad056abfd48e35e",
+    "mask": {
+     "path": "docs/maintenance_v35/event_audit/masks/244-before.png",
+     "sha256": "1507ee089e692dfd6719b0c0a9f299166d2f5ffc2ca4952d711ab7c8a74fdb4d"
+    },
+    "camp": true,
+    "scene": "greengrass_isle",
+    "hud": true,
+    "targets": [
+     {
+      "label": "heracross",
+      "kind": "help",
+      "point": [
+       848,
+       1531
+      ],
+      "box": [
+       573,
+       1243,
+       1140,
+       1693
+      ]
+     }
+    ],
+    "helpers": [
+     [
+      "heracross",
+      [
+       3283,
+       788
+      ]
+     ],
+     [
+      "heracross",
+      [
+       848,
+       1531
+      ]
+     ],
+     [
+      "shuckle",
+      [
+       1410,
+       1335
+      ]
+     ]
+    ],
+    "unresolved": [
+     [
+      "help",
+      [
+       3281,
+       375
+      ]
+     ]
+    ],
+    "seconds": 2.4032
+   },
+   "track": "1a800e02",
+   "label": "heracross",
+   "owner": [
+    577,
+    1262,
+    1115,
+    1695
+   ],
+   "point": [
+    840,
+    1543
+   ],
+   "zoom": 1.00017,
+   "ack": "2026-12-15T15:46:55.951+08:00",
+   "screen": [
+    2304,
+    1440
+   ]
+  },
+  "247": {
+   "frame": "patrol_data/runs/2026-12-15/cmd-151645-ee007f4c/screenshots/bbf2b40512f697949cc20cfc59ca424913b0e6e787c42732d8b19582dec05ea6.png",
+   "mask": "247-before.png",
+   "mask_sha": "d209bfee4208ce952e3c3d25b9a648da7fd1b0caab322aaa325d2b6274321269",
+   "workview": {
+    "sha": "bbf2b40512f697949cc20cfc59ca424913b0e6e787c42732d8b19582dec05ea6",
+    "mask": {
+     "path": "docs/maintenance_v35/event_audit/masks/247-before.png",
+     "sha256": "d209bfee4208ce952e3c3d25b9a648da7fd1b0caab322aaa325d2b6274321269"
+    },
+    "camp": true,
+    "scene": "greengrass_isle",
+    "hud": true,
+    "targets": [
+     {
+      "label": "shuckle",
+      "kind": "help",
+      "point": [
+       1475,
+       1140
+      ],
+      "box": [
+       1245,
+       930,
+       1660,
+       1248
+      ]
+     }
+    ],
+    "helpers": [
+     [
+      "shuckle",
+      [
+       1475,
+       1140
+      ]
+     ],
+     [
+      "heracross",
+      [
+       1360,
+       1728
+      ]
+     ]
+    ],
+    "unresolved": [],
+    "seconds": 2.5744
+   },
+   "track": "f939e4d2",
+   "label": "shuckle",
+   "owner": [
+    1243,
+    930,
+    1660,
+    1248
+   ],
+   "point": [
+    1473,
+    1140
+   ],
+   "zoom": 0.99991,
+   "ack": "2026-12-15T16:28:55.234+08:00",
+   "screen": [
+    2304,
+    1440
+   ]
+  },
+  "248": {
+   "frame": "patrol_data/runs/2026-12-15/cmd-151645-ee007f4c/screenshots/1e3411dca5f0c23fd05e988f80eac885bbd33558778ad30b084796c3b1b2bb63.png",
+   "mask": "248-before.png",
+   "mask_sha": "f5951de7d96f18ddea15de574bf3c66ac428f224b8217c8e7ff9abb040b23921",
+   "workview": {
+    "sha": "1e3411dca5f0c23fd05e988f80eac885bbd33558778ad30b084796c3b1b2bb63",
+    "mask": {
+     "path": "docs/maintenance_v35/event_audit/masks/248-before.png",
+     "sha256": "f5951de7d96f18ddea15de574bf3c66ac428f224b8217c8e7ff9abb040b23921"
+    },
+    "camp": true,
+    "scene": "greengrass_isle",
+    "hud": true,
+    "targets": [
+     {
+      "label": "heracross",
+      "kind": "help",
+      "point": [
+       3436,
+       1120
+      ],
+      "box": [
+       3208,
+       825,
+       3738,
+       1248
+      ]
+     }
+    ],
+    "helpers": [
+     [
+      "heracross",
+      [
+       3436,
+       1120
+      ]
+     ],
+     [
+      "heracross",
+      [
+       1488,
+       1363
+      ]
+     ]
+    ],
+    "unresolved": [],
+    "seconds": 2.5996
+   },
+   "track": "e62361fd",
+   "label": "heracross",
+   "owner": [
+    3208,
+    825,
+    3738,
+    1248
+   ],
+   "point": [
+    3436,
+    1120
+   ],
+   "zoom": 0.99996,
+   "ack": "2026-12-15T17:20:29.016+08:00",
+   "screen": [
+    2304,
+    1440
+   ]
+  },
+  "252": {
+   "frame": "patrol_data/runs/2026-12-15/cmd-183238-f0653c84/screenshots/8903545e986e876e3cb7b60c2f17551db2397345a186cf31afb88601ab31ce15.png",
+   "mask": "252-before.png",
+   "mask_sha": "f6b71718b86f849e6be71ebf09af76125796cd5d3b9f3c486954041de9bcd5cc",
+   "workview": {
+    "sha": "8903545e986e876e3cb7b60c2f17551db2397345a186cf31afb88601ab31ce15",
+    "mask": {
+     "path": "docs/maintenance_v35/event_audit/masks/252-before.png",
+     "sha256": "f6b71718b86f849e6be71ebf09af76125796cd5d3b9f3c486954041de9bcd5cc"
+    },
+    "camp": true,
+    "scene": "greengrass_isle",
+    "hud": true,
+    "targets": [
+     {
+      "label": "helper",
+      "kind": "help",
+      "point": [
+       1728,
+       2556
+      ],
+      "box": [
+       1693,
+       2531,
+       2063,
+       2586
+      ]
+     },
+     {
+      "label": "helper",
+      "kind": "help",
+      "point": [
+       560,
+       1856
+      ],
+      "box": [
+       310,
+       1723,
+       723,
+       2281
+      ]
+     },
+     {
+      "label": "heracross",
+      "kind": "help",
+      "point": [
+       3463,
+       698
+      ],
+      "box": [
+       3188,
+       403,
+       3761,
+       863
+      ]
+     },
+     {
+      "label": "magoberry",
+      "kind": "berry",
+      "point": [
+       405,
+       1596
+      ],
+      "box": null
+     },
+     {
+      "label": "honey",
+      "kind": "ingredient",
+      "point": [
+       1603,
+       1686
+      ],
+      "box": null
+     },
+     {
+      "label": "beansausage",
+      "kind": "ingredient",
+      "point": [
+       1380,
+       1661
+      ],
+      "box": null
+     },
+     {
+      "label": "greengrasscorn",
+      "kind": "ingredient",
+      "point": [
+       1510,
+       1673
+      ],
+      "box": null
+     },
+     {
+      "label": "glossyavocado",
+      "kind": "ingredient",
+      "point": [
+       1468,
+       1668
+      ],
+      "box": null
+     }
+    ],
+    "helpers": [
+     [
+      "heracross",
+      [
+       1310,
+       1355
+      ]
+     ],
+     [
+      "heracross",
+      [
+       3463,
+       698
+      ]
+     ]
+    ],
+    "unresolved": [],
+    "seconds": 4.0939
+   },
+   "track": "83aacca8",
+   "label": "helper",
+   "owner": [
+    330,
+    1723,
+    740,
+    2278
+   ],
+   "point": [
+    560,
+    1878
+   ],
+   "zoom": 1.00003,
+   "ack": "2026-12-15T18:56:25.929+08:00",
+   "screen": [
+    2304,
+    1440
+   ]
+  },
+  "253": {
+   "frame": "patrol_data/runs/2026-12-15/cmd-183238-f0653c84/screenshots/91e4faded408eff6a3009eddcbc756f9d31d4469e6746a310bfc170eb0433e11.png",
+   "mask": "253-before.png",
+   "mask_sha": "bc152c4863654a225cb35c0ff60217c5df88d28c454eb2193de5db74f09e5cf4",
+   "workview": {
+    "sha": "91e4faded408eff6a3009eddcbc756f9d31d4469e6746a310bfc170eb0433e11",
+    "mask": {
+     "path": "docs/maintenance_v35/event_audit/masks/253-before.png",
+     "sha256": "bc152c4863654a225cb35c0ff60217c5df88d28c454eb2193de5db74f09e5cf4"
+    },
+    "camp": true,
+    "scene": "greengrass_isle",
+    "hud": true,
+    "targets": [
+     {
+      "label": "helper",
+      "kind": "help",
+      "point": [
+       2791,
+       2251
+      ],
+      "box": [
+       2736,
+       2226,
+       2856,
+       2281
+      ]
+     },
+     {
+      "label": "heracross",
+      "kind": "help",
+      "point": [
+       3261,
+       1123
+      ],
+      "box": [
+       2976,
+       833,
+       3533,
+       1278
+      ]
+     },
+     {
+      "label": "helper",
+      "kind": "help",
+      "point": [
+       1878,
+       2238
+      ],
+      "box": [
+       1803,
+       2218,
+       1910,
+       2261
+      ]
+     }
+    ],
+    "helpers": [
+     [
+      "heracross",
+      [
+       3261,
+       1123
+      ]
+     ],
+     [
+      "heracross",
+      [
+       550,
+       1521
+      ]
+     ]
+    ],
+    "unresolved": [],
+    "seconds": 3.884
+   },
+   "track": "95de537a",
+   "label": "heracross",
+   "owner": [
+    2988,
+    843,
+    3526,
+    1278
+   ],
+   "point": [
+    3266,
+    1120
+   ],
+   "zoom": 0.99983,
+   "ack": "2026-12-15T19:02:35.751+08:00",
+   "screen": [
+    2304,
+    1440
+   ]
+  },
+  "255": {
+   "frame": "patrol_data/runs/2026-12-15/cmd-183238-f0653c84/screenshots/94c33e8d140575e0e0d8ea574b7a7b00bafd4163d8c4cf3afd577d77a0b6bbaf.png",
+   "mask": "255-before.png",
+   "mask_sha": "75d2389222795c22e658d5d7766dce3a0588c92cdb792edf59db89633f56cd5a",
+   "workview": {
+    "sha": "94c33e8d140575e0e0d8ea574b7a7b00bafd4163d8c4cf3afd577d77a0b6bbaf",
+    "mask": {
+     "path": "docs/maintenance_v35/event_audit/masks/255-before.png",
+     "sha256": "75d2389222795c22e658d5d7766dce3a0588c92cdb792edf59db89633f56cd5a"
+    },
+    "camp": true,
+    "scene": "greengrass_isle",
+    "hud": true,
+    "targets": [
+     {
+      "label": "helper",
+      "kind": "help",
+      "point": [
+       1623,
+       1618
+      ],
+      "box": [
+       1508,
+       1563,
+       1768,
+       1988
+      ]
+     },
+     {
+      "label": "pureoil",
+      "kind": "ingredient",
+      "point": [
+       3818,
+       1578
+      ],
+      "box": null
+     },
+     {
+      "label": "greengrasssoybeans",
+      "kind": "ingredient",
+      "point": [
+       3658,
+       1593
+      ],
+      "box": null
+     }
+    ],
+    "helpers": [
+     [
+      "heracross",
+      [
+       1178,
+       2263
+      ]
+     ],
+     [
+      "heracross",
+      [
+       3658,
+       1228
+      ]
+     ]
+    ],
+    "unresolved": [],
+    "seconds": 5.4359
+   },
+   "track": "b529fdc5",
+   "label": "helper",
+   "owner": [
+    1490,
+    1553,
+    1740,
+    1983
+   ],
+   "point": [
+    1613,
+    1608
+   ],
+   "zoom": 1.12455,
+   "ack": "2026-12-15T19:39:03.583+08:00",
+   "screen": [
+    2304,
+    1440
+   ]
+  },
+  "257": {
+   "frame": "patrol_data/runs/2026-12-15/cmd-200015-e9cf79f6/screenshots/348587a87be05dec57f3a3548ff793969d3c3927cff4ad51b64d81ed5497ccc2.png",
+   "mask": "257-before.png",
+   "mask_sha": "0c3d4c7610ecf5da961f8a30e5a1fb095febe3cf1c00bd35d864bb5a0f28bb81",
+   "workview": {
+    "sha": "348587a87be05dec57f3a3548ff793969d3c3927cff4ad51b64d81ed5497ccc2",
+    "mask": {
+     "path": "docs/maintenance_v35/event_audit/masks/257-before.png",
+     "sha256": "0c3d4c7610ecf5da961f8a30e5a1fb095febe3cf1c00bd35d864bb5a0f28bb81"
+    },
+    "camp": true,
+    "scene": "greengrass_isle",
+    "hud": true,
+    "targets": [
+     {
+      "label": "helper",
+      "kind": "help",
+      "point": [
+       3078,
+       2203
+      ],
+      "box": [
+       2783,
+       2098,
+       3226,
+       2281
+      ]
+     }
+    ],
+    "helpers": [
+     [
+      "heracross",
+      [
+       3176,
+       863
+      ]
+     ],
+     [
+      "heracross",
+      [
+       1343,
+       923
+      ]
+     ]
+    ],
+    "unresolved": [],
+    "seconds": 1.6877
+   },
+   "track": "8157b3c6",
+   "label": "helper",
+   "owner": [
+    2783,
+    2098,
+    3226,
+    2281
+   ],
+   "point": [
+    3078,
+    2203
+   ],
+   "zoom": 0.99981,
+   "ack": "2026-12-15T20:15:42.589+08:00",
+   "screen": [
+    2304,
+    1440
+   ]
+  }
+ }
+}

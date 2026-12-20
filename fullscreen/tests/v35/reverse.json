@@ -1,0 +1,119 @@
+{
+ "source": "cmd-180612-d1505c5c 2026-12-15, observed relative geometry and filenames. Session and absolute camera context in tests are synthetic. No edge inference.",
+ "cases": [
+  {
+   "i": 1,
+   "gesture": [
+    [
+     2456,
+     1888
+    ],
+    [
+     2456,
+     1354
+    ]
+   ],
+   "at": "2026-12-15T18:08:05.057+08:00",
+   "before_after": [
+    "7f8e73aecd729c337f97a4eca60055c5a47126d59afb2344d6e609385ccdefa9.png",
+    "fae478f899ed6bd100935919660d7c30682b9573384572bd66e40f0a01a2a960.png"
+   ],
+   "geometry": [
+    {
+     "scale": 1.000165,
+     "dx": -0.66,
+     "dy": 38.48,
+     "inliers": 635,
+     "p80": 2.319,
+     "closure": 0.001,
+     "sites": [
+      253,
+      264
+     ]
+    },
+    {
+     "scale": 1.000268,
+     "dx": 0.67,
+     "dy": 0.09,
+     "inliers": 1060,
+     "p80": 1.742,
+     "closure": 0.0,
+     "sites": [
+      427,
+      393
+     ]
+    },
+    {
+     "scale": 1.000889,
+     "dx": 1.06,
+     "dy": 38.67,
+     "inliers": 542,
+     "p80": 4.092,
+     "closure": 0.018,
+     "sites": [
+      204,
+      242
+     ]
+    }
+   ],
+   "state": "REVERSED"
+  },
+  {
+   "i": 2,
+   "gesture": [
+    [
+     860,
+     1466
+    ],
+    [
+     860,
+     932
+    ]
+   ],
+   "at": "2026-12-15T18:08:22.443+08:00",
+   "before_after": [
+    "c57189d9c958c9c9bb6c5382b0ac62e864ac056047778e88ee94ef7a631a30ee.png",
+    "971c5985d39f0a81698ce5643ae8b203127c7b4b9dd22625b360003f5d007c11.png"
+   ],
+   "geometry": [
+    {
+     "scale": 1.000614,
+     "dx": -0.12,
+     "dy": 32.25,
+     "inliers": 685,
+     "p80": 3.281,
+     "closure": 0.001,
+     "sites": [
+      271,
+      268
+     ]
+    },
+    {
+     "scale": 0.999829,
+     "dx": 0.7,
+     "dy": -0.02,
+     "inliers": 1149,
+     "p80": 1.334,
+     "closure": 0.0,
+     "sites": [
+      420,
+      462
+     ]
+    },
+    {
+     "scale": 1.000092,
+     "dx": 0.38,
+     "dy": 32.15,
+     "inliers": 622,
+     "p80": 2.971,
+     "closure": 0.001,
+     "sites": [
+      248,
+      242
+     ]
+    }
+   ],
+   "state": "REVERSED"
+  }
+ ]
+}

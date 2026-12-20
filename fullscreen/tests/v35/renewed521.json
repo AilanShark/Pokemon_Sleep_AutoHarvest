@@ -1,0 +1,247 @@
+{
+ "run": {
+  "completed_laps": 0,
+  "direction_stages": [],
+  "segment_started_at": "2026-12-16T01:50:30.264+08:00",
+  "attempts": {
+   "patrol:seek-down": 21
+  },
+  "stage_recovery_history": [
+   {
+    "at": "2026-12-16T01:50:31.488+08:00",
+    "reason": "BOUNDARY_UNCONFIRMED：缺少對側邊界，已達重定位上限",
+    "stage": "patrol:lap-1-up",
+    "attempts": {},
+    "start_reinits": [
+     {
+      "lap": 1,
+      "at": "2026-12-16T00:55:14.061+08:00",
+      "stage": "patrol:lap-1-down"
+     },
+     {
+      "lap": 1,
+      "at": "2026-12-16T01:24:08.689+08:00",
+      "stage": "patrol:lap-1-down"
+     }
+    ]
+   }
+  ]
+ },
+ "cp": {
+  "camera_key": "b2a2268f0f9c3985.json",
+  "seek": "down",
+  "last_stage": "patrol:seek-down",
+  "scene_key": "greengrass_isle",
+  "edges": {},
+  "field_binding": {
+   "base": {
+    "scene": "greengrass_isle",
+    "profile": "mumu-0-fs",
+    "model": "SM-A546E",
+    "version": "3.10.0",
+    "native": [
+     3840,
+     2400
+    ],
+    "virtual": [
+     4666,
+     2916
+    ],
+    "work": [
+     1866,
+     1166
+    ],
+    "rotation": 90
+   },
+   "source": "1576fdabc954933fa7f2e57569cd18099b93e59f22026e654aa8bb7a7021af18",
+   "mode": "observed",
+   "key": "b2a2268f0f9c3985.json",
+   "at": "2026-12-16T01:56:21.409+08:00"
+  },
+  "start_reinits": [
+   {
+    "stage": "patrol:lap-1-up",
+    "lap": 1,
+    "at": "2026-12-16T01:51:09.243+08:00",
+    "evidence": "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/91d80ec6188dcf702418a48946c92e638bea68a60e50a2a282798db4aac4ff52.png"
+   }
+  ],
+  "island_observations": {
+   "key": "b2a2268f0f9c3985.json",
+   "scene": "greengrass_isle",
+   "traversal": [
+    {
+     "serial": 60,
+     "at": "2026-12-16T01:56:38.532+08:00",
+     "scale": 1.00061,
+     "dy": 0.1,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 61,
+     "at": "2026-12-16T01:56:57.059+08:00",
+     "scale": 1.00049,
+     "dy": 32.9,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 62,
+     "at": "2026-12-16T01:57:11.799+08:00",
+     "scale": 1.00036,
+     "dy": 50.7,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 63,
+     "at": "2026-12-16T01:57:29.040+08:00",
+     "scale": 1.00021,
+     "dy": -201.9,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 64,
+     "at": "2026-12-16T01:57:43.899+08:00",
+     "scale": 1.0002,
+     "dy": 53.7,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 65,
+     "at": "2026-12-16T01:57:58.540+08:00",
+     "scale": 0.99759,
+     "dy": 17.0,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 66,
+     "at": "2026-12-16T01:58:13.174+08:00",
+     "scale": 0.99995,
+     "dy": -96.8,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 67,
+     "at": "2026-12-16T01:58:31.643+08:00",
+     "scale": 1.00025,
+     "dy": -179.8,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 68,
+     "at": "2026-12-16T01:58:46.287+08:00",
+     "scale": 1.00012,
+     "dy": 37.5,
+     "scene": "greengrass_isle"
+    },
+    {
+     "serial": 69,
+     "at": "2026-12-16T01:59:00.894+08:00",
+     "scale": 1.00055,
+     "dy": -13.3,
+     "scene": "greengrass_isle"
+    }
+   ],
+   "settling": [
+    {
+     "stage": "patrol:seek-down",
+     "serial": 60,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/eadd3af97b4f7b2b7d122c1360142c849a7d92bbca7e5e476b8331c0b8a6ad70.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/496a5e7ca370a41faaffb9a83f31cc74f018bcdf58904aa732263480b52da391.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 61,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/7866c06ef17521b00e1e710d51d1f172a6d532ae63e11888e9eb526690535cba.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/525bce28b82f923c6010a573e4103832a9d944658628a010aed50bc779b23ed7.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 62,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/7edb8c90347218554e19cc9b0217bd5dd05b75f5ad872a3a770e2f6546d971f7.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/f09e0f0399fab505cc112bd056cd754d35bf04914a4a378af6a1ba0522ed7286.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 63,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/865519a767e5c65955182e1a4d89c65f9eaef1b05d5943e406afee9fc585839e.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/bcfb4857b8fa229f53899134db2e81424fe9eaa767fa24d5bcf12a81ab8512c9.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 64,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/6c4788caa788ee43d233fe7fe4be019d5e67ad2b6846d6d06d2d52bcfa17e226.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/caf6bb6b4969088d9daef77a036a656c7dc4d28a119204b2b50e040e00e1b550.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 65,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/18a195b19c871a55348dcd18ddde2361fb1b81747ef85b1d5aa67abdbbf4b603.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/9aa72932d4bec15b43920530398cd5533c83ad18a02334d1cb94247a0354da6b.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 66,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/8fb2894a70cfe947408424e51958e2295e62c03af3100b2a6be85e022da094e7.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/03cbe7b992e28d9abd508bfdbe033d3b20856442496085fe6e06b33c99faa7f0.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 67,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/90daac5b61f8d689213f884bd7454a0bcc3595779b0278b39f8d9481c5229318.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/f00769d2ca54e9ff11872e1c5b38c326f395779d47b4e83f697ca0f124e470f2.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 68,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/e881ae5634efa13a22aad28a1a628f631f0041fd18295602261643dbb7656a47.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/59cabbf2e2342bdfab9977a3cb50debc74f37bba32af05024d16a22a265df14b.png"
+     ]
+    },
+    {
+     "stage": "patrol:seek-down",
+     "serial": 69,
+     "rechecked": true,
+     "before_after": [
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/538a530ef14d8d3ae36cd7a7b12e5cce7ba9e2a4df871c90447dbc9cc094d589.png",
+      "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/1d15171b33332ffb25f229110d20a680ebe7647071459669789e6d516f2f4cda.png"
+     ]
+    }
+   ]
+  }
+ },
+ "segment": "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8",
+ "serial": 69,
+ "stamp": "2026-12-16T01:59:04.894000+08:00",
+ "pair": [
+  "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/1d15171b33332ffb25f229110d20a680ebe7647071459669789e6d516f2f4cda.png",
+  "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/795a20cc4cc595717a5a06c65101cabf4fbaea11f51efa0bf0f6157ad9f6bce6.png"
+ ],
+ "evidence": "e9188deadaf05728b44eaf02c39ef1748a21188ed400abdd193561d45501f624",
+ "scope": "v34 period after actual restart of unrecoverable upward leg. Reconstruct the first ten measured views under new camera. No turn, lap, reservation or gesture implied."
+}

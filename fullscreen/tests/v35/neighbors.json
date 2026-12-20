@@ -1,0 +1,509 @@
+{
+ "at": "2026-12-16T06:25:33.207+08:00",
+ "positions": "8bc0c9687e9d6eba0341f6d498d0398ffcad8f943cc4e4ee482ac6a140a6db35",
+ "draw": "7d4a63223eb85f5c79e7e314b409f2f8c83fb91e7499dcb89520d55a729ca268",
+ "script": "44725f341e08734454c40f438e5fdb0e5c807c6afc904346c389d8ae5243b0cb",
+ "task": "Two visible Heracross bodies per image only. Manual 640 by 400 visible extents with separate bodies at contact. No species score for other appearances. Initial review: images 3,10,13,19,23 and their adjacent times are development examples. The 25 frames in three sessions are correlated. Overlap > 0.29, centre within 18 horizontal and vertical review pixels and a unique match. Extra 214 detections constrain duplicate handling. No claim of action ownership.",
+ "items": [
+  {
+   "index": 0,
+   "path": "patrol_data/runs/2026-12-14/cmd-053914-a94d4b0e/screenshots/99771331f5b946ce15410a1096591408380f19569e0f0481fa742cc481551352.png",
+   "sha256": "99771331f5b946ce15410a1096591408380f19569e0f0481fa742cc481551352",
+   "status": "side",
+   "boxes640": [
+    [
+     155,
+     231,
+     196,
+     295
+    ],
+    [
+     377,
+     220,
+     451,
+     281
+    ]
+   ]
+  },
+  {
+   "index": 1,
+   "path": "patrol_data/runs/2026-12-14/cmd-053914-a94d4b0e/screenshots/fed4c2117c9f51be6c05491c473ff5497a848df92b1b59573e1630e8d6f93fe1.png",
+   "sha256": "fed4c2117c9f51be6c05491c473ff5497a848df92b1b59573e1630e8d6f93fe1",
+   "status": "side",
+   "boxes640": [
+    [
+     168,
+     228,
+     212,
+     293
+    ],
+    [
+     377,
+     220,
+     451,
+     281
+    ]
+   ]
+  },
+  {
+   "index": 2,
+   "path": "patrol_data/runs/2026-12-14/cmd-053914-a94d4b0e/screenshots/374364b5cd2f030eac1da5287498546fd486dca840cd1156efcda1d0c3644576.png",
+   "sha256": "374364b5cd2f030eac1da5287498546fd486dca840cd1156efcda1d0c3644576",
+   "status": "separate",
+   "boxes640": [
+    [
+     171,
+     231,
+     244,
+     292
+    ],
+    [
+     352,
+     219,
+     428,
+     280
+    ]
+   ]
+  },
+  {
+   "index": 3,
+   "path": "patrol_data/runs/2026-12-14/cmd-053914-a94d4b0e/screenshots/e45e96a7e05b6db8d9015e39f930923f0f18a442767f77e90a71125a3a906e3b.png",
+   "sha256": "e45e96a7e05b6db8d9015e39f930923f0f18a442767f77e90a71125a3a906e3b",
+   "status": "contact",
+   "boxes640": [
+    [
+     238,
+     229,
+     313,
+     291
+    ],
+    [
+     290,
+     219,
+     364,
+     280
+    ]
+   ]
+  },
+  {
+   "index": 4,
+   "path": "patrol_data/runs/2026-12-14/cmd-053914-a94d4b0e/screenshots/e7b229f0451aa0cc88331c683d08c80dc15f6dcee7878ba2ae5ef7fe19a6e333.png",
+   "sha256": "e7b229f0451aa0cc88331c683d08c80dc15f6dcee7878ba2ae5ef7fe19a6e333",
+   "status": "contact",
+   "boxes640": [
+    [
+     238,
+     229,
+     313,
+     291
+    ],
+    [
+     290,
+     219,
+     364,
+     280
+    ]
+   ]
+  },
+  {
+   "index": 5,
+   "path": "patrol_data/runs/2026-12-14/cmd-053914-a94d4b0e/screenshots/f5ab9270783ff0f36e4387d8a649d26d4a0ffac04fe046344ecd6ffdd7c9ace2.png",
+   "sha256": "f5ab9270783ff0f36e4387d8a649d26d4a0ffac04fe046344ecd6ffdd7c9ace2",
+   "status": "contact",
+   "boxes640": [
+    [
+     238,
+     233,
+     313,
+     291
+    ],
+    [
+     290,
+     221,
+     364,
+     280
+    ]
+   ]
+  },
+  {
+   "index": 6,
+   "path": "patrol_data/runs/2026-12-14/cmd-053914-a94d4b0e/screenshots/1399e14bd299d802be1ea4c742b559bf72e8542e332c72772344933c5d3cd818.png",
+   "sha256": "1399e14bd299d802be1ea4c742b559bf72e8542e332c72772344933c5d3cd818",
+   "status": "hud",
+   "boxes640": [
+    [
+     266,
+     307,
+     306,
+     357
+    ],
+    [
+     357,
+     295,
+     394,
+     357
+    ]
+   ]
+  },
+  {
+   "index": 7,
+   "path": "patrol_data/runs/2026-12-14/cmd-053914-a94d4b0e/screenshots/a28ddaa3880576794180b3c8249777d3209f5f6c27669bf1bddaf08d81a45e99.png",
+   "sha256": "a28ddaa3880576794180b3c8249777d3209f5f6c27669bf1bddaf08d81a45e99",
+   "status": "hud",
+   "boxes640": [
+    [
+     258,
+     307,
+     332,
+     357
+    ],
+    [
+     361,
+     300,
+     434,
+     357
+    ]
+   ]
+  },
+  {
+   "index": 8,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/cfc43491b370de4efcc9bdf136f8339c1ad47131636ba4de2ec11733f0233dd2.png",
+   "sha256": "cfc43491b370de4efcc9bdf136f8339c1ad47131636ba4de2ec11733f0233dd2",
+   "status": "hud",
+   "boxes640": [
+    [
+     253,
+     275,
+     327,
+     327
+    ],
+    [
+     323,
+     276,
+     402,
+     327
+    ]
+   ]
+  },
+  {
+   "index": 9,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/d7110f4c66c3ef7172145ed1a7800ba8e684ecdbd494cc23624cc43651d2a61e.png",
+   "sha256": "d7110f4c66c3ef7172145ed1a7800ba8e684ecdbd494cc23624cc43651d2a61e",
+   "status": "contact",
+   "boxes640": [
+    [
+     248,
+     209,
+     323,
+     271
+    ],
+    [
+     322,
+     209,
+     397,
+     271
+    ]
+   ]
+  },
+  {
+   "index": 10,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/66624e8154d9135d1035fbd0b5220d67cd93091466daa60608034a46971d587b.png",
+   "sha256": "66624e8154d9135d1035fbd0b5220d67cd93091466daa60608034a46971d587b",
+   "status": "contact",
+   "boxes640": [
+    [
+     248,
+     209,
+     323,
+     271
+    ],
+    [
+     322,
+     208,
+     399,
+     271
+    ]
+   ]
+  },
+  {
+   "index": 11,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/cad0f625618418f2a5a6bb15dab409cef4d7829af098e2f9d34fc04241728d2e.png",
+   "sha256": "cad0f625618418f2a5a6bb15dab409cef4d7829af098e2f9d34fc04241728d2e",
+   "status": "side",
+   "boxes640": [
+    [
+     182,
+     239,
+     253,
+     297
+    ],
+    [
+     332,
+     235,
+     374,
+     301
+    ]
+   ]
+  },
+  {
+   "index": 12,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/cb932cb867eb8c38f49cc7a45eef6e811541d5760d443219caacd772939faa63.png",
+   "sha256": "cb932cb867eb8c38f49cc7a45eef6e811541d5760d443219caacd772939faa63",
+   "status": "separate",
+   "boxes640": [
+    [
+     182,
+     236,
+     256,
+     297
+    ],
+    [
+     315,
+     237,
+     385,
+     297
+    ]
+   ]
+  },
+  {
+   "index": 13,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/aca5b4ff206e878253bc587ed1fb74f6e7a8085ff1d9a5fcd37f5dbc699eced4.png",
+   "sha256": "aca5b4ff206e878253bc587ed1fb74f6e7a8085ff1d9a5fcd37f5dbc699eced4",
+   "status": "separate",
+   "boxes640": [
+    [
+     236,
+     236,
+     311,
+     297
+    ],
+    [
+     312,
+     236,
+     388,
+     297
+    ]
+   ]
+  },
+  {
+   "index": 14,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/4cd1e8301dbb744a423a30c28d5641f6916c4ced157a57268c0c23ed8e2012ba.png",
+   "sha256": "4cd1e8301dbb744a423a30c28d5641f6916c4ced157a57268c0c23ed8e2012ba",
+   "status": "separate",
+   "boxes640": [
+    [
+     236,
+     236,
+     311,
+     297
+    ],
+    [
+     315,
+     237,
+     386,
+     297
+    ]
+   ]
+  },
+  {
+   "index": 15,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/7030b2bce75ae50c176031e533e6e23849fc170d98cefe4f9e477fe3c7f65fe3.png",
+   "sha256": "7030b2bce75ae50c176031e533e6e23849fc170d98cefe4f9e477fe3c7f65fe3",
+   "status": "side",
+   "boxes640": [
+    [
+     235,
+     235,
+     276,
+     301
+    ],
+    [
+     315,
+     238,
+     386,
+     297
+    ]
+   ]
+  },
+  {
+   "index": 16,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/bb7c9f006da980368eb72a8b05d371efbeab274abebcc3e8f3fa26077071f1fd.png",
+   "sha256": "bb7c9f006da980368eb72a8b05d371efbeab274abebcc3e8f3fa26077071f1fd",
+   "status": "side",
+   "boxes640": [
+    [
+     193,
+     157,
+     270,
+     219
+    ],
+    [
+     299,
+     156,
+     340,
+     222
+    ]
+   ]
+  },
+  {
+   "index": 17,
+   "path": "patrol_data/runs/2026-12-14/cmd-065126-ffa34ddb/screenshots/2abf4f3eed6264ad8fd5fbd26a551b1b5f6e2d828ead287816c302bbd0da752a.png",
+   "sha256": "2abf4f3eed6264ad8fd5fbd26a551b1b5f6e2d828ead287816c302bbd0da752a",
+   "status": "contact",
+   "boxes640": [
+    [
+     236,
+     189,
+     312,
+     251
+    ],
+    [
+     303,
+     200,
+     377,
+     262
+    ]
+   ]
+  },
+  {
+   "index": 18,
+   "path": "patrol_data/runs/2026-12-14/cmd-065126-ffa34ddb/screenshots/e5f09aa9470e587bdc6066f88780d7ce7a34c86964d24ce627e3d42b7c091428.png",
+   "sha256": "e5f09aa9470e587bdc6066f88780d7ce7a34c86964d24ce627e3d42b7c091428",
+   "status": "separate",
+   "boxes640": [
+    [
+     238,
+     191,
+     309,
+     251
+    ],
+    [
+     306,
+     203,
+     374,
+     262
+    ]
+   ]
+  },
+  {
+   "index": 19,
+   "path": "patrol_data/runs/2026-12-14/cmd-065126-ffa34ddb/screenshots/b60882f736dea001e90fa99e313357db3c81df71582ef62f31b83e5ed5d137de.png",
+   "sha256": "b60882f736dea001e90fa99e313357db3c81df71582ef62f31b83e5ed5d137de",
+   "status": "separate",
+   "boxes640": [
+    [
+     237,
+     189,
+     312,
+     250
+    ],
+    [
+     304,
+     202,
+     375,
+     262
+    ]
+   ]
+  },
+  {
+   "index": 20,
+   "path": "patrol_data/runs/2026-12-14/cmd-065126-ffa34ddb/screenshots/2caf30771e12ac0caaad50796b2cbd22e90b3142ac5eb96c4bc1c0ae320d6d78.png",
+   "sha256": "2caf30771e12ac0caaad50796b2cbd22e90b3142ac5eb96c4bc1c0ae320d6d78",
+   "status": "separate",
+   "boxes640": [
+    [
+     181,
+     191,
+     255,
+     251
+    ],
+    [
+     353,
+     203,
+     424,
+     263
+    ]
+   ]
+  },
+  {
+   "index": 21,
+   "path": "patrol_data/runs/2026-12-14/cmd-065126-ffa34ddb/screenshots/15d15208d8eadcfdff75c837789ae2591859a4dbff7ed2450e2080987408d7f4.png",
+   "sha256": "15d15208d8eadcfdff75c837789ae2591859a4dbff7ed2450e2080987408d7f4",
+   "status": "side",
+   "boxes640": [
+    [
+     184,
+     192,
+     253,
+     251
+    ],
+    [
+     342,
+     200,
+     380,
+     267
+    ]
+   ]
+  },
+  {
+   "index": 22,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/fdf318dfb021aff3f34f368ab98a85d39efcd3b52df351d95f2a57afbd61e94b.png",
+   "sha256": "fdf318dfb021aff3f34f368ab98a85d39efcd3b52df351d95f2a57afbd61e94b",
+   "status": "separate",
+   "boxes640": [
+    [
+     115,
+     89,
+     190,
+     151
+    ],
+    [
+     208,
+     126,
+     283,
+     187
+    ]
+   ]
+  },
+  {
+   "index": 23,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/a4e78dea935ce4fcd047a1c0ae6059db4729aa36a193cf946ef88b3856b066a3.png",
+   "sha256": "a4e78dea935ce4fcd047a1c0ae6059db4729aa36a193cf946ef88b3856b066a3",
+   "status": "separate",
+   "boxes640": [
+    [
+     139,
+     87,
+     217,
+     150
+    ],
+    [
+     207,
+     120,
+     286,
+     188
+    ]
+   ]
+  },
+  {
+   "index": 24,
+   "path": "patrol_data/runs/2026-12-14/cmd-192212-9b53cffb/screenshots/e8890330da5e976f5876a91908a90b654af5573ee627e6ef04891909d9f083e4.png",
+   "sha256": "e8890330da5e976f5876a91908a90b654af5573ee627e6ef04891909d9f083e4",
+   "status": "separate",
+   "boxes640": [
+    [
+     139,
+     85,
+     217,
+     150
+    ],
+    [
+     208,
+     122,
+     286,
+     188
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "scene": "taupe_hollow",
+ "purpose": "tuning and fixed regression only",
+ "items": [
+  {
+   "code": "crown",
+   "path": "PMSleep_runs_archive/2026-12-08/cmd-213527-23d760a4/screenshots/e77ee1b8922404cf349c68e21700858e76767edd4acfe20588aa736d213732aa.png",
+   "source": "e77ee1b8922404cf349c68e21700858e76767edd4acfe20588aa736d213732aa",
+   "split": "taupe_diagnostic",
+   "target": {
+    "species_id": "214",
+    "form_id": "standard_female",
+    "pose": "介面遮",
+    "box": [
+     1408,
+     1568,
+     1789,
+     1878
+    ],
+    "source": "v29a_45.0"
+   },
+   "expect": "partial"
+  },
+  {
+   "code": "arm",
+   "path": "PMSleep_runs_archive/2026-12-07/cmd-105601-51b6ea3e/screenshots/11bf5e20c17023057d8376a4fe6d5f0351598040326f8417e8266e228177ded3.png",
+   "source": "11bf5e20c17023057d8376a4fe6d5f0351598040326f8417e8266e228177ded3",
+   "split": "taupe_reserved",
+   "target": {
+    "species_id": "214",
+    "form_id": null,
+    "pose": "介面重遮",
+    "box": [
+     1190,
+     1798,
+     1651,
+     2138
+    ],
+    "source": "v29a_24.1"
+   },
+   "expect": "partial"
+  },
+  {
+   "code": "eyes",
+   "path": "PMSleep_runs_archive/2026-12-07/cmd-111058-b0faaeaa/screenshots/f0331154a0bc76dd195c5fead81ceb43ad2af0accee6cd872bfc95b5e6ab866b.png",
+   "source": "f0331154a0bc76dd195c5fead81ceb43ad2af0accee6cd872bfc95b5e6ab866b",
+   "split": "taupe_fresh",
+   "target": {
+    "species_id": "214",
+    "form_id": null,
+    "pose": "介面重遮",
+    "box": [
+     2336,
+     2035,
+     2618,
+     2144
+    ],
+    "source": "v29a_28.0"
+   },
+   "expect": "partial"
+  },
+  {
+   "code": "seeds",
+   "path": "PMSleep_runs_archive/2026-12-07/cmd-095205-0ce875b3/screenshots/38c71e5fc357d1538715d1650ad1161089f109d21f18e1c9fbbafc94c323dec3.png",
+   "source": "38c71e5fc357d1538715d1650ad1161089f109d21f18e1c9fbbafc94c323dec3",
+   "split": "taupe_diagnostic",
+   "target": {
+    "species_id": "254",
+    "form_id": null,
+    "pose": "介面遮",
+    "box": [
+     1789,
+     1930,
+     2314,
+     2144
+    ],
+    "source": "v29a_20.4"
+   },
+   "expect": "partial"
+  },
+  {
+   "code": "tip1",
+   "path": "PMSleep_runs_archive/2026-12-08/cmd-213527-23d760a4/screenshots/699cf6bdfcabc1101ffd96fb6097979da5f50e4172e75c82bd53a7f94c46ef76.png",
+   "source": "699cf6bdfcabc1101ffd96fb6097979da5f50e4172e75c82bd53a7f94c46ef76",
+   "split": "taupe_diagnostic",
+   "target": {
+    "species_id": "254",
+    "form_id": null,
+    "pose": "介面重遮",
+    "box": [
+     1530,
+     2051,
+     1638,
+     2144
+    ],
+    "source": "v29a_48.4"
+   },
+   "expect": "abstain"
+  },
+  {
+   "code": "tip2",
+   "path": "PMSleep_runs_archive/2026-12-07/cmd-044154-fa2f3922/screenshots/d9801569ab032d17dd9b57a7a9087dc5b286e1a5602de9d242a9eeb39a0bb589.png",
+   "source": "d9801569ab032d17dd9b57a7a9087dc5b286e1a5602de9d242a9eeb39a0bb589",
+   "split": "taupe_fresh",
+   "target": {
+    "species_id": "254",
+    "form_id": null,
+    "pose": "介面重遮",
+    "box": [
+     1517,
+     2051,
+     1648,
+     2144
+    ],
+    "source": "v29a_12.4"
+   },
+   "expect": "abstain"
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "raw": {
+  "dark": {
+   "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/e18383c1eafb7641314453d035e440a5593c0c2c336e96597558afbf015b2df3.png",
+   "sha256": "e18383c1eafb7641314453d035e440a5593c0c2c336e96597558afbf015b2df3"
+  },
+  "bright": {
+   "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/0e847ebb6d471513136fca0977331b8467e0c8341e45ee923c8f64c907e4e049.png",
+   "sha256": "0e847ebb6d471513136fca0977331b8467e0c8341e45ee923c8f64c907e4e049"
+  },
+  "rank": {
+   "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/94a682756f7f7be3325ffc3e4150b8a1997d1d4f55ad37d4a7f1f303ea8bc877.png",
+   "sha256": "94a682756f7f7be3325ffc3e4150b8a1997d1d4f55ad37d4a7f1f303ea8bc877"
+  },
+  "real_skill": {
+   "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/1aee56525e80547c8601b00c1bc61b22a5befe55da9133450d859c5097d9220f.png",
+   "sha256": "1aee56525e80547c8601b00c1bc61b22a5befe55da9133450d859c5097d9220f"
+  },
+  "before": {
+   "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/056879744d3d0d997bfca81d92414b8f6caf6af4a225de425276a8023cd31a42.png",
+   "sha256": "056879744d3d0d997bfca81d92414b8f6caf6af4a225de425276a8023cd31a42"
+  },
+  "check": {
+   "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/496e0abdb4762dca3bf9323750add462982206efa7be661ec4b8956b5f51ee3d.png",
+   "sha256": "496e0abdb4762dca3bf9323750add462982206efa7be661ec4b8956b5f51ee3d"
+  },
+  "return1": {
+   "path": "docs/maintenance_v35/paired-liveC4/0011-4b975d9dbda5.png",
+   "sha256": "4b975d9dbda5611caea87f41dafdb3da968081457770bd0df4a60dcb3e71b994"
+  },
+  "return2": {
+   "path": "docs/maintenance_v35/paired-liveC4/0012-2c1dcc1fbc17.png",
+   "sha256": "2c1dcc1fbc17ea8152af87aa02e5cd4a604c66e74b111fae241872744ff63131"
+  }
+ },
+ "note": "第 526 循環。原圖與實送紀錄，測試時序及控制狀態為隔離模擬。",
+ "source": "docs/maintenance_v35/seek/rank526c04.json",
+ "sha256": "dac3557d66f42642d4cd4e6d9c9819bb1fb081842ddecf454b2fcf19d8b750e2",
+ "row": {
+  "at": "2026-12-16T17:06:37.103+08:00",
+  "label": "helper",
+  "body": [
+   1110,
+   2038
+  ],
+  "track": "dd24bef9",
+  "skill": false,
+  "model_box": [
+   1003,
+   1988,
+   1223,
+   2368
+  ],
+  "immediate": true,
+  "sent": 5,
+  "tap_ack": "2026-12-16T17:06:26.654+08:00",
+  "redo_count": 0,
+  "planned": 10,
+  "planned_rows_native": [
+   1989,
+   2059
+  ],
+  "sent_per_row": [
+   5,
+   0
+  ],
+  "sent_native": [
+   [
+    825,
+    1989
+   ],
+   [
+    871,
+    1989
+   ],
+   [
+    916,
+    1989
+   ],
+   [
+    961,
+    1989
+   ],
+   [
+    1006,
+    1989
+   ]
+  ],
+  "target_id": "dd24bef9",
+  "display_name": "夢幻",
+  "row_strategy": {
+   "source": "v34",
+   "reason": "no_current_core",
+   "veto": false,
+   "binding": {
+    "target_id": "dd24bef9",
+    "species_id": "151",
+    "form_id": "standard",
+    "name_zh_tw": "夢幻",
+    "variant": null,
+    "status": "confirmed",
+    "pose": "front",
+    "bbox_reference": [
+     827,
+     1638,
+     1006,
+     1852
+    ],
+    "geometry_verified": true,
+    "zoom": 1.00002,
+    "occluded": false,
+    "clipped": false
+   },
+   "measured": null,
+   "immediate": true,
+   "planning_ms": 7.17,
+   "device_dispatch": {
+    "viewport": [
+     2304,
+     1440
+    ],
+    "device_xy": [
+     [
+      495,
+      1193
+     ],
+     [
+      523,
+      1193
+     ],
+     [
+      550,
+      1193
+     ],
+     [
+      577,
+      1193
+     ],
+     [
+      604,
+      1193
+     ]
+    ],
+    "sent_mono": [
+     238809.796,
+     238810.046,
+     238811.906,
+     238812.171,
+     238812.437
+    ],
+    "reference_match": true
+   }
+  },
+  "row_seconds": [
+   {
+    "row": 1,
+    "sent": 5,
+    "refreshed": 1,
+    "verify_s": 0.1299307999724988,
+    "tap_s": 0.3861701000132598,
+    "wait_s": 0.7523473000037484,
+    "prior_to_check_s": 3.3999967854470015e-06,
+    "check_s": 0.1553381999838166,
+    "before_refresh_s": 0.6558006999839563,
+    "to_last_wait_s": 3.032021999999415
+   },
+   {
+    "row": 2,
+    "sent": 0,
+    "refreshed": 0,
+    "verify_s": 0.0,
+    "tap_s": 0.0,
+    "wait_s": 0.0,
+    "prior_to_check_s": 0.8328298999986146
+   }
+  ],
+  "frame_check": {
+   "phase": "pre-row",
+   "row": 2,
+   "serial_before": 55,
+   "serial_after": 60,
+   "sent": 5,
+   "checked_at": "2026-12-16T17:06:36.092+08:00",
+   "base_mono": 238806.671,
+   "checked_mono": 238813.484,
+   "reason": "連點重辨無法唯一確認同一幫手的位置",
+   "images": [
+    "0e847ebb6d471513136fca0977331b8467e0c8341e45ee923c8f64c907e4e049.png",
+    "496e0abdb4762dca3bf9323750add462982206efa7be661ec4b8956b5f51ee3d.png"
+   ],
+   "complete": true,
+   "row_seconds": [
+    {
+     "row": 1,
+     "sent": 5,
+     "refreshed": 1,
+     "verify_s": 0.1299307999724988,
+     "tap_s": 0.3861701000132598,
+     "wait_s": 0.7523473000037484,
+     "prior_to_check_s": 3.3999967854470015e-06,
+     "check_s": 0.1553381999838166,
+     "before_refresh_s": 0.6558006999839563,
+     "to_last_wait_s": 3.032021999999415
+    },
+    {
+     "row": 2,
+     "sent": 0,
+     "refreshed": 0,
+     "verify_s": 0.0,
+     "tap_s": 0.0,
+     "wait_s": 0.0,
+     "prior_to_check_s": 0.8328298999986146
+    }
+   ],
+   "fraction": 0.10151901669758813
+  },
+  "result": "INTERRUPTED",
+  "reason": "連點重辨無法唯一確認同一幫手的位置"
+ },
+ "actor": {
+  "role": "helper",
+  "species_id": "151",
+  "form_id": "standard",
+  "name_zh_tw": "夢幻",
+  "variant": null,
+  "status": "confirmed",
+  "score": 0.7875,
+  "reason": "實景姿態、局部特徵、輪廓與配色相符",
+  "candidates": [
+   {
+    "species_id": "151",
+    "name_zh": "夢幻",
+    "score": 0.7875
+   }
+  ],
+  "evidence": {
+   "pose_source_sha256": "d0a5c143c3ef84e54fbe098581516b13b8a15db66eb12a49a14d86ac0c76af23",
+   "calibration": "c0200",
+   "pose": "front",
+   "partial_hud": false,
+   "silhouette_iou": 0.7015,
+   "alternative": "38",
+   "margin": 0.2839,
+   "body_palette": 0.9888,
+   "face_palette": 0.9889,
+   "shiny_palette": null,
+   "local": {
+    "warm_core": 1.0,
+    "pink_support": 0.2926
+   },
+   "scale_ratio_xy": [
+    0.9327,
+    0.9643
+   ]
+  },
+  "box_work": [
+   402,
+   796,
+   489,
+   900
+  ],
+  "contour_work": 3260,
+  "bbox_reference": [
+   827,
+   1638,
+   1006,
+   1852
+  ],
+  "bbox_native": [
+   496.2,
+   982.8,
+   603.6,
+   1111.2
+  ],
+  "width": 179,
+  "height": 214,
+  "center_x": 916.5,
+  "model_bottom_y": 1852,
+  "core_reference": [
+   905,
+   1690
+  ],
+  "contour_reference_est": 13808.61,
+  "mask_status": "visible_color_support",
+  "contour_native_est": 4971.1,
+  "bbox_area": 38306,
+  "zoom": 1.00002,
+  "predicted_reference": {
+   "width": 182.69,
+   "height": 227.36,
+   "contour": 15623.29,
+   "source": "MODEL_L3",
+   "ppu": 66.668,
+   "pose": {
+    "width": 191.99,
+    "height": 221.99,
+    "contour": 20096.36,
+    "n": 60,
+    "source": "round2"
+   }
+  },
+  "predicted_native": {
+   "width": 109.61,
+   "height": 136.41,
+   "contour": 5624.38,
+   "source": "MODEL_L3",
+   "ppu": 40.0008,
+   "pose": {
+    "width": 115.19,
+    "height": 133.19,
+    "contour": 7234.69,
+    "n": 60,
+    "source": "round2"
+   }
+  },
+  "size_ratio": [
+   0.932,
+   0.964
+  ],
+  "geometry_verified": true,
+  "pose": "front",
+  "occluded": false,
+  "clipped": false,
+  "floating": true,
+  "ground_reference": [
+   922,
+   1900
+  ],
+  "bubble": [
+   1110,
+   1873
+  ],
+  "bubble_owner": "help",
+  "safe_body_virtual": [
+   1110,
+   2038
+  ],
+  "target_id": "dd24bef9",
+  "observation_id": null,
+  "v34_box_virtual": [
+   1003,
+   1988,
+   1223,
+   2368
+  ],
+  "display_name": "夢幻"
+ }
+}

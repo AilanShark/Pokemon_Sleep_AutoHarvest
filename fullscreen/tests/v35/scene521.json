@@ -1,0 +1,20 @@
+{
+ "scope": "v34 upper exit replay. No input or new endpoint.",
+ "version": "753f5ba24504",
+ "at": "2026-12-16T00:54:59.412+08:00",
+ "directory": "patrol_data/runs/2026-12-15/cmd-230057-529746b1",
+ "images": {
+  "origin": "be51a69899c46bf323bba6a735057a7c6208ef7afcaf8a08fc708afe693b246d",
+  "before": "ace96f25730de8c7fec1eaf8b488a663011a8ddbc7e47d05ea9ac02a03d89321",
+  "preflight": "48b7cccd7aa86c324a3a7fb13de605b328d207d4d5d7a01a92df241be6e69cc2",
+  "early": "62e14ab66799700d28dc04744aa3e1b0bb6a9a4b79cbcb547d9601db634f6935",
+  "after": "3405caadb11fc6e6723c2a3dc037afc280ae51e2c3dc1db036e48fc59ea3ca10"
+ },
+ "originals": {
+  "origin": "b5c8588030579c3dbe70a95a4510e1b8bc2d5df64c1682093a57ec1c3afe7013",
+  "before": "916877bd3ed4411ee56a4b322ab9568b73514e4b5feedcabcd97cd4253041005",
+  "preflight": "abacf25e2280961f3b7d4a9e759afb06ec624d2378b3c69b7499786ce818a182",
+  "early": "8ea28aa2ea954efdc136a7fbab579faf61477f7cfa3c6389aefa4e67f14b9c0a",
+  "after": "90f2ca6689bc5212f309eff6f240ef007d4b59c3fae220455024962a32bf00a1"
+ }
+}

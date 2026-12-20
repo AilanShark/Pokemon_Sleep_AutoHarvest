@@ -1,0 +1,421 @@
+{
+ "event_id": "cmd-20261216-003708-7fec6ef3/6a5b29d6",
+ "target_id": "6a5b29d6",
+ "sequence": "cmd-230057-529746b1",
+ "job": "85b666d5acc04032beecb2c6895b9101",
+ "split": "supplemental_only",
+ "cycle": 521,
+ "tap_ack": "2026-12-16T00:57:15.562+08:00",
+ "species_id": "282",
+ "name_zh_tw": "沙奈朵",
+ "form_id": "standard",
+ "variant": null,
+ "pose": "front",
+ "area": "greengrass_isle",
+ "game_version": "3.10.0",
+ "program": [
+  "2026-12-15-fullscreen-v34",
+  "753f5ba24504"
+ ],
+ "screen": [
+  2304,
+  1440
+ ],
+ "display": 8,
+ "reference_space": [
+  3840,
+  2400
+ ],
+ "zoom_vs_ortho18": 1.00023,
+ "context": "confirmed_main_skill",
+ "body": {
+  "bbox_reference": [
+   883,
+   1340,
+   1208,
+   1791
+  ],
+  "body_width": 325,
+  "body_height": 451,
+  "body_center_x": 1045.5,
+  "model_bottom_y": 1791,
+  "pose": "front",
+  "contour_area_reference_est": 59508.32,
+  "verified_geometry": true,
+  "partial": false,
+  "clipped": false
+ },
+ "source": {
+  "pre": {
+   "recorded_at": "2026-12-16T00:57:12.902+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/11c5b123a9985a2ad3e8a3d1d89862521d135b131a3556812105244710e314a8.png",
+   "sha256": "11c5b123a9985a2ad3e8a3d1d89862521d135b131a3556812105244710e314a8",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/71ca938efaceb753cb92378a72330f6d45e76791b38dc5cd611d7411f569137f.png",
+   "sha256_reference": "71ca938efaceb753cb92378a72330f6d45e76791b38dc5cd611d7411f569137f",
+   "hud_energy_read_visually": 798042
+  },
+  "caption": {
+   "recorded_at": "2026-12-16T00:57:22.342+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/58cf02ef1917ae64468de5f17de462e0b372809583606da6135e8976fe637f62.png",
+   "sha256": "58cf02ef1917ae64468de5f17de462e0b372809583606da6135e8976fe637f62",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/a7aaea84fdb56143668c8a835c5377e07adb3a2254f0f27a3f8d09dbe52fc5c6.png",
+   "sha256_reference": "a7aaea84fdb56143668c8a835c5377e07adb3a2254f0f27a3f8d09dbe52fc5c6",
+   "hud_energy_read_visually": null
+  },
+  "first": {
+   "recorded_at": "2026-12-16T00:57:36.931+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/34d9014a55bd864200e858af5832fe59772a95a9bf42d3354d6bf882dc9dfa51.png",
+   "sha256": "34d9014a55bd864200e858af5832fe59772a95a9bf42d3354d6bf882dc9dfa51",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/a1582ced8b653a3ba76835dd8763c926291e02205b95f479e62477ce99b9a53b.png",
+   "sha256_reference": "a1582ced8b653a3ba76835dd8763c926291e02205b95f479e62477ce99b9a53b",
+   "hud_energy_read_visually": 798042
+  },
+  "second": {
+   "recorded_at": "2026-12-16T00:57:37.867+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/0a6ad02957f326c4cc0532cff6277314943dcc434b0ff745a77300d7053e9f85.png",
+   "sha256": "0a6ad02957f326c4cc0532cff6277314943dcc434b0ff745a77300d7053e9f85",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/0cfce1e72afeba959c9e0e6534556e5e9d72d95197b25e74dea93f2e1080dee5.png",
+   "sha256_reference": "0cfce1e72afeba959c9e0e6534556e5e9d72d95197b25e74dea93f2e1080dee5",
+   "hud_energy_read_visually": 798042
+  },
+  "before_ground": {
+   "recorded_at": "2026-12-16T01:05:16.418+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/6958bcff6a6252a61822e012727b4361d40f9fab6a7dccfd9480f846d4a10825.png",
+   "sha256": "6958bcff6a6252a61822e012727b4361d40f9fab6a7dccfd9480f846d4a10825",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/64572df0b28a45c3d5b208b8b70b9d505328abafd8f523d9131e87aa1c4b2f56.png",
+   "sha256_reference": "64572df0b28a45c3d5b208b8b70b9d505328abafd8f523d9131e87aa1c4b2f56",
+   "hud_energy_read_visually": 798374
+  },
+  "after_ground": {
+   "recorded_at": "2026-12-16T01:05:26.342+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/e16cf4a2c7caf3b06929157cdb384c8ce3069f6ab539466399b5141bcfbd1397.png",
+   "sha256": "e16cf4a2c7caf3b06929157cdb384c8ce3069f6ab539466399b5141bcfbd1397",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/4e2c3b97d993680f8f360517e90b7749515e8225f7581bea12cf9843996c6ec0.png",
+   "sha256_reference": "4e2c3b97d993680f8f360517e90b7749515e8225f7581bea12cf9843996c6ec0",
+   "hud_energy_read_visually": 798374
+  },
+  "flight_capture": {
+   "recorded_at": "2026-12-16T01:05:27.690+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/c1e5eb9e665d5ef9a7cbcb1e28feb91df6e76c1dd169e7fe49c9acb65da16e5a.png",
+   "sha256": "c1e5eb9e665d5ef9a7cbcb1e28feb91df6e76c1dd169e7fe49c9acb65da16e5a",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/51644d9cd582f919f6cbb62624fe06732351ec55381bf4876c701a1f3255689c.png",
+   "sha256_reference": "51644d9cd582f919f6cbb62624fe06732351ec55381bf4876c701a1f3255689c",
+   "hud_energy_read_visually": 798374
+  },
+  "last_before_swipe": {
+   "recorded_at": "2026-12-16T01:05:42.467+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/e63a886560b8e63f02842128b6f8b1cbea559cf14131a38aa809b8d3f0fb577d.png",
+   "sha256": "e63a886560b8e63f02842128b6f8b1cbea559cf14131a38aa809b8d3f0fb577d",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/c97f31cfcbe1229bd9e408c10b86a8a9f5cb1c8fbd0f62faf1f62f6a207566e1.png",
+   "sha256_reference": "c97f31cfcbe1229bd9e408c10b86a8a9f5cb1c8fbd0f62faf1f62f6a207566e1",
+   "hud_energy_read_visually": 798488
+  },
+  "rescan": {
+   "recorded_at": "2026-12-16T01:06:09.784+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/2fa24417bc415abb6b32c16cea0f1a1bbc6eb4bfc9bba58b11771293e72038ce.png",
+   "sha256": "2fa24417bc415abb6b32c16cea0f1a1bbc6eb4bfc9bba58b11771293e72038ce",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/ac587c5aa7b1ba9beb97b1dd2513cb51208b74deb79a29ba9f3798cf059b2702.png",
+   "sha256_reference": "ac587c5aa7b1ba9beb97b1dd2513cb51208b74deb79a29ba9f3798cf059b2702",
+   "hud_energy_read_visually": 798488
+  }
+ },
+ "objects": [
+  {
+   "id": "6a5b29d6/0",
+   "kind": "berry",
+   "item": "magoberry",
+   "name_zh_tw": "芒芒果",
+   "visibility": "new_stable_observed_twice",
+   "observations": [
+    {
+     "observation": "first",
+     "position_reference": [
+      1076,
+      1928
+     ],
+     "body": {
+      "bbox_reference": [
+       1062,
+       1346,
+       1406,
+       1824
+      ],
+      "body_width": 344,
+      "body_height": 478,
+      "body_center_x": 1234.0,
+      "model_bottom_y": 1824,
+      "pose": "front",
+      "contour_area_reference_est": 68013.74,
+      "verified_geometry": true,
+      "partial": false,
+      "clipped": false
+     },
+     "observed_offset": {
+      "dx": -158.0,
+      "dy": 104,
+      "relative_dx": -0.4593,
+      "relative_dy": 0.21757
+     },
+     "pre_equivalent_xy": [
+      1122.709,
+      1887.379
+     ],
+     "normalized_to_pre": {
+      "dx": 77.209,
+      "dy": 96.379,
+      "relative_dx": 0.23757,
+      "relative_dy": 0.2137
+     },
+     "registration": {
+      "forward": [
+       [
+        1.058794675330722,
+        -6.03016373302985e-05,
+        -112.46084747874781
+       ],
+       [
+        6.03016373302985e-05,
+        1.058794675330722,
+        -70.46345256329374
+       ],
+       [
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "reverse": [
+       [
+        0.944561973854413,
+        -2.4139513994986757e-05,
+        106.4071960406498
+       ],
+       [
+        2.4139513994986757e-05,
+        0.944561973854413,
+        66.23784984806052
+       ],
+       [
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "inliers": [
+       498,
+       478
+      ],
+      "closure_px": 0.152
+     },
+     "zoom": 1.05897
+    },
+    {
+     "observation": "second",
+     "position_reference": [
+      1076,
+      1928
+     ],
+     "body": {
+      "bbox_reference": [
+       1062,
+       1346,
+       1406,
+       1824
+      ],
+      "body_width": 344,
+      "body_height": 478,
+      "body_center_x": 1234.0,
+      "model_bottom_y": 1824,
+      "pose": "front",
+      "contour_area_reference_est": 67776.54,
+      "verified_geometry": true,
+      "partial": false,
+      "clipped": false
+     },
+     "observed_offset": {
+      "dx": -158.0,
+      "dy": 104,
+      "relative_dx": -0.4593,
+      "relative_dy": 0.21757
+     },
+     "pre_equivalent_xy": [
+      1123.568,
+      1887.488
+     ],
+     "normalized_to_pre": {
+      "dx": 78.068,
+      "dy": 96.488,
+      "relative_dx": 0.24021,
+      "relative_dy": 0.21394
+     },
+     "registration": {
+      "forward": [
+       [
+        1.0588672047066212,
+        -9.156768411011725e-05,
+        -113.5145800423992
+       ],
+       [
+        9.156768411011725e-05,
+        1.0588672047066212,
+        -70.72459092899508
+       ],
+       [
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "reverse": [
+       [
+        0.9443768171506702,
+        0.00010989646186566863,
+        107.20644846286888
+       ],
+       [
+        -0.00010989646186566863,
+        0.9443768171506702,
+        66.84761323993256
+       ],
+       [
+        0.0,
+        0.0,
+        1.0
+       ]
+      ],
+      "inliers": [
+       463,
+       441
+      ],
+      "closure_px": 0.0314
+     },
+     "zoom": 1.0591
+    }
+   ]
+  }
+ ],
+ "supplemental_event_count": 1,
+ "observed_new_sites": 1,
+ "distribution_use": false,
+ "eligible_for_scale_analysis": false,
+ "animation": true,
+ "occlusion_or_crop": false,
+ "uncertainty": "Body shifts during actual main skill as zoom changes. First landing time and exact spawning position are not visible. One newly present stationary site. Confirmed on two independent camp frames. Caption and moving item excluded as position sources. Pre-image grass and return site inspected visually. Never use as a dedicated skill fit.",
+ "recovery": {
+  "target": "b4b64ac1",
+  "ledger": "NO_LONGER_VISIBLE",
+  "visibility": "GROUND_CLEAR",
+  "input": 913,
+  "kind": "ground_residual",
+  "confirmed_at_site": true,
+  "recorded_result": "UNKNOWN_THEN_CLEAR",
+  "energy_before": 798374,
+  "energy_later": 798488,
+  "inventory_count_inferred": null,
+  "links": {
+   "second": {
+    "transform": [
+     [
+      1.0001201398077542,
+      -7.81904004252732e-05,
+      -0.2542159510736407
+     ],
+     [
+      7.81904004252732e-05,
+      1.0001201398077542,
+      -0.46780656949482635
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "inliers": 822,
+    "reference_projection": [
+     1075.72,
+     1927.85
+    ]
+   },
+   "before_ground": {
+    "transform": [
+     [
+      0.9998762431124191,
+      -0.00020001144508646936,
+      0.06205080970862567
+     ],
+     [
+      0.00020001144508646936,
+      0.9998762431124191,
+      -0.45910135744817065
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "inliers": 720,
+    "reference_projection": [
+     1075.54,
+     1927.52
+    ]
+   },
+   "last_before_swipe": {
+    "transform": [
+     [
+      1.0000464395967363,
+      -1.4125688803077491e-06,
+      -0.3735221378533326
+     ],
+     [
+      1.4125688803077491e-06,
+      1.0000464395967363,
+      -0.016481867940958232
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "inliers": 858,
+    "reference_projection": [
+     1075.67,
+     1928.07
+    ]
+   },
+   "rescan": {
+    "transform": [
+     [
+      0.9999864200434526,
+      -0.0002301562700376393,
+      -0.18044203812631998
+     ],
+     [
+      0.0002301562700376393,
+      0.9999864200434526,
+      -163.83539832597606
+     ],
+     [
+      0.0,
+      0.0,
+      1.0
+     ]
+    ],
+    "inliers": 487,
+    "reference_projection": [
+     1075.36,
+     1764.39
+    ]
+   }
+  },
+  "caution": "Energy increased before the next swipe. Distinct cleared site and HUD evidence only. Evidence-write order does not establish the order of RAW frame capture."
+ },
+ "evidence": {
+  "seek/521_skill_check.json": "0531dab71a8fdb533d02b8ecfdd64ff918389bd48b59ade0a0e6f776d1bc3e93",
+  "seek/521_ground_check.json": "f13c8427f98d3f8adc43a7cf4d7e81b2220c1a1ded816b4e20de67b65fe94bbb",
+  "seek/skill521_details.json": "064444373586cb020eb7cbcffc232dd6ee384358ee3f60ec8f5b7584c7126b7d"
+ },
+ "source_script": "c0e2034599835904527accba88dbeb507fb745d9127f9c0757f5cf53aabe5848"
+}

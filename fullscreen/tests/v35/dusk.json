@@ -1,0 +1,545 @@
+{
+ "evidence_role": "training and development negative controls only",
+ "cases": [
+  {
+   "index": 21,
+   "key": "8be674316a0405896f462796c55a573cff4a70dc58369f276176f3c7aa26dd4b",
+   "path": "PMSleep_runs_archive/2026-12-06/cmd-173723-fca5f607/screenshots/8be674316a0405896f462796c55a573cff4a70dc58369f276176f3c7aa26dd4b.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      1122,
+      504,
+      1464,
+      984
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2520,
+      336,
+      3006,
+      828
+     ]
+    },
+    {
+     "species_id": "213",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "visible",
+     "box": [
+      3120,
+      516,
+      3354,
+      696
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      3114,
+      792,
+      3438,
+      1056
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      1044,
+      1182,
+      1350,
+      1434
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "key": "02467af725d1214f74ddacd1618c0612a53669a4f6fcc648feba6977041fbd24",
+   "path": "PMSleep_runs_archive/2026-12-06/cmd-181451-66725bfb/screenshots/02467af725d1214f74ddacd1618c0612a53669a4f6fcc648feba6977041fbd24.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      1122,
+      504,
+      1464,
+      984
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2520,
+      336,
+      3006,
+      828
+     ]
+    },
+    {
+     "species_id": "213",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "visible",
+     "box": [
+      3180,
+      504,
+      3402,
+      690
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      3150,
+      780,
+      3450,
+      1056
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      1146,
+      1176,
+      1326,
+      1458
+     ]
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "key": "aadbc558c67f8d3a8d6a9bff5613f7257232553ddb2e7b768b60ca256c5a14d3",
+   "path": "PMSleep_runs_archive/2026-12-06/cmd-185656-e0125222/screenshots/aadbc558c67f8d3a8d6a9bff5613f7257232553ddb2e7b768b60ca256c5a14d3.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      1122,
+      510,
+      1464,
+      984
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2520,
+      336,
+      3006,
+      828
+     ]
+    },
+    {
+     "species_id": "213",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "visible",
+     "box": [
+      3198,
+      504,
+      3420,
+      690
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2994,
+      798,
+      3306,
+      1056
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      1044,
+      1164,
+      1374,
+      1434
+     ]
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "key": "4147be6e335634b75a313ba8104fdc9fc8cdb23dd7c6cef3d95346becfb38bf3",
+   "path": "PMSleep_runs_archive/2026-12-08/cmd-005214-6b431cb7/screenshots/4147be6e335634b75a313ba8104fdc9fc8cdb23dd7c6cef3d95346becfb38bf3.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      780,
+      822,
+      1254,
+      1488
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2940,
+      630,
+      3642,
+      1278
+     ]
+    },
+    {
+     "species_id": "254",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1644,
+      1806,
+      2172,
+      2142
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      3390,
+      1980,
+      3840,
+      2142
+     ]
+    },
+    {
+     "species_id": null,
+     "unscored_cue": "214",
+     "form_id": null,
+     "pose": "tiny_fragment",
+     "box": [
+      3804,
+      1044,
+      3840,
+      1152
+     ]
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "key": "9534f5181f58bf0c1bf338267e952c13bc1064797f1d227ccc4f17faa62fa52e",
+   "path": "PMSleep_runs_archive/2026-12-08/cmd-185541-5225c3d3/screenshots/9534f5181f58bf0c1bf338267e952c13bc1064797f1d227ccc4f17faa62fa52e.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      960,
+      906,
+      1434,
+      1560
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      3288,
+      714,
+      3840,
+      1404
+     ]
+    },
+    {
+     "species_id": "254",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1122,
+      2022,
+      1590,
+      2142
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2634,
+      828,
+      3078,
+      1194
+     ]
+    },
+    {
+     "species_id": null,
+     "unscored_cue": "214",
+     "form_id": null,
+     "pose": "tiny_fragment",
+     "box": [
+      1884,
+      2094,
+      1986,
+      2142
+     ]
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "key": "06c69898489963631bdd4580415d25f9e79e0d1492c1639ac9aad4ecc526db27",
+   "path": "PMSleep_runs_archive/2026-12-08/cmd-192103-24105266/screenshots/06c69898489963631bdd4580415d25f9e79e0d1492c1639ac9aad4ecc526db27.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      960,
+      900,
+      1434,
+      1554
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2916,
+      588,
+      3588,
+      1266
+     ]
+    },
+    {
+     "species_id": "254",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2790,
+      1722,
+      3342,
+      2142
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      2100,
+      2022,
+      2520,
+      2142
+     ]
+    },
+    {
+     "species_id": null,
+     "unscored_cue": "214",
+     "form_id": null,
+     "pose": "tiny_fragment",
+     "box": [
+      3816,
+      1116,
+      3840,
+      1212
+     ]
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "key": "1a0505cce9908f5f8865de7b8efee3d76c1f81622547a86c08d46315235511b5",
+   "path": "PMSleep_runs_archive/2026-12-08/cmd-232418-a99a0d84/screenshots/1a0505cce9908f5f8865de7b8efee3d76c1f81622547a86c08d46315235511b5.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      774,
+      834,
+      1248,
+      1488
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      3048,
+      648,
+      3726,
+      1344
+     ]
+    },
+    {
+     "species_id": "254",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      2868,
+      1896,
+      3084,
+      2142
+     ]
+    },
+    {
+     "species_id": null,
+     "unscored_cue": "214",
+     "form_id": null,
+     "pose": "tiny_fragment",
+     "box": [
+      3792,
+      1092,
+      3840,
+      1212
+     ]
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "key": "c4493b10713a0cd53eaf394aa819a3566476f4b73708cb2d0a53b4ca7b5ec5fe",
+   "path": "PMSleep_runs_archive/2026-12-09/cmd-162107-d4478630/screenshots/c4493b10713a0cd53eaf394aa819a3566476f4b73708cb2d0a53b4ca7b5ec5fe.png",
+   "pose_match": false,
+   "scene": "camp",
+   "targets": [
+    {
+     "species_id": "389",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      906,
+      942,
+      1326,
+      1524
+     ]
+    },
+    {
+     "species_id": "697",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "side",
+     "box": [
+      2616,
+      690,
+      3162,
+      1278
+     ]
+    },
+    {
+     "species_id": "254",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "incomplete",
+     "box": [
+      1380,
+      1806,
+      1848,
+      2142
+     ]
+    },
+    {
+     "species_id": null,
+     "unscored_cue": "214",
+     "form_id": null,
+     "pose": "tiny_fragment",
+     "box": [
+      1152,
+      2052,
+      1302,
+      2142
+     ]
+    },
+    {
+     "species_id": "214",
+     "unscored_cue": null,
+     "form_id": null,
+     "pose": "front",
+     "box": [
+      2586,
+      1770,
+      2964,
+      2076
+     ]
+    }
+   ]
+  }
+ ]
+}

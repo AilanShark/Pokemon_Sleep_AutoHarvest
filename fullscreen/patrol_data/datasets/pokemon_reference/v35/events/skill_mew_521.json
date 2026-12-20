@@ -1,0 +1,514 @@
+{
+ "event_id": "cmd-20261216-003708-7fec6ef3/37b6fa89",
+ "target_id": "37b6fa89",
+ "sequence": "cmd-230057-529746b1",
+ "job": "85b666d5acc04032beecb2c6895b9101",
+ "split": "supplemental_only",
+ "cycle": 521,
+ "tap_ack": "2026-12-16T01:19:28.421+08:00",
+ "species_id": "151",
+ "name_zh_tw": "夢幻",
+ "form_id": "standard",
+ "variant": null,
+ "pose": "front",
+ "area": "greengrass_isle",
+ "game_version": "3.10.0",
+ "program": [
+  "2026-12-15-fullscreen-v34",
+  "753f5ba24504"
+ ],
+ "screen": [
+  2304,
+  1440
+ ],
+ "display": 8,
+ "reference_space": [
+  3840,
+  2400
+ ],
+ "zoom_vs_ortho18": 1.059251,
+ "context": "confirmed_main_skill",
+ "body": {
+  "bbox_reference": [
+   2766,
+   1649,
+   2976,
+   1883
+  ],
+  "body_width": 210,
+  "body_height": 234,
+  "body_center_x": 2871.0,
+  "model_bottom_y": 1883,
+  "pose": "front",
+  "contour_area_reference_est": 18035.9,
+  "verified_geometry": true,
+  "partial": false,
+  "clipped": false
+ },
+ "detached_ground": [
+  2885,
+  1922
+ ],
+ "source": {
+  "pre": {
+   "recorded_at": "2026-12-16T01:19:27.781+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/9ad9a8ca1f2af9b54d51886148ab3bd71173ba6fb3239aa1ea91f7f106b5ac03.png",
+   "sha256": "9ad9a8ca1f2af9b54d51886148ab3bd71173ba6fb3239aa1ea91f7f106b5ac03",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/85d34f6519743d87d222656f445efc25031565ced65f191c8c9695d30df107ce.png",
+   "sha256_reference": "85d34f6519743d87d222656f445efc25031565ced65f191c8c9695d30df107ce",
+   "hud_energy_read_visually": 798820
+  },
+  "first": {
+   "recorded_at": "2026-12-16T01:19:45.329+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/a26b65efe0aa3c4c16f9d744154f88065747c4ca29988f48dea2d72c89092bf4.png",
+   "sha256": "a26b65efe0aa3c4c16f9d744154f88065747c4ca29988f48dea2d72c89092bf4",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/030a3416c8733ccc7a00447772a9f92b54c1c6dc89e25e5d87204aa7bb12ca60.png",
+   "sha256_reference": "030a3416c8733ccc7a00447772a9f92b54c1c6dc89e25e5d87204aa7bb12ca60",
+   "hud_energy_read_visually": 798820
+  },
+  "second": {
+   "recorded_at": "2026-12-16T01:19:45.929+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/c3b1100dc880baf9688b831687c1f76edabb629346005c1858caac3d88ceba7c.png",
+   "sha256": "c3b1100dc880baf9688b831687c1f76edabb629346005c1858caac3d88ceba7c",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/08e393c9f64de5ea675e37cea0180d8864bac28eb69fc65dd998bb937a81a7a0.png",
+   "sha256_reference": "08e393c9f64de5ea675e37cea0180d8864bac28eb69fc65dd998bb937a81a7a0",
+   "hud_energy_read_visually": 798820
+  },
+  "pre_vertical": {
+   "recorded_at": "2026-12-16T01:24:31.171+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/1b2503b04f026a365a4e0ad649cfd159b31aafb33d1250502dfc404b45173599.png",
+   "sha256": "1b2503b04f026a365a4e0ad649cfd159b31aafb33d1250502dfc404b45173599",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/128db9ca336bb63feed693b1c79ef20d64c005f792826c695209159e4d320bda.png",
+   "sha256_reference": "128db9ca336bb63feed693b1c79ef20d64c005f792826c695209159e4d320bda",
+   "hud_energy_read_visually": 798820
+  },
+  "cleared_edge": {
+   "recorded_at": "2026-12-16T01:24:31.771+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/711fed913edf025707b151fe2ea2152bfe54e6ec714fdb23f820ffdf22008766.png",
+   "sha256": "711fed913edf025707b151fe2ea2152bfe54e6ec714fdb23f820ffdf22008766",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/9af40fa0e156c47b2b4a0393d671cae4b509bcd9b20089812b45dce9b9b7724b.png",
+   "sha256_reference": "9af40fa0e156c47b2b4a0393d671cae4b509bcd9b20089812b45dce9b9b7724b",
+   "hud_energy_read_visually": 798820
+  },
+  "pre_collection": {
+   "recorded_at": "2026-12-16T01:24:38.515+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/d91da87a85cae121cf31224f26a146e54333d2123a751e89199e9580343db5ae.png",
+   "sha256": "d91da87a85cae121cf31224f26a146e54333d2123a751e89199e9580343db5ae",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/30ef9abc4ae5a9a4b3eef094e421a34281a985be3d75313651aca00eccd52008.png",
+   "sha256_reference": "30ef9abc4ae5a9a4b3eef094e421a34281a985be3d75313651aca00eccd52008",
+   "hud_energy_read_visually": 798820
+  },
+  "receipt": {
+   "recorded_at": "2026-12-16T01:24:47.960+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/f191bb88ec9e38039576e4c75822fbd9ac0bf24b9e3006382326ec8cb9de51f6.png",
+   "sha256": "f191bb88ec9e38039576e4c75822fbd9ac0bf24b9e3006382326ec8cb9de51f6",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/8a20370dc7b362f598d37c2e2539fc3d5edd5ee441aefa2df12ebac5eded20be.png",
+   "sha256_reference": "8a20370dc7b362f598d37c2e2539fc3d5edd5ee441aefa2df12ebac5eded20be",
+   "hud_energy_read_visually": 798977
+  },
+  "flight_excluded": {
+   "recorded_at": "2026-12-16T01:24:49.298+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/5c403deec74517ec8d5a764ee3221d4da3dfdad2590da188f5883e05a1fb5aab.png",
+   "sha256": "5c403deec74517ec8d5a764ee3221d4da3dfdad2590da188f5883e05a1fb5aab",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/5925a198276cfa6145df7e6a9e4abca60aff225b88f7277c9404112d506a5bf4.png",
+   "sha256_reference": "5925a198276cfa6145df7e6a9e4abca60aff225b88f7277c9404112d506a5bf4",
+   "hud_energy_read_visually": 798820
+  },
+  "caption": {
+   "recorded_at": "2026-12-16T01:19:34.530+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/9420d9f17bc76d647bbc9c36d29f1e98858388d4f1238865ee1936ea16cc35a6.png",
+   "sha256": "9420d9f17bc76d647bbc9c36d29f1e98858388d4f1238865ee1936ea16cc35a6",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/35bc79f3452acf3720a7584011d6622ad4ac3aad6a56252a343ec45e219d4e61.png",
+   "sha256_reference": "35bc79f3452acf3720a7584011d6622ad4ac3aad6a56252a343ec45e219d4e61",
+   "hud_energy_read_visually": null
+  }
+ },
+ "objects": [
+  {
+   "id": "37b6fa89/0",
+   "kind": "berry",
+   "item": "magoberry",
+   "name_zh_tw": "芒芒果",
+   "visibility": "occluded_below_HUD_then_visible_twice",
+   "reference_xy": [
+    3196,
+    1964
+   ],
+   "first_clear_xy_reprojected": [
+    3197.04,
+    1964.16
+   ],
+   "confirmed_views": [
+    "cleared_edge",
+    "pre_collection"
+   ],
+   "recovered_site_pre_offset": {
+    "dx": 23.65,
+    "dy": 236.35,
+    "relative_dx": 0.11262,
+    "relative_dy": 1.01004
+   },
+   "return_diagnostics": [
+    {
+     "frame": "first",
+     "zoom": 1.12459,
+     "body": {
+      "bbox_reference": [
+       3095,
+       1696,
+       3293,
+       1941
+      ],
+      "body_width": 198,
+      "body_height": 245,
+      "body_center_x": 3194.0,
+      "model_bottom_y": 1941,
+      "pose": "front",
+      "contour_area_reference_est": 20734.09,
+      "verified_geometry": true,
+      "partial": false,
+      "clipped": false
+     },
+     "ground_reference": [
+      3192,
+      1968
+     ],
+     "descriptor_only": {
+      "dx": 2.75,
+      "dy": 235.02,
+      "relative_dx": 0.01389,
+      "relative_dy": 0.95927
+     }
+    },
+    {
+     "frame": "second",
+     "zoom": 1.125522,
+     "body": {
+      "bbox_reference": [
+       3095,
+       1686,
+       3299,
+       1931
+      ],
+      "body_width": 204,
+      "body_height": 245,
+      "body_center_x": 3197.0,
+      "model_bottom_y": 1931,
+      "pose": "front",
+      "contour_area_reference_est": 20086.02,
+      "verified_geometry": true,
+      "partial": false,
+      "clipped": false
+     },
+     "ground_reference": [
+      3196,
+      1962
+     ],
+     "descriptor_only": {
+      "dx": -0.49,
+      "dy": 245.15,
+      "relative_dx": -0.0024,
+      "relative_dy": 1.00061
+     }
+    }
+   ]
+  }
+ ],
+ "supplemental_event_count": 1,
+ "observed_new_sites": 1,
+ "distribution_use": false,
+ "eligible_for_scale_analysis": false,
+ "animation": true,
+ "occlusion_or_crop": true,
+ "uncertainty": "Only one exposed site scored after the intervening vertical move. Return positions are backwards projections of the later site, not visible contact points, not safe coordinates. A partly flower-covered stack and moving items do not establish new positions, ownership or quantities. The exact landing time is unknown. No fitting or skill-specific extension.",
+ "registrations_from_pre_collection": {
+  "pre": {
+   "forward": [
+    [
+     0.9411595419149981,
+     -0.0004901144454066493,
+     -112.33397736629092
+    ],
+    [
+     0.0004901144454066493,
+     0.9411595419149981,
+     269.3488590174197
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "reverse": [
+    [
+     1.062486493236424,
+     0.00047999503865921866,
+     119.34564291772533
+    ],
+    [
+     -0.00047999503865921866,
+     1.062486493236424,
+     -286.49021621413164
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "inliers": [
+    209,
+    210
+   ],
+   "projected_site": [
+    2894.65,
+    2119.35
+   ],
+   "closure": 0.147
+  },
+  "first": {
+   "forward": [
+    [
+     1.0000869930495109,
+     1.1074243814961806e-05,
+     0.45025645680737886
+    ],
+    [
+     -1.1074243814961806e-05,
+     1.0000869930495109,
+     211.88414758609505
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "reverse": [
+    [
+     0.999959849690651,
+     -1.5381311661948176e-05,
+     -0.35479672316974914
+    ],
+    [
+     1.5381311661948176e-05,
+     0.999959849690651,
+     -211.9684790540627
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "inliers": [
+    435,
+    418
+   ],
+   "projected_site": [
+    3196.75,
+    2176.02
+   ],
+   "closure": 0.2338
+  },
+  "second": {
+   "forward": [
+    [
+     1.0001597809935494,
+     -1.0803393778942631e-05,
+     0.016854772160492092
+    ],
+    [
+     1.0803393778942631e-05,
+     1.0001597809935494,
+     211.80107647614824
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "reverse": [
+    [
+     0.9998781800950682,
+     -6.761418119876895e-05,
+     -0.010378949268905945
+    ],
+    [
+     6.761418119876895e-05,
+     0.9998781800950682,
+     -211.90693397207
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "inliers": [
+    314,
+    312
+   ],
+   "projected_site": [
+    3196.51,
+    2176.15
+   ],
+   "closure": 0.1977
+  },
+  "pre_vertical": {
+   "forward": [
+    [
+     0.9999418026770588,
+     0.00022101027377653283,
+     0.510067135431248
+    ],
+    [
+     -0.00022101027377653283,
+     0.9999418026770588,
+     212.2444416620513
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "reverse": [
+    [
+     0.9998064074736701,
+     -0.000516054155807394,
+     -0.22308749333190928
+    ],
+    [
+     0.000516054155807394,
+     0.9998064074736701,
+     -212.28962277227052
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "inliers": [
+    358,
+    371
+   ],
+   "projected_site": [
+    3196.76,
+    2175.42
+   ],
+   "closure": 1.2598
+  },
+  "cleared_edge": {
+   "forward": [
+    [
+     0.9999512243666965,
+     -4.006278399411865e-06,
+     1.2042009752332408
+    ],
+    [
+     4.006278399411865e-06,
+     0.9999512243666965,
+     0.2397006806640245
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "reverse": [
+    [
+     0.9998466978107413,
+     6.297562641342494e-05,
+     -0.5876684560938875
+    ],
+    [
+     -6.297562641342494e-05,
+     0.9998466978107413,
+     0.127060598977986
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "inliers": [
+    732,
+    733
+   ],
+   "projected_site": [
+    3197.04,
+    1964.16
+   ],
+   "closure": 0.2351
+  },
+  "receipt": {
+   "forward": [
+    [
+     0.9999227015380944,
+     9.167650613932325e-05,
+     -0.015520832430687324
+    ],
+    [
+     -9.167650613932325e-05,
+     0.9999227015380944,
+     0.16308062876759374
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "reverse": [
+    [
+     1.0000410482090072,
+     -0.00010534824592877108,
+     0.11595894233330387
+    ],
+    [
+     0.00010534824592877108,
+     1.0000410482090072,
+     -0.15747369382694143
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "inliers": [
+    545,
+    532
+   ],
+   "projected_site": [
+    3195.92,
+    1963.72
+   ],
+   "closure": 0.0476
+  }
+ },
+ "recovery": {
+  "target": "b394a11c",
+  "ledger": "DEPARTED",
+  "input": 979,
+  "previous_drag": 978,
+  "kind": "ground_residual",
+  "energy_before": 798820,
+  "energy_later": 798977,
+  "inventory_count_inferred": null,
+  "caution": "Independent v34 recorded two-frame departure and energy increase after verified vertical relocation. EXCLUDE the flight image, caption and hidden locations. Storage times are not capture order."
+ },
+ "evidence": {
+  "seek/521_skill_second.json": "55b903e34ba2cd2a4267d20f10f6f8206551a41fb64dcd45c8e012d1d24f8626",
+  "seek/521_ground_second.json": "24a14f9287a598cdfc4e2e235bd93780610c93f365e4a91c17145c5dcd352e9d",
+  "seek/mew521_a.json": "dd842f5209d937939a0c6a03a0910c2cca6e428d0d1997a1ced6787c3ea54c96",
+  "seek/mew521_series.json": "8deba505a8958e6406204b966577bb8011a0d7e0b52cd684373eb10a45319dd9"
+ },
+ "source_script": "43e6f7490f10f5a40c8c11a3e476106e114bbcbc1445fa543658b048a825598e"
+}

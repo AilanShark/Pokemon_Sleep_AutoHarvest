@@ -1,0 +1,22 @@
+{
+ "session": {
+  "skill_zoom_visit": {
+   "state": "CANCELLED",
+   "at": "2026-12-16T01:23:37.302+08:00",
+   "run": "cmd-20261216-003708-7fec6ef3",
+   "ack": "2026-12-16T01:19:28.421+08:00"
+  },
+  "drop_reload_reserved_at": "2026-12-16T01:23:37.302+08:00",
+  "last_field_adjustment": null
+ },
+ "run_id": "cmd-20261216-003708-7fec6ef3",
+ "started": "2026-12-16T00:37:08.622+08:00",
+ "basis": "Reserved then cancelled with zero OPEN inputs. New event after shared 30 min cooldown only. No live instruction.",
+ "reference": "1d1beffb4c47d91ad797b1fc5f5ceb4e2e8f61402d0aa056d7fc02fd07e8cb90",
+ "verified": {
+  "state": "CANCELLED",
+  "checked": "2026-12-16T01:46:45.158+08:00",
+  "tap_ack": "2026-12-16T01:43:15.643+08:00",
+  "run": "cmd-20261216-003708-7fec6ef3"
+ }
+}

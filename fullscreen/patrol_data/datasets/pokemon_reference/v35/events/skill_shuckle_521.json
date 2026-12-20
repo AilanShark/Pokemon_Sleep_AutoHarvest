@@ -1,0 +1,366 @@
+{
+ "event_id": "cmd-20261216-003708-7fec6ef3/30d00aa3",
+ "target_id": "30d00aa3",
+ "sequence": "cmd-230057-529746b1",
+ "job": "85b666d5acc04032beecb2c6895b9101",
+ "split": "supplemental_only",
+ "cycle": "521",
+ "tap_ack": "2026-12-16T01:43:15.643+08:00",
+ "species_id": "213",
+ "name_zh_tw": "壺壺",
+ "form_id": "standard",
+ "variant": "normal",
+ "pose": "front",
+ "area": "greengrass_isle",
+ "game_version": "3.10.0",
+ "program": [
+  "2026-12-15-fullscreen-v34",
+  "753f5ba24504"
+ ],
+ "screen": [
+  2304,
+  1440
+ ],
+ "display": 8,
+ "reference_space": [
+  3840,
+  2400
+ ],
+ "zoom_vs_ortho18": null,
+ "relative_zoom_fits": [
+  {
+   "scale": 1.06665,
+   "dx": 0.5,
+   "dy": -0.0,
+   "inliers": 661
+  },
+  {
+   "scale": 1.06663,
+   "dx": 0.5,
+   "dy": -0.0,
+   "inliers": 670
+  }
+ ],
+ "context": "confirmed_main_skill",
+ "body": {
+  "bbox_reference": [
+   2554,
+   782,
+   2891,
+   1068
+  ],
+  "body_width": 337,
+  "body_height": 286,
+  "body_center_x": 2722.5,
+  "model_bottom_y": 1068,
+  "pose": "front",
+  "contour_area_reference_est": 40955.65,
+  "verified_geometry": false,
+  "partial": false,
+  "clipped": false
+ },
+ "source": {
+  "pre": {
+   "recorded_at": "2026-12-16T01:43:13.806+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/d04e15ed525e1ca75aacdeeba69b68dccfceefaddf1e17b7dbadfb13d0e5ebb2.png",
+   "sha256": "d04e15ed525e1ca75aacdeeba69b68dccfceefaddf1e17b7dbadfb13d0e5ebb2",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/ed52075c98c0116b3206d2ae165d29b9cf0ec6c8b3adee5daa2fd4700ff2acab.png",
+   "sha256_reference": "ed52075c98c0116b3206d2ae165d29b9cf0ec6c8b3adee5daa2fd4700ff2acab",
+   "hud_energy_read_visually": 800340
+  },
+  "caption": {
+   "recorded_at": "2026-12-16T01:43:21.486+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/c15673c3fa2924471fe8936c95622b27b9360c3914dc173d17ce565afbe3ca54.png",
+   "sha256": "c15673c3fa2924471fe8936c95622b27b9360c3914dc173d17ce565afbe3ca54",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/1f74f7a07c99b7239131a4c06fac7731fc3fa2414d71f13a4704c5cbe3e3072a.png",
+   "sha256_reference": "1f74f7a07c99b7239131a4c06fac7731fc3fa2414d71f13a4704c5cbe3e3072a",
+   "hud_energy_read_visually": null
+  },
+  "first": {
+   "recorded_at": "2026-12-16T01:43:34.413+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/48c3dc2674248cbb77f868ded0473a136fcfc6ddd5fa05d877425c73d56d4383.png",
+   "sha256": "48c3dc2674248cbb77f868ded0473a136fcfc6ddd5fa05d877425c73d56d4383",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/57c6c0f324272891849bb1f908c249f695e668a533bb1d4dbe937ffc60b56cf5.png",
+   "sha256_reference": "57c6c0f324272891849bb1f908c249f695e668a533bb1d4dbe937ffc60b56cf5",
+   "hud_energy_read_visually": 800340
+  },
+  "second": {
+   "recorded_at": "2026-12-16T01:43:34.965+08:00",
+   "original": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/58fd693a7a94c8ed311de2969ec7b73b46fe03e14fe3b2a75886849cba7cd767.png",
+   "sha256": "58fd693a7a94c8ed311de2969ec7b73b46fe03e14fe3b2a75886849cba7cd767",
+   "reference": "patrol_data/runs/2026-12-15/cmd-230057-529746b1/screenshots/76bcb18414134e7ab09266e3948618585c83baa968f342b5519b52c908c0b83a.png",
+   "sha256_reference": "76bcb18414134e7ab09266e3948618585c83baa968f342b5519b52c908c0b83a",
+   "hud_energy_read_visually": 800340
+  },
+  "before_ground": {
+   "recorded_at": "2026-12-16T01:46:46.069+08:00",
+   "original": "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/e6154c4399a63c51e8dfded019cb35e43315b6384891659f7f901b28b2ef55ae.png",
+   "sha256": "e6154c4399a63c51e8dfded019cb35e43315b6384891659f7f901b28b2ef55ae",
+   "reference": "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/ec5bfe9e13213065d2b24d9ebb5abe0031896b9d5a8948b7ae5d070a928ba1ac.png",
+   "sha256_reference": "ec5bfe9e13213065d2b24d9ebb5abe0031896b9d5a8948b7ae5d070a928ba1ac",
+   "hud_energy_read_visually": 800340
+  },
+  "after_ground": {
+   "recorded_at": "2026-12-16T01:46:57.486+08:00",
+   "original": "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/e7230ecd02fa080b9877527e369a1b16ffceb74854c425a28ff3057e98343868.png",
+   "sha256": "e7230ecd02fa080b9877527e369a1b16ffceb74854c425a28ff3057e98343868",
+   "reference": "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/92b205fef0a892ad6074ec2c74cecf7826f5c4f5805af93e456272c97bebc348.png",
+   "sha256_reference": "92b205fef0a892ad6074ec2c74cecf7826f5c4f5805af93e456272c97bebc348",
+   "hud_energy_read_visually": 800508
+  },
+  "flight_capture": {
+   "recorded_at": "2026-12-16T01:46:58.682+08:00",
+   "original": "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/7c5de1d23c8af9185c3cdab511c8f13181ced42af5fda25d9bbb65db0e6e73e5.png",
+   "sha256": "7c5de1d23c8af9185c3cdab511c8f13181ced42af5fda25d9bbb65db0e6e73e5",
+   "reference": "patrol_data/runs/2026-12-16/cmd-014552-39e8fcc8/screenshots/19584f6ee60d0f7a158fad9fbf8938b3944bbbfc246ec41563b237cd50eebe37.png",
+   "sha256_reference": "19584f6ee60d0f7a158fad9fbf8938b3944bbbfc246ec41563b237cd50eebe37",
+   "hud_energy_read_visually": 800340
+  }
+ },
+ "objects": [
+  {
+   "id": "30d00aa3/0",
+   "kind": "berry",
+   "item": "lumberry",
+   "name_zh_tw": "木子果",
+   "visibility": "two_return_views_then_ground_recheck",
+   "ground_reference_xy": [
+    2846,
+    1196
+   ],
+   "relative_to_each_view": [
+    {
+     "source": "pre",
+     "visible": false,
+     "body": {
+      "bbox_reference": [
+       2554,
+       782,
+       2891,
+       1068
+      ],
+      "body_width": 337,
+      "body_height": 286,
+      "body_center_x": 2722.5,
+      "model_bottom_y": 1068,
+      "pose": "front",
+      "contour_area_reference_est": 40955.65,
+      "verified_geometry": false,
+      "partial": false,
+      "clipped": false
+     },
+     "position": null,
+     "control_position_before_spawn": [
+      2787.4069861967146,
+      1196.1406612555709
+     ],
+     "dx": 64.907,
+     "dy": 128.141,
+     "relative_dx": 0.1926,
+     "relative_dy": 0.44804,
+     "same_patch_score": 0.30116,
+     "ground_to_view": [
+      [
+       0.937271885533953,
+       4.654081653929642e-06,
+       119.92563368542598
+      ],
+      [
+       -4.654081653929642e-06,
+       0.937271885533953,
+       75.17673167335002
+      ],
+      [
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "view_to_ground": [
+      [
+       1.066764327378469,
+       -2.3537701153402657e-05,
+       -127.90067934816001
+      ],
+      [
+       2.3537701153402657e-05,
+       1.066764327378469,
+       -80.26103902544732
+      ],
+      [
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "inliers": [
+      593,
+      591
+     ]
+    },
+    {
+     "source": "first",
+     "visible": true,
+     "body": {
+      "bbox_reference": [
+       2595,
+       755,
+       2957,
+       1060
+      ],
+      "body_width": 362,
+      "body_height": 305,
+      "body_center_x": 2776.0,
+      "model_bottom_y": 1060,
+      "pose": "front",
+      "contour_area_reference_est": 46470.62,
+      "verified_geometry": false,
+      "partial": false,
+      "clipped": false
+     },
+     "position": [
+      2846,
+      1196
+     ],
+     "control_position_before_spawn": null,
+     "dx": 70.0,
+     "dy": 136,
+     "relative_dx": 0.19337,
+     "relative_dy": 0.4459,
+     "same_patch_score": 0.99839,
+     "ground_to_view": [
+      [
+       1.0000710273923477,
+       7.176362047642456e-05,
+       0.4641198632151692
+      ],
+      [
+       -7.176362047642456e-05,
+       1.0000710273923477,
+       0.259631410999036
+      ],
+      [
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "view_to_ground": [
+      [
+       0.9999485218748,
+       -1.732752209172849e-05,
+       -0.5184170104372647
+      ],
+      [
+       1.732752209172849e-05,
+       0.9999485218748,
+       -0.07452178139139432
+      ],
+      [
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "inliers": [
+      884,
+      871
+     ]
+    },
+    {
+     "source": "second",
+     "visible": true,
+     "body": {
+      "bbox_reference": [
+       2595,
+       755,
+       2957,
+       1060
+      ],
+      "body_width": 362,
+      "body_height": 305,
+      "body_center_x": 2776.0,
+      "model_bottom_y": 1060,
+      "pose": "front",
+      "contour_area_reference_est": 46377.44,
+      "verified_geometry": false,
+      "partial": false,
+      "clipped": false
+     },
+     "position": [
+      2846,
+      1196
+     ],
+     "control_position_before_spawn": null,
+     "dx": 70.0,
+     "dy": 136,
+     "relative_dx": 0.19337,
+     "relative_dy": 0.4459,
+     "same_patch_score": 0.99861,
+     "ground_to_view": [
+      [
+       0.9998189815952675,
+       0.00014624006710645544,
+       0.5507533431171263
+      ],
+      [
+       -0.00014624006710645544,
+       0.9998189815952675,
+       0.46811628059495175
+      ],
+      [
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "view_to_ground": [
+      [
+       1.0001968189187458,
+       -0.00012793376197735922,
+       -0.6643761610251085
+      ],
+      [
+       0.00012793376197735922,
+       1.0001968189187458,
+       -0.41801184511757045
+      ],
+      [
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "inliers": [
+      767,
+      752
+     ]
+    }
+   ],
+   "attribution": "One exposed landed site. Motion across the earlier animation is not a second site."
+  }
+ ],
+ "supplemental_event_count": 1,
+ "observed_new_sites": 1,
+ "distribution_use": false,
+ "eligible_for_scale_analysis": false,
+ "animation": true,
+ "occlusion_or_crop": false,
+ "uncertainty": "No verified absolute scale. dx, dy of pre are an inverse registration from a later site, not a visible drop before help. An adjacent horn is close to the second row. The original input, actor caption and both fresh frames are real. The owner envelope is reconstructed. A separate v34 recovery collected the berry. Do not infer quantity or treat the event as a v35 trial.",
+ "recovery": {
+  "target": "29304153",
+  "ledger": "DEPARTED",
+  "kind": "ground_residual_after_supervisor_reset",
+  "energy_before": 800340,
+  "energy_later": 800508,
+  "segment": "cmd-014552-39e8fcc8",
+  "note": "Evidence saving follows the second frame then the remembered earlier flying frame. Runtime track.after identifies the later outcome. File write times are not capture order."
+ },
+ "evidence": {
+  "seek/521_third.json": "48e71b917a7617735d5c870f9bfda01550f496e8357cb00bcbf3414e4b7fb64d",
+  "seek/521_third_ground.json": "da41f70fb0b20992e0efb50b8ffb7a3dd0ed9c7be2538617b79b051bf79774d7",
+  "seek/shuckle521_a.json": "a229fb8be30f1b7662d0788ab7a63325baf50ed1dfce180f13814eadf8ac4d2e",
+  "seek/shuckle521_ground.json": "75996ed24fa9a6ae580280c678cdf4e6f69908e31467d33d62b1336108bed686"
+ },
+ "source_script": "0130e8364cda68c6a0313ad84d1c84abdce4c9c177c7abed8492ecc817d55645"
+}

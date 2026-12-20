@@ -1,0 +1,42 @@
+{
+ "scope": "Three real camp frames. No absolute zoom. No credit for expired or unconfirmed input.",
+ "source_point": [
+  3298,
+  1158
+ ],
+ "bubble": [
+  3328,
+  825
+ ],
+ "track": "30d00aa3",
+ "serial": 1098,
+ "camera": {
+  "environment": {
+   "scene": "greengrass_isle",
+   "profile": "mumu-0-fs",
+   "model": "SM-A546E",
+   "version": "3.10.0",
+   "native": [
+    3840,
+    2400
+   ],
+   "virtual": [
+    4666,
+    2916
+   ],
+   "work": [
+    1866,
+    1166
+   ],
+   "rotation": 90,
+   "layout": "observed-2568e0c34df8575c"
+  },
+  "center": "patrol_data\\runs\\2026-12-15\\cmd-230057-529746b1\\screenshots\\2568e0c34df8575c17c2617bb0908d434b86ee929dd0c426513376e62673c201.png",
+  "sha256": "2568e0c34df8575c17c2617bb0908d434b86ee929dd0c426513376e62673c201",
+  "at": "2026-12-16T01:26:59.581+08:00",
+  "version": "field-1",
+  "source": "live-observed",
+  "absolute_default_known": false
+ },
+ "ref_sha": "244fcc227e2a5caa70e4fbcf516febf72b329b9e2b662ed10b0cb0ee6494a915"
+}

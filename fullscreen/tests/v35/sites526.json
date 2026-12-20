@@ -1,0 +1,171 @@
+{
+  "scope": "Authentic read-only images. Camera return, false extra at the lower HUD, and two stages of an oil sprite interrupted by grass. Diagnostic examples. The order simulates adjacent preflight comparisons. The missing original final preflights have no live credit.",
+  "oil": [
+    {
+      "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/71c26b7a03120a4cfb86e5b68ba2ff623f4ab0cc36574a44135def684ad2f5c5.png",
+      "sha256": "71c26b7a03120a4cfb86e5b68ba2ff623f4ab0cc36574a44135def684ad2f5c5",
+      "key": "71c26b7a",
+      "point": [
+        2145,
+        1671
+      ],
+      "work": "e671972b2271abce14fc4a425a569624ef8d92996e77dcce7528a72f60b3b2fd"
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0106-a828def3b8dc.png",
+      "sha256": "a828def3b8dc3cc941b0c6a07c0a2006577a6320505504747fd7ced88a583ab5",
+      "key": 106,
+      "point": [
+        2145,
+        1618
+      ],
+      "work": "821fc58189b5261fbb43f5c97e1c7a0124c3c4d72b4dd3f82c2fc72fb69cfa11"
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0107-757fac20abe2.png",
+      "sha256": "757fac20abe2ac7779c2202abd0e2ff00240f4ea666a73c7a9144f339bfd7129",
+      "key": 107,
+      "point": [
+        2145,
+        1671
+      ],
+      "work": "740524ff0faf07c670fc1d27910ac02f4633f79e103a9f93808ce350ccbc21a7"
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0108-198a4979a23f.png",
+      "sha256": "198a4979a23f27225a2a197c2a2be8d9e4d7c51c34a3872e7bfd431715d6f267",
+      "key": 108,
+      "point": [
+        2145,
+        1618
+      ],
+      "work": "f6f873dde7c6ae039cda018adcd25cafba9d3ade656ed94ded1a659ab2da3578"
+    },
+    {
+      "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/8ffafb2113fb827940bd8eca6af6777660ce605451838011d668658d0c49078f.png",
+      "sha256": "8ffafb2113fb827940bd8eca6af6777660ce605451838011d668658d0c49078f",
+      "key": "8ffafb21",
+      "point": [
+        2145,
+        1671
+      ],
+      "work": "ec5c76a5867d55f7d98b5259adc186f6e25d89f37e95935d0f48c1478eff94d5"
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0109-69d1e97e393d.png",
+      "sha256": "69d1e97e393d46a41f64579743eb5ff9545a472cf77c275b0a3909965925c6bc",
+      "key": 109,
+      "point": [
+        2145,
+        1618
+      ],
+      "work": "9672d631da74a329a7adafcc5f232891b1ac49e8ebefa5f54d471e934782b1a5"
+    },
+    {
+      "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/6603045fa4b8487d19d380b89d98bba372ab020907f28332eed3d4fda2c87752.png",
+      "sha256": "6603045fa4b8487d19d380b89d98bba372ab020907f28332eed3d4fda2c87752",
+      "key": "6603045",
+      "point": [
+        2145,
+        1671
+      ],
+      "work": "a95b73f0962c5340d21cb4b87e395638b898cc00092793b8971d84485cb9956c"
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0110-607b9e9e2548.png",
+      "sha256": "607b9e9e2548a7d6bc39146b879a3d315410f8be8f2d63265d521c410b822db9",
+      "key": 110,
+      "point": [
+        2145,
+        1618
+      ],
+      "work": "e4b5f4563774aedad2cbfb1af1fdf70d878d68fc27c353269fbe4d0ddae66dd5"
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0111-0b6084547db2.png",
+      "sha256": "0b6084547db25e8bdae1cf523b6406fec5b1af5f1d5ab2a251f42b39aa903b11",
+      "key": 111,
+      "point": null,
+      "work": "5840c33c2528a8fb16bbf8ed908c3e23ed0616af7229c0ddc3026537b12c9cc7"
+    }
+  ],
+  "belly": [
+    {
+      "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/ba6e9ea8a5d55bb2f068449c20f9e8055a0a2a1914cd27bffa1c0853b941e252.png",
+      "sha256": "ba6e9ea8a5d55bb2f068449c20f9e8055a0a2a1914cd27bffa1c0853b941e252",
+      "zoom": 1.056081
+    },
+    {
+      "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/1b38c4309dbb7bbe03314c23dc3465a5d6ea695bd92574a3272c8a8043c09d02.png",
+      "sha256": "1b38c4309dbb7bbe03314c23dc3465a5d6ea695bd92574a3272c8a8043c09d02",
+      "zoom": 1.057213
+    },
+    {
+      "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/7e074a264393da4f56f9bd7158c07dc08f51fefad5d02ecf6ddfb87a39e245fa.png",
+      "sha256": "7e074a264393da4f56f9bd7158c07dc08f51fefad5d02ecf6ddfb87a39e245fa",
+      "zoom": null
+    },
+    {
+      "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/99fdebd59468ebef544b6f941f9b96effaa4c013e00c3d6ba61b22416970b2b8.png",
+      "sha256": "99fdebd59468ebef544b6f941f9b96effaa4c013e00c3d6ba61b22416970b2b8",
+      "zoom": null
+    },
+    {
+      "path": "patrol_data/runs/2026-12-16/cmd-165500-4f222712/screenshots/ffa08c6e381547c827daa7147c21a8ada1e11b22824d4368ad73d8f49ce88022.png",
+      "sha256": "ffa08c6e381547c827daa7147c21a8ada1e11b22824d4368ad73d8f49ce88022",
+      "zoom": null
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0122-0fca04493ec8.png",
+      "sha256": "0fca04493ec8363fdc2c9e3428d526cc405895a7948b7e972766fe2180e78e99",
+      "zoom": null
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0123-044958e8cc37.png",
+      "sha256": "044958e8cc3735d5de5c23fbbaed31383131988bea63fd327e0eb2fea6e38b18",
+      "zoom": null
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0124-3aa72f8cac62.png",
+      "sha256": "3aa72f8cac627ca1ac16f0252b8052f697be08998e4ede16fd71cfbc3435b7cd",
+      "zoom": null
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0125-a7cd334fd4e6.png",
+      "sha256": "a7cd334fd4e67fabeab7516610086598addfc8c98dc1e11ce181c4938036a1fb",
+      "zoom": null
+    },
+    {
+      "path": "docs/maintenance_v35/paired-liveC4/0126-8c63e9243192.png",
+      "sha256": "8c63e92431921efa81d1c5089229920fe038b28ca488cc7834729dac2b091c8f",
+      "zoom": null
+    }
+  ],
+  "tails": [
+    {
+      "path": "patrol_data/runs/2026-12-04/cmd-174334-cee71e47/screenshots/62f36079a6b02c7712c1613c01e52cb7266603a4e588ddd0d2136aaaed7136ce.png",
+      "sha256": "62f36079a6b02c7712c1613c01e52cb7266603a4e588ddd0d2136aaaed7136ce",
+      "case": 0
+    },
+    {
+      "path": "patrol_data/runs/2026-12-04/cmd-182025-ad54ef7d/screenshots/6b487d1e90ac8bac7157cc784674cf52fc51ae7120ad5153143cbba4419e2f50.png",
+      "sha256": "6b487d1e90ac8bac7157cc784674cf52fc51ae7120ad5153143cbba4419e2f50",
+      "case": 2
+    },
+    {
+      "path": "patrol_data/runs/2026-12-05/cmd-164542-930736a9/screenshots/060c8502131d72de6de77282e7f4497c65df161303efd362efa7e84dab92617c.png",
+      "sha256": "060c8502131d72de6de77282e7f4497c65df161303efd362efa7e84dab92617c",
+      "case": 6
+    },
+    {
+      "path": "patrol_data/runs/2026-12-05/cmd-191703-2bba139f/screenshots/532a718513813d4b04a9dad418ca85e865dd68c20bed32d141b5cd33f60d8ec1.png",
+      "sha256": "532a718513813d4b04a9dad418ca85e865dd68c20bed32d141b5cd33f60d8ec1",
+      "case": 10
+    },
+    {
+      "path": "patrol_data/runs/2026-12-05/cmd-191703-2bba139f/screenshots/1984644af71fe89f55ff115366b09c23b15788a5509c247f805c3544e348ea38.png",
+      "sha256": "1984644af71fe89f55ff115366b09c23b15788a5509c247f805c3544e348ea38",
+      "case": 11
+    }
+  ]
+}

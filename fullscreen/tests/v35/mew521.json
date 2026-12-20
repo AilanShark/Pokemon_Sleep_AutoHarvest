@@ -1,0 +1,37 @@
+{
+ "scope": "Visual subchecks. No credit to any attempt after expiry.",
+ "source_point": [
+  3506,
+  2056
+ ],
+ "track": "37b6fa89",
+ "serial": 977,
+ "camera": {
+  "environment": {
+   "scene": "greengrass_isle",
+   "profile": "mumu-0-fs",
+   "model": "SM-A546E",
+   "version": "3.10.0",
+   "native": [
+    3840,
+    2400
+   ],
+   "virtual": [
+    4666,
+    2916
+   ],
+   "work": [
+    1866,
+    1166
+   ],
+   "rotation": 90,
+   "layout": "observed-d75d4958dd2f2f46"
+  },
+  "center": "patrol_data\\runs\\2026-12-15\\cmd-230057-529746b1\\screenshots\\d75d4958dd2f2f46a92ad9e8468e7eea90be8f4bbdfb86f43c715c6dd3946f3b.png",
+  "sha256": "d75d4958dd2f2f46a92ad9e8468e7eea90be8f4bbdfb86f43c715c6dd3946f3b",
+  "at": "2026-12-16T01:01:16.400+08:00",
+  "version": "field-1",
+  "source": "live-observed"
+ },
+ "ref_sha": "059fb2e1901832e5dcdd336f04d2824f64ee40b4de6e56e21cf3ee03d8d07225"
+}

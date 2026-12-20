@@ -1,0 +1,62 @@
+{
+  "environment": {
+    "scene": "taupe_hollow",
+    "profile": "mumu-0-fs",
+    "model": "SM-A546E",
+    "version": "3.10.0",
+    "native": [
+      3840,
+      2400
+    ],
+    "virtual": [
+      4666,
+      2916
+    ],
+    "work": [
+      1866,
+      1166
+    ],
+    "rotation": 90
+  },
+  "center_sha256": "fa4024332403f906c78f537cb16174f9338aa6cf61c4873f478ba4d9a0c6da7e",
+  "display": 7,
+  "at": "2026-12-07T11:08:31+08:00",
+  "version": "v25d",
+  "edges": {
+    "up": {
+      "file": "edge_up.png",
+      "sha256": "e2ab61f9640b02626e1052e5c98fa71b5044179cb45f747d9ba50d501d237d47",
+      "match": {
+        "scale": 0.99994,
+        "dx": -0.3,
+        "dy": 745.3,
+        "inliers": 315
+      },
+      "rebound": {
+        "scale": 1.00008,
+        "dx": -310.0,
+        "dy": 657.9,
+        "inliers": 146
+      },
+      "proof": "patrol_data\\datasets\\fs_v25c\\limit2.png"
+    },
+    "down": {
+      "file": "edge_down.png",
+      "sha256": "665fe8bb1be73c3c487ae8ff940ac3d54a05fc708510da29a04f0bf0b4294f28",
+      "match": {
+        "scale": 0.99973,
+        "dx": -0.2,
+        "dy": -1159.5,
+        "inliers": 58
+      },
+      "rebound": {
+        "scale": 1.0,
+        "dx": -310.3,
+        "dy": -1085.6,
+        "inliers": 77,
+        "method": "wide"
+      },
+      "proof": "patrol_data\\runs\\2026-12-07\\cmd-105601-51b6ea3e\\screenshots\\68c925553df24203057cbc49c4094a948439c1fa1efe3621e8cb1865807de7ce.png"
+    }
+  }
+}

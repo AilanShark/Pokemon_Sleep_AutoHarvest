@@ -1,0 +1,37 @@
+{
+ "scope": "Visual subcheck only. Bubble and owner boxes re-detected, not logged in original v34 state.",
+ "source_point": [
+  1258,
+  1781
+ ],
+ "track": "6a5b29d6",
+ "serial": 889,
+ "camera": {
+  "environment": {
+   "scene": "greengrass_isle",
+   "profile": "mumu-0-fs",
+   "model": "SM-A546E",
+   "version": "3.10.0",
+   "native": [
+    3840,
+    2400
+   ],
+   "virtual": [
+    4666,
+    2916
+   ],
+   "work": [
+    1866,
+    1166
+   ],
+   "rotation": 90,
+   "layout": "greengrass-f2ba912c64909507"
+  },
+  "center": "patrol_data\\runs\\2026-12-14\\cmd-104611-0aca8365\\screenshots\\f2ba912c6490950740e3e84aac8c49b195bebd5521b4c761265551dfcde54e4e.png",
+  "sha256": "f2ba912c6490950740e3e84aac8c49b195bebd5521b4c761265551dfcde54e4e",
+  "at": "2026-12-14T12:18:00.865+08:00",
+  "version": "v25",
+  "source": "pokemon-return"
+ },
+ "ref_sha": "437014932079f4df64a14389e6f6f4d2d7d03e1348befe45517591d16b780834"
+}

@@ -1,0 +1,141 @@
+{
+ "schema": 1,
+ "unit": "px_3840x2400_ortho18",
+ "source": "3c36ad3319fe1720a090e37e384b6d1affa06c63c28ef066ef0adcbf8c54b025",
+ "purpose": "ordinary, stable camp only",
+ "species": {
+  "214|standard_female": {
+   "mode": "ortho",
+   "offset": 0,
+   "half": 141,
+   "rows": [
+    73,
+    132
+   ],
+   "events": 54,
+   "items": 170,
+   "sequences": 25,
+   "poses": [
+    "front"
+   ],
+   "zoom": [
+    0.71,
+    1.065
+   ],
+   "width": [
+    390,
+    489
+   ],
+   "height": [
+    320,
+    389
+   ]
+  }
+ },
+ "common": {
+  "mode": "ortho",
+  "offset": 0,
+  "half": 140,
+  "rows": [
+   64,
+   116
+  ],
+  "events": 74,
+  "items": 207,
+  "sequences": 31,
+  "eligible": {
+   "214": {
+    "poses": [
+     "front"
+    ],
+    "zoom": [
+     0.71,
+     1.065
+    ],
+    "width": [
+     390,
+     489
+    ],
+    "height": [
+     320,
+     389
+    ]
+   },
+   "38": {
+    "poses": [
+     "tail_turn"
+    ],
+    "zoom": [
+     0.71,
+     0.72
+    ],
+    "width": [
+     345,
+     403
+    ],
+    "height": [
+     386,
+     444
+    ]
+   },
+   "389": {
+    "poses": [
+     "front_low"
+    ],
+    "zoom": [
+     0.71,
+     0.875
+    ],
+    "width": [
+     450,
+     542
+    ],
+    "height": [
+     577,
+     699
+    ]
+   },
+   "697": {
+    "poses": [
+     "side"
+    ],
+    "zoom": [
+     0.71,
+     1.005
+    ],
+    "width": [
+     604,
+     713
+    ],
+    "height": [
+     622,
+     733
+    ]
+   },
+   "254": {
+    "poses": [
+     "side"
+    ],
+    "zoom": [
+     0.865,
+     0.875
+    ],
+    "width": [
+     505,
+     586
+    ],
+    "height": [
+     416,
+     499
+    ]
+   }
+  }
+ },
+ "withheld": {
+  "213": "pooled cross-species transfer gave worse coverage",
+  "151": "insufficient events and pose shift",
+  "282": "insufficient events"
+ },
+ "revision": "C",
+ "selection": "Equalise worst vertical radius over weighted 0.5%-99.5%, symmetric horizontal reach through the 97.5th percentile"
+}
